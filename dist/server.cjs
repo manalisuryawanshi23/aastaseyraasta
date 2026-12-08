@@ -99,6 +99,7 @@ var initialPoojas = [
     "hindiName": "\u0928\u0915\u094D\u0937\u0924\u094D\u0930 \u0936\u093E\u0902\u0924\u093F \u092A\u0942\u091C\u093E (\u091C\u0928\u094D\u092E \u0928\u0915\u094D\u0937\u0924\u094D\u0930 \u0926\u094B\u0937 \u0936\u093E\u0902\u0924\u093F \u0905\u0928\u0941\u0937\u094D\u0920\u093E\u0928)",
     "slug": "nakshatra-shanti-pooja-ujjain",
     "urlSlug": "/pooja/nakshatra-shanti-pooja-ujjain",
+    "canonicalUrl": "https://aasthasaysrasta.com/pooja/nakshatra-shanti-pooja-ujjain",
     "categoryId": "cat-dosh",
     "categoryName": "Dosh Shanti & Special Poojas",
     "hindiCategoryName": "\u0926\u094B\u0937 \u0936\u093E\u0902\u0924\u093F \u090F\u0935\u0902 \u0935\u093F\u0936\u0947\u0937 \u092A\u0942\u091C\u093E",
@@ -113,8 +114,8 @@ var initialPoojas = [
     ],
     "searchIntent": "Transactional & Informational (Devotees seeking authentic Vedic Nakshatra Shanti ritual in Ujjain for birth star pacification, health, and prosperity)",
     "seoTitle": "Nakshatra Shanti Pooja in Ujjain | Aastha Sey Raasta Seva",
-    "metaDescription": "Book authentic Nakshatra Shanti Pooja in Ujjain to pacify unfavorable birth star influences. Experienced Vedic Pandits, complete arrangements, health & prosperity.",
-    "h1": "Nakshatra Shanti Pooja \u2014 Vedic Birth Star Shanti in Ujjain",
+    "metaDescription": "Book Nakshatra Shanti Pooja in Ujjain to pacify unfavorable birth star influences. Expert Vedic Pandits, complete arrangements for health & peace.",
+    "h1": "Nakshatra Shanti Pooja in Ujjain \u2014 Vedic Birth Star Remedy",
     "quickAnswer": "Nakshatra Shanti Pooja is a sacred Vedic ritual performed to pacify the negative or unfavorable influences of one's birth star (Janma Nakshatra) or afflicted planetary constellations. According to Vedic astrology, unfavorable Nakshatra positions can create obstacles and doshas in life. This ritual is conducted by qualified pandits to neutralize malefic effects and invoke divine blessings for health, peace, family harmony, and overall well-being.",
     "shortDescription": "Nakshatra Shanti Pooja is a Vedic ritual performed to pacify unfavorable or malefic birth star influences, invoking divine blessings for health, peace, prosperity, and obstacle removal.",
     "description": "Nakshatra Shanti Pooja is a sacred Vedic ritual performed to pacify negative or malefic effects of one's birth star (Nakshatra). In Vedic astrology, the 27 Nakshatras exert a profound influence on an individual's destiny, personality, and life journey. According to traditional belief, when an individual is born under an unfavorable Nakshatra or when a birth star is afflicted by malefic planetary transits, it may be associated with obstacles, doshas, or difficulties in life.\n\nThe Nakshatra Shanti Pooja is performed to neutralize unfavorable Nakshatra influences and to invoke divine blessings for health, peace, and overall well-being. By conducting specific Vedic invocations to the ruling deity of the Nakshatra, devotees pray for the removal of hindrances and the restoration of auspiciousness.\n\nAt Aastha Sey Raasta Seva, we provide complete, transparent arrangements for Nakshatra Shanti Pooja in the sacred pilgrimage city of Ujjain. The ritual is performed by experienced and Vedic-qualified pandits following authentic scriptural traditions.\n\n## About Nakshatra Shanti Pooja\nNakshatra Shanti Pooja is a comprehensive Vedic anushthan dedicated to pacifying the cosmic energies of one's birth constellation. Each of the 27 Nakshatras is governed by a presiding deity and planetary lord.\n\nDuring the ritual, learned Brahmins recite the specific Nakshatra Gayatri and Suktam, perform Gotra Sankalp, establish consecrated Kalash vessels, and offer sacred oblations into the holy Havan fire. These prayers are intended to harmonize the subtle astral influences affecting the individual and bestow long-term spiritual and material blessings.\n\n## Why Nakshatra Shanti Pooja Is Performed\nDevotees traditionally arrange Nakshatra Shanti Pooja for several core reasons:\n- **Pacification of Malefic Nakshatra Influences**: Performed to neutralize the negative or unfavorable effects of one's birth star.\n- **Removal of Obstacles**: Intended to clear recurrent blockages affecting personal, educational, and professional growth.\n- **Health & General Well-Being**: Invokes divine grace for physical vitality, mental clarity, and longevity.\n- **Family Harmony**: Traditionally believed to reduce friction and nurture peace and understanding among family members.\n- **Career & Business Stability**: Performed to overcome setbacks in trade, enterprise, or employment.\n- **Protection from Misfortune**: Traditionally associated with spiritual protection against adverse astrological periods.\n\n## Who May Consider Nakshatra Shanti Pooja\n- Individuals advised by an astrologer regarding unfavorable or afflicted birth Nakshatra positions.\n- People experiencing persistent hurdles, delays, or lack of progress in key life endeavors.\n- Devotees wishing to pray for family harmony, physical health, and household stability.\n- Devotees visiting Ujjain who seek an authentic, Vedic-qualified Nakshatra Shanti Anushthan.\n\n*Disclaimer: Astrological suitability depends on an individual's birth chart and traditional guidance. Consult a qualified astrologer for personalized advice.*",
@@ -257,6 +258,7 @@ var initialPoojas = [
     "hindiName": "\u0935\u093F\u0937 \u092F\u094B\u0917 \u0936\u093E\u0902\u0924\u093F \u092A\u0942\u091C\u093E (\u0935\u093F\u0937 \u092F\u094B\u0917 \u0926\u094B\u0937 \u0928\u093F\u0935\u093E\u0930\u0923 \u0905\u0928\u0941\u0937\u094D\u0920\u093E\u0928)",
     "slug": "vish-yog-shanti-pooja-ujjain",
     "urlSlug": "/pooja/vish-yog-shanti-pooja-ujjain",
+    "canonicalUrl": "https://aasthasaysrasta.com/pooja/vish-yog-shanti-pooja-ujjain",
     "categoryId": "cat-dosh",
     "categoryName": "Dosh Shanti & Special Poojas",
     "hindiCategoryName": "\u0926\u094B\u0937 \u0936\u093E\u0902\u0924\u093F \u090F\u0935\u0902 \u0935\u093F\u0936\u0947\u0937 \u092A\u0942\u091C\u093E",
@@ -271,8 +273,8 @@ var initialPoojas = [
     ],
     "searchIntent": "Transactional & Informational (Devotees seeking authentic Vedic Vish Yog Shanti ritual in Ujjain for obstacle removal, mental peace, and family stability)",
     "seoTitle": "Vish Yog Shanti Pooja in Ujjain | Aastha Sey Raasta Seva",
-    "metaDescription": "Perform authentic Vish Yog Shanti Pooja in Ujjain to neutralize Vish Yoga effects. Experienced Vedic Pandits, complete arrangements, obstacle removal & mental peace.",
-    "h1": "Vish Yog Shanti Pooja \u2014 Vedic Remedy for Vish Yoga in Ujjain",
+    "metaDescription": "Book Vish Yog Shanti Pooja in Ujjain to neutralize Shani-Chandra Vish Yoga. Expert Vedic Pandits, complete arrangements for obstacle removal & peace.",
+    "h1": "Vish Yog Shanti Pooja in Ujjain \u2014 Shani-Chandra Remedy",
     "quickAnswer": "Vish Yog Shanti Pooja is a specialized Vedic ritual performed to pacify the inauspicious astrological combination known as Vish Yoga in a horoscope. Traditionally believed to cause persistent obstacles, misfortune, emotional distress, and relationship challenges, this sacred ceremony is conducted by Vedic pandits to neutralize malefic planetary influences and restore peace, health, and prosperity for the devotee and family.",
     "shortDescription": "Vish Yog Shanti Pooja is a Vedic ritual performed to neutralize the traditionally believed negative effects of Vish Yoga in a horoscope, restoring peace, health, and prosperity for the devotee and family.",
     "description": "Vish Yog Shanti Pooja is a Vedic ritual performed to pacify Vish Yoga. In Vedic astrology, Vish Yoga is described in the catalogue as an inauspicious astrological combination formed by certain planetary positions in a horoscope\u2014traditionally the conjunction or mutual aspect of Saturn (Shani) and the Moon (Chandra).\n\nAccording to traditional belief, the presence of Vish Yoga in a birth chart may cause persistent obstacles, misfortune, emotional turbulence, and difficulties in personal and professional spheres. The Vish Yog Shanti Pooja is performed to neutralize the traditionally believed negative effects of Vish Yoga and is intended to restore peace, health, and prosperity for the devotee and their family.\n\nAt Aastha Sey Raasta Seva, we provide complete, transparent arrangements for Vish Yog Shanti Pooja in the sacred city of Ujjain. The ceremony is conducted with full devotion and scriptural authenticity by experienced and Vedic-qualified pandits.\n\n## About Vish Yog Shanti Pooja\nVish Yog Shanti Pooja is rooted in ancient Vedic remedies designed to balance planetary energies. The planetary combination of Saturn and the Moon is traditionally associated with inner conflict, delays, and emotional heaviness.\n\nDuring the ritual, learned pandits perform specific Shanti mantras, Gotra Sankalp, Kalash Sthapana, planetary pacification prayers, and a consecrated Havan. These sacred Vedic rituals are intended to invoke divine grace, remove obstacles, and establish mental calmness and family stability.\n\n## Why Vish Yog Shanti Pooja Is Performed\nDevotees traditionally seek Vish Yog Shanti Anushthan to address specific concerns identified in their horoscope:\n- **Neutralizing Vish Yoga Influence**: Performed to mitigate the negative astrological influences attributed to Vish Yoga.\n- **Overcoming Persistent Obstacles**: Aimed at dissolving recurring hurdles in career, education, and personal goals.\n- **Relief from Emotional Stress**: Traditionally believed to bring mental peace, emotional stability, and clarity of thought.\n- **Protection from Misfortune**: Intended to invoke divine protection against unexpected setbacks and adverse circumstances.\n- **Fostering Family Harmony**: Performed to improve interpersonal relationships and minimize domestic friction.\n- **Career & Financial Stability**: Traditionally associated with steady professional progress and business growth.\n\n## Who May Consider Vish Yog Shanti Pooja\n- Devotees whose horoscopes indicate the presence of Vish Yoga (Saturn-Moon conjunction or aspect).\n- Individuals experiencing chronic mental tension, emotional restlessness, or unexplainable delays in life.\n- Devotees seeking obstacle removal, career consistency, and harmonious family relations.\n- Devotees traveling to Ujjain who wish to perform a traditional planetary Shanti ritual with Vedic pandits.\n\n*Disclaimer: Astrological suitability depends on an individual's birth chart and traditional guidance. Consult a qualified astrologer for personalized advice.*",
@@ -419,6 +421,7 @@ var initialPoojas = [
     "hindiName": "\u092E\u0942\u0932 \u0936\u093E\u0902\u0924\u093F \u092A\u0942\u091C\u093E (\u092E\u0942\u0932 \u0928\u0915\u094D\u0937\u0924\u094D\u0930 \u0936\u093E\u0902\u0924\u093F \u0905\u0928\u0941\u0937\u094D\u0920\u093E\u0928)",
     "slug": "mool-shanti-pooja-ujjain",
     "urlSlug": "/pooja/mool-shanti-pooja-ujjain",
+    "canonicalUrl": "https://aasthasaysrasta.com/pooja/mool-shanti-pooja-ujjain",
     "categoryId": "cat-dosh",
     "categoryName": "Dosh Shanti & Special Poojas",
     "hindiCategoryName": "\u0926\u094B\u0937 \u0936\u093E\u0902\u0924\u093F \u090F\u0935\u0902 \u0935\u093F\u0936\u0947\u0937 \u092A\u0942\u091C\u093E",
@@ -434,7 +437,7 @@ var initialPoojas = [
     ],
     "searchIntent": "Transactional & Informational (Parents seeking authentic Vedic Mool Nakshatra Shanti ritual in Ujjain for child and family well-being)",
     "seoTitle": "Mool Shanti Pooja in Ujjain | Aastha Sey Raasta Seva",
-    "metaDescription": "Arrange authentic Mool Shanti Pooja in Ujjain for children born under Mool Nakshatra. Complete Vedic ritual arrangements with experienced Pandits for family peace & child's well-being.",
+    "metaDescription": "Book Mool Shanti Pooja in Ujjain for babies born under Mool Nakshatra. Authentic Vedic Gandmool ritual with experienced Pandits for child & family peace.",
     "h1": "Mool Shanti Pooja in Ujjain \u2014 Vedic Nakshatra Shanti for Child & Family",
     "quickAnswer": "Mool Shanti Pooja is a Vedic ritual performed for children born under Mool Nakshatra. According to Vedic tradition, the ritual is performed to pacify traditionally believed negative effects of Mool Nakshatra and to pray for the well-being and long life of the child, as well as peace, harmony and prosperity in the family.",
     "shortDescription": "Mool Shanti Pooja is a sacred Vedic ritual performed for children born under Mool Nakshatra (birth star) to pray for the well-being and long life of the child and peace, harmony, and prosperity in the family.",
@@ -578,10 +581,12 @@ var initialPoojas = [
     hindiName: "\u0930\u0941\u0926\u094D\u0930\u093E\u092D\u093F\u0937\u0947\u0915 \u092A\u0942\u091C\u093E \u2014 \u0936\u093F\u0935 \u092E\u0902\u0926\u093F\u0930, \u0909\u091C\u094D\u091C\u0948\u0928",
     slug: "rudrabhishek-pooja-ujjain",
     urlSlug: "/pooja/rudrabhishek-pooja-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/rudrabhishek-pooja-ujjain",
     categoryId: "cat-temple",
     categoryName: "Temple Pooja Services",
     pageType: "Pooja / Temple Ritual",
     primaryKeyword: "rudrabhishek pooja in ujjain",
+    focusKeyword: "rudrabhishek pooja in ujjain",
     secondaryKeywords: [
       "rudrabhishek in ujjain",
       "ujjain rudrabhishek pooja",
@@ -694,17 +699,18 @@ The holy atmosphere of Ujjain, enriched by the presence of numerous ancient Shiv
     hindiName: "\u0928\u0935\u0917\u094D\u0930\u0939 \u0936\u093E\u0902\u0924\u093F \u092A\u0942\u091C\u093E \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0928\u0935 \u0917\u094D\u0930\u0939 \u0905\u0928\u0941\u0915\u0942\u0932\u0928",
     slug: "navgraha-shanti-pooja-ujjain",
     urlSlug: "/pooja/navgraha-shanti-pooja-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/navgraha-shanti-pooja-ujjain",
     categoryId: "cat-temple",
     categoryName: "Temple Pooja Services",
     pageType: "Pooja / Temple Ritual",
     primaryKeyword: "navgraha shanti pooja in ujjain",
+    focusKeyword: "navgraha shanti pooja in ujjain",
     secondaryKeywords: [
-      "navgraha pooja in ujjain",
       "triveni navgraha shani temple ujjain",
       "navgraha shanti puja booking ujjain",
-      "navgraha pooja price ujjain",
-      "9 planet pooja ujjain",
-      "navgraha shanti havan ujjain"
+      "navgraha temple ujjain pooja",
+      "9 planet shanti pooja ujjain",
+      "navgraha dosh nivaran ujjain"
     ],
     searchIntent: "Transactional & Informational (Devotees seeking authentic 9-planet pacification worship in Ujjain)",
     seoTitle: "Navgraha Shanti Pooja in Ujjain | Aastha Sey Raasta Seva",
@@ -798,10 +804,12 @@ Organizing a Navgraha Shanti Pooja in Ujjain connects pilgrims with the sacred h
     hindiName: "\u092D\u093E\u0924 \u092A\u0942\u091C\u093E \u2014 \u0905\u0902\u0917\u093E\u0930\u0947\u0936\u094D\u0935\u0930 \u092E\u0902\u0926\u093F\u0930, \u0909\u091C\u094D\u091C\u0948\u0928",
     slug: "bhat-pooja-angareshwar-ujjain",
     urlSlug: "/pooja/bhat-pooja-angareshwar-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/bhat-pooja-angareshwar-ujjain",
     categoryId: "cat-temple",
     categoryName: "Temple Pooja Services",
     pageType: "Pooja / Temple Ritual",
     primaryKeyword: "bhat pooja at angareshwar temple ujjain",
+    focusKeyword: "bhat pooja at angareshwar temple ujjain",
     secondaryKeywords: [
       "angareshwar temple ujjain bhat pooja",
       "mangal dosh bhat pooja angareshwar",
@@ -811,7 +819,7 @@ Organizing a Navgraha Shanti Pooja in Ujjain connects pilgrims with the sacred h
     ],
     searchIntent: "Transactional & Informational (Devotees seeking traditional Bhat Pooja at Angareshwar Temple for Mangal Dosh)",
     seoTitle: "Bhat Pooja at Angareshwar Temple Ujjain | Aastha Sey Raasta Seva",
-    metaDescription: "Book authentic Bhat Pooja at Angareshwar Temple Ujjain for Mangal Dosh Shanti. Expert Vedic priests, complete samagri including cooked rice, curd, and Gotra Sankalp.",
+    metaDescription: "Book Bhat Pooja at Angareshwar Temple Ujjain for Mangal Dosh Shanti. Expert Vedic priests, cooked rice samagri, curd & personal Gotra Sankalp.",
     h1: "Bhat Pooja at Angareshwar Temple Ujjain \u2014 Mangal Dosh Shanti",
     quickAnswer: "Bhat Pooja at Angareshwar Temple is a traditional Vedic Mangal Shanti ritual performed in Ujjain to reduce the adverse planetary effects of Mars and pacify Manglik Dosh. In this unique ceremony, cooked white rice (Bhat), curds, gulal, and herbal liquids are reverently offered over the Shivling at the historic Angareshwar Temple to cool the fiery energy of Mangal Dev and seek Lord Shiva's protective grace.",
     shortDescription: "Angareshwar Temple in Ujjain is associated with planet Mangal (Mars). Mangal Shanti Bhat Pooja is a Vedic ritual performed to reduce adverse effects of Mangal and traditionally pacify Manglik Dosh.",
@@ -905,10 +913,12 @@ Arranging a Bhat Pooja at Angareshwar Temple through Aastha Sey Raasta Seva ensu
     hindiName: "\u092D\u093E\u0924 \u092A\u0942\u091C\u093E \u2014 \u092E\u0902\u0917\u0932\u0928\u093E\u0925 \u092E\u0902\u0926\u093F\u0930, \u0909\u091C\u094D\u091C\u0948\u0928 (\u092E\u0902\u0917\u0932 \u0915\u0940 \u091C\u0928\u094D\u092E\u092D\u0942\u092E\u093F)",
     slug: "bhat-pooja-mangalnath-ujjain",
     urlSlug: "/pooja/bhat-pooja-mangalnath-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/bhat-pooja-mangalnath-ujjain",
     categoryId: "cat-temple",
     categoryName: "Temple Pooja Services",
     pageType: "Pooja / Temple Ritual",
     primaryKeyword: "bhat pooja at mangalnath temple ujjain",
+    focusKeyword: "bhat pooja at mangalnath temple ujjain",
     secondaryKeywords: [
       "mangalnath temple ujjain bhat pooja",
       "mangalnath bhat pooja price",
@@ -918,7 +928,7 @@ Arranging a Bhat Pooja at Angareshwar Temple through Aastha Sey Raasta Seva ensu
     ],
     searchIntent: "Transactional & Informational (Devotees seeking authentic Bhat Pooja at Mangalnath Temple Ujjain)",
     seoTitle: "Bhat Pooja at Mangalnath Temple Ujjain | Aastha Sey Raasta Seva",
-    metaDescription: "Book authentic Bhat Pooja at Mangalnath Temple Ujjain, the cosmic birthplace of Mars. Effective Manglik Dosh Shanti by expert Vedic priests with full arrangements.",
+    metaDescription: "Book Bhat Pooja at Mangalnath Temple Ujjain, cosmic birthplace of Mars. Effective Manglik Dosh Shanti by expert Vedic priests with full samagri.",
     h1: "Bhat Pooja at Mangalnath Temple Ujjain \u2014 Birthplace of Mars",
     quickAnswer: "Bhat pooja at mangalnath temple is a celebrated Vedic Mangal Shanti ceremony conducted at the ancient Mangalnath Temple in Ujjain\u2014the celestial origin point of Mars. During the ritual, qualified Pandits offer cooked white rice (Bhat), curds, red flowers, and Panchamrit over the Shivling to cool the aggressive planetary energy of Mars, pacify Manglik Dosh, and seek divine blessings for marital peace and life progress.",
     shortDescription: "Mangalnath Temple in Ujjain is recognized as the cosmic birthplace of planet Mars. Mangal Shanti Bhat Pooja here is considered the foremost Vedic remedy for Manglik Dosh and Mars-related astrological afflictions.",
@@ -1012,10 +1022,12 @@ Organizing a Bhat Pooja at Mangalnath Temple through Aastha Sey Raasta Seva offe
     hindiName: "\u0905\u0902\u0917\u093E\u0930\u0915 \u0926\u094B\u0937 \u092A\u0942\u091C\u093E \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u092E\u0902\u0917\u0932-\u0930\u093E\u0939\u0941 \u0936\u093E\u0902\u0924\u093F",
     slug: "angarak-dosh-pooja-ujjain",
     urlSlug: "/pooja/angarak-dosh-pooja-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/angarak-dosh-pooja-ujjain",
     categoryId: "cat-dosh",
     categoryName: "Dosh Shanti & Special Poojas",
     pageType: "Dosh Shanti",
     primaryKeyword: "angarak dosh pooja in ujjain",
+    focusKeyword: "angarak dosh pooja in ujjain",
     secondaryKeywords: [
       "angarak dosh shanti pooja ujjain",
       "angarak dosh nivaran pooja",
@@ -1118,10 +1130,12 @@ Arranging an angarak dosh pooja in ujjain connects pilgrims with experienced, Ve
     hindiName: "\u0917\u094D\u0930\u0939\u0923 \u0926\u094B\u0937 \u0936\u093E\u0902\u0924\u093F \u092A\u0942\u091C\u093E \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0938\u0942\u0930\u094D\u092F-\u091A\u0902\u0926\u094D\u0930 \u091B\u093E\u092F\u093E \u0928\u093F\u0935\u093E\u0930\u0923",
     slug: "grahan-dosh-pooja-ujjain",
     urlSlug: "/pooja/grahan-dosh-pooja-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/grahan-dosh-pooja-ujjain",
     categoryId: "cat-dosh",
     categoryName: "Dosh Shanti & Special Poojas",
     pageType: "Dosh Shanti",
     primaryKeyword: "grahan dosh pooja in ujjain",
+    focusKeyword: "grahan dosh pooja in ujjain",
     secondaryKeywords: [
       "grahan dosh shanti pooja ujjain",
       "grahan dosh nivaran pooja",
@@ -1223,10 +1237,12 @@ Arranging a grahan dosh pooja in ujjain connects pilgrims with experienced and V
     hindiName: "\u0915\u093E\u0932 \u0938\u0930\u094D\u092A \u0926\u094B\u0937 \u092A\u0942\u091C\u093E \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0930\u093E\u0939\u0941-\u0915\u0947\u0924\u0941 \u0936\u093E\u0902\u0924\u093F",
     slug: "kaal-sarp-dosh-shanti-ujjain",
     urlSlug: "/pooja/kaal-sarp-dosh-shanti-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/kaal-sarp-dosh-shanti-ujjain",
     categoryId: "cat-dosh",
     categoryName: "Dosh Shanti & Special Poojas",
     pageType: "Dosh Shanti",
     primaryKeyword: "kaal sarp dosh pooja in ujjain",
+    focusKeyword: "kaal sarp dosh pooja in ujjain",
     secondaryKeywords: [
       "kaal sarp dosh shanti pooja ujjain",
       "kaal sarp pooja price in ujjain",
@@ -1330,16 +1346,18 @@ Organizing a kaal sarp dosh pooja in ujjain connects pilgrims with experienced, 
     hindiName: "\u092A\u093F\u0924\u0943 \u0936\u093E\u0902\u0924\u093F \u092A\u0942\u091C\u093E \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u092A\u093F\u0924\u0943 \u0926\u094B\u0937 \u0928\u093F\u0935\u093E\u0930\u0923 \u090F\u0935\u0902 \u0906\u0936\u0940\u0930\u094D\u0935\u093E\u0926",
     slug: "pitru-shanti-pooja-ujjain",
     urlSlug: "/pooja/pitru-shanti-pooja-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/pitru-shanti-pooja-ujjain",
     categoryId: "cat-dosh",
     categoryName: "Dosh Shanti & Special Poojas",
     pageType: "Dosh Shanti",
     primaryKeyword: "pitru shanti pooja in ujjain",
+    focusKeyword: "pitru shanti pooja in ujjain",
     secondaryKeywords: [
-      "pitru dosh pooja in ujjain",
       "pind daan in ujjain siddhvat",
-      "pitru dosh nivaran pooja ujjain",
       "pitru shanti pooja booking ujjain",
-      "til tarpan pooja ujjain ramghat"
+      "til tarpan pooja ujjain ramghat",
+      "shraddha tarpan pooja ujjain",
+      "pitru dosh shanti pooja ujjain"
     ],
     searchIntent: "Transactional & Informational (Devotees seeking ancestral Pind Daan and Pitru Shanti in Ujjain)",
     seoTitle: "Pitru Shanti Pooja in Ujjain | Aastha Sey Raasta Seva",
@@ -1436,10 +1454,12 @@ Arranging a pitru shanti pooja in ujjain through Aastha Sey Raasta Seva ensures 
     hindiName: "\u090B\u0923 \u092E\u0941\u0915\u094D\u0924\u093F \u092A\u0942\u091C\u093E \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0915\u0930\u094D\u091C \u092E\u0941\u0915\u094D\u0924\u093F \u090F\u0935\u0902 \u0906\u0930\u094D\u0925\u093F\u0915 \u0930\u093E\u0939\u0924",
     slug: "rin-mukti-pooja-ujjain",
     urlSlug: "/pooja/rin-mukti-pooja-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/rin-mukti-pooja-ujjain",
     categoryId: "cat-dosh",
     categoryName: "Dosh Shanti & Special Poojas",
     pageType: "Dosh Shanti",
     primaryKeyword: "rin mukti pooja in ujjain",
+    focusKeyword: "rin mukti pooja in ujjain",
     secondaryKeywords: [
       "rinmukteshwar mahadev ujjain pooja",
       "rin mukti pooja price ujjain",
@@ -1448,8 +1468,8 @@ Arranging a pitru shanti pooja in ujjain through Aastha Sey Raasta Seva ensures 
       "rinmochan mangal stotra pooja ujjain"
     ],
     searchIntent: "Transactional & Informational (Devotees seeking financial debt relief and economic recovery worship in Ujjain)",
-    seoTitle: "Rin Mukti Pooja at Rinmukteshwar Ujjain | Aastha Sey Raasta Seva",
-    metaDescription: "Book Rin Mukti Pooja at ancient Rinmukteshwar Mahadev Temple in Ujjain. Seek relief from debts and financial obstacles with authentic Vedic rituals and yellow samagri.",
+    seoTitle: "Rin Mukti Pooja in Ujjain (Rinmukteshwar) | Aastha Sey Raasta",
+    metaDescription: "Book Rin Mukti Pooja in Ujjain at ancient Rinmukteshwar Mahadev Temple. Authentic Vedic ritual with yellow samagri for debt relief & financial stability.",
     h1: "Rin Mukti Pooja in Ujjain \u2014 Debt Relief & Financial Recovery",
     quickAnswer: "Rin mukti pooja in ujjain is a special Vedic ritual performed to seek relief from financial burdens, debts, and economic stress, and to pray for financial stability. Conducted at ancient Rinmukteshwar Mahadev Temple in Ujjain, Madhya Pradesh, the ritual is arranged by Aastha Sey Raasta Seva and performed by experienced and Vedic-qualified pandits.",
     shortDescription: "Rin Mukti Pooja at ancient Rinmukteshwar Mahadev Temple in Ujjain is a Vedic ceremony performed to seek divine blessings for economic recovery, debt relief, and financial stability.",
@@ -1875,10 +1895,12 @@ Arrangement requirements and ritual scales can be tailored to individual devotee
     hindiName: "\u092E\u0939\u093E\u092E\u0943\u0924\u094D\u092F\u0941\u0902\u091C\u092F \u091C\u093E\u092A \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0906\u092F\u0941 \u0930\u0915\u094D\u0937\u093E \u090F\u0935\u0902 \u0906\u0930\u094B\u0917\u094D\u092F",
     slug: "mahamrityunjaya-jaap-ujjain",
     urlSlug: "/pooja/mahamrityunjaya-jaap-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/mahamrityunjaya-jaap-ujjain",
     categoryId: "cat-jaap-havan",
     categoryName: "Jaap & Havan Services",
     pageType: "Jaap / Havan Service",
     primaryKeyword: "mahamrityunjaya jaap in ujjain",
+    focusKeyword: "mahamrityunjaya jaap in ujjain",
     secondaryKeywords: [
       "mahamrityunjaya pooja in ujjain",
       "mahamrityunjaya jaap price ujjain",
@@ -1979,10 +2001,12 @@ Arranging a mahamrityunjaya jaap in ujjain through Aastha Sey Raasta Seva guaran
     hindiName: "\u092E\u0943\u0924\u0938\u0902\u091C\u0940\u0935\u0928\u0940 \u091C\u093E\u092A \u090F\u0935\u0902 \u092A\u0942\u091C\u093E \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u091C\u0940\u0935\u0928 \u0905\u0928\u0941\u0937\u094D\u0920\u093E\u0928 \u090F\u0935\u0902 \u0906\u0930\u094B\u0917\u094D\u092F",
     slug: "mritsanjeevani-jaap-pooja-ujjain",
     urlSlug: "/pooja/mritsanjeevani-jaap-pooja-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/mritsanjeevani-jaap-pooja-ujjain",
     categoryId: "cat-jaap-havan",
     categoryName: "Jaap & Havan Services",
     pageType: "Jaap / Havan Service",
-    primaryKeyword: "mritsanjeevani jaap in ujjain",
+    primaryKeyword: "mritsanjeevani jaap & pooja in ujjain",
+    focusKeyword: "mritsanjeevani jaap & pooja in ujjain",
     secondaryKeywords: [
       "mritsanjeevani pooja ujjain",
       "mritsanjeevani mantra jaap ujjain",
@@ -1991,7 +2015,7 @@ Arranging a mahamrityunjaya jaap in ujjain through Aastha Sey Raasta Seva guaran
     ],
     searchIntent: "Transactional & Informational (Devotees seeking MritSanjeevani Jaap for health restoration and vital energy in Ujjain)",
     seoTitle: "MritSanjeevani Jaap & Pooja in Ujjain | Aastha Sey Raasta Seva",
-    metaDescription: "Book MritSanjeevani Jaap in Ujjain at Mahakal / Markandeshwar sanctums. Chanted by senior Vedic Brahmins with herbal Havan for health recovery and vital energy.",
+    metaDescription: "Book MritSanjeevani Jaap & Pooja in Ujjain at Mahakal & Markandeshwar sanctums. Chanted by senior Vedic Brahmins with herbal Havan for healing.",
     h1: "MritSanjeevani Jaap & Pooja in Ujjain \u2014 Life Restoration & Healing",
     quickAnswer: "Mritsanjeevani jaap in ujjain is an esoteric Vedic life-revitalizing ceremony dedicated to Lord Shiva, performed by senior Gurukul Brahmins at sacred sanctums including Mahakaleshwar / Markandeshwar in Ujjain, Madhya Pradesh. Arranged by Aastha Sey Raasta Seva, the Jaap is recited with specialized herbal offerings to pray for health recovery, life protection, and vital energy restoration.",
     shortDescription: "MritSanjeevani Jaap is an esoteric Vedic life-revitalizing ceremony performed by senior Gurukul Brahmins in the Mahakal sanctum for severe health ailments and vital energy restoration.",
@@ -2080,10 +2104,12 @@ Arranging a mritsanjeevani jaap in ujjain through Aastha Sey Raasta Seva ensures
     hindiName: "\u092C\u0917\u0932\u093E\u092E\u0941\u0916\u0940 \u0939\u0935\u0928 \u0928\u0932\u0916\u0947\u0921\u093C\u093E \u2014 \u0938\u093F\u0926\u094D\u0927 \u092A\u0940\u0920 \u0935\u093F\u091C\u092F \u090F\u0935\u0902 \u0930\u0915\u094D\u0937\u093E",
     slug: "baglamukhi-havan-nalkheda",
     urlSlug: "/pooja/baglamukhi-havan-nalkheda",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/baglamukhi-havan-nalkheda",
     categoryId: "cat-jaap-havan",
     categoryName: "Jaap & Havan Services",
     pageType: "Jaap / Havan Service",
     primaryKeyword: "baglamukhi havan in nalkheda",
+    focusKeyword: "baglamukhi havan in nalkheda",
     secondaryKeywords: [
       "baglamukhi pooja nalkheda",
       "baglamukhi temple nalkheda havan",
@@ -2092,7 +2118,7 @@ Arranging a mritsanjeevani jaap in ujjain through Aastha Sey Raasta Seva ensures
     ],
     searchIntent: "Transactional & Informational (Devotees seeking Baglamukhi Havan for victory, legal success, and protection at Nalkheda Siddh Peeth)",
     seoTitle: "Baglamukhi Havan in Nalkheda | Aastha Sey Raasta Seva",
-    metaDescription: "Book Baglamukhi Havan at Maa Baglamukhi Siddh Peeth Nalkheda for victory, protection, and obstacle removal. Performed by experienced Tantra-Mantra Pandits.",
+    metaDescription: "Book Baglamukhi Havan in Nalkheda at Maa Baglamukhi Siddh Peeth for victory, legal protection & obstacle removal with Tantra-Mantra Pandits.",
     h1: "Baglamukhi Havan in Nalkheda \u2014 Victory & Protection at Siddh Peeth",
     quickAnswer: "Baglamukhi havan in nalkheda is a specialized Tantric-Vedic fire ceremony dedicated to Maa Baglamukhi (Pitambara Devi), performed at the ancient Maa Baglamukhi Siddh Peeth in Nalkheda, Agar Malwa near Ujjain, Madhya Pradesh. Arranged by Aastha Sey Raasta Seva, the Havan is conducted by experienced Tantra-Mantra Pandits using yellow mustard (Sarso) and Pitambara samagri to pray for victory over adversaries, legal protection, and dissolution of opposing forces.",
     shortDescription: "Maa Baglamukhi Temple in Nalkheda is one of the most sacred Siddh Peeths. Baglamukhi Havan with yellow mustard is traditionally associated with victory over enemies, legal disputes, and protection from evil.",
@@ -2183,10 +2209,12 @@ Organizing a baglamukhi havan in nalkheda through Aastha Sey Raasta Seva provide
     hindiName: "\u092E\u093F\u0930\u094D\u091A\u0940 \u0939\u0935\u0928 \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0915\u093E\u0932\u093E \u091C\u093E\u0926\u0942 \u0914\u0930 \u0928\u0915\u093E\u0930\u093E\u0924\u094D\u092E\u0915 \u0936\u0915\u094D\u0924\u093F \u0928\u093F\u0935\u093E\u0930\u0923",
     slug: "mirchi-havan-vikrant-bhairav-ujjain",
     urlSlug: "/pooja/mirchi-havan-vikrant-bhairav-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/mirchi-havan-vikrant-bhairav-ujjain",
     categoryId: "cat-jaap-havan",
     categoryName: "Jaap & Havan Services",
     pageType: "Jaap / Havan Service",
     primaryKeyword: "mirchi havan in ujjain",
+    focusKeyword: "mirchi havan in ujjain",
     secondaryKeywords: [
       "mirchi havan vikrant bhairav ujjain",
       "mirchi havan pooja ujjain",
@@ -2194,8 +2222,8 @@ Organizing a baglamukhi havan in nalkheda through Aastha Sey Raasta Seva provide
       "bhairav mirchi havan ujjain"
     ],
     searchIntent: "Transactional & Informational (Devotees seeking Mirchi Havan at Vikrant Bhairav Temple Ujjain for negative energy and obstacle removal)",
-    seoTitle: "Mirchi Havan in Ujjain at Vikrant Bhairav | Aastha Sey Raasta Seva",
-    metaDescription: "Book Mirchi Havan at Vikrant Bhairav Temple in Ujjain. Authentic Vedic-Tantric red chilli fire ritual for negative energy removal and divine protection.",
+    seoTitle: "Mirchi Havan in Ujjain (Vikrant Bhairav) | Aastha Sey Raasta",
+    metaDescription: "Book Mirchi Havan in Ujjain at Vikrant Bhairav Temple. Authentic red chilli fire ritual for negative energy removal, evil eye relief & protection.",
     h1: "Mirchi Havan in Ujjain \u2014 Remove Black Magic & Evil Forces",
     quickAnswer: "Mirchi havan in ujjain is a specialized Vedic-Tantric fire ceremony performed at Vikrant Bhairav Temple along the Kshipra River in Ujjain, Madhya Pradesh. Arranged by Aastha Sey Raasta Seva, the Havan is conducted by experienced Bhairav-worship Pandits who offer dry red chillies (Lal Mirchi) into the consecrated Yajna fire to pray for the removal of negative energies, evil eye, and persistent obstacles.",
     shortDescription: "Mirchi Havan at Vikrant Bhairav Temple Ujjain is a specialized fire ceremony using red chillies to overcome black magic, evil eye, and insurmountable opposition.",
@@ -2283,15 +2311,17 @@ Organizing a mirchi havan in ujjain through Aastha Sey Raasta Seva guarantees co
     hindiName: "\u0928\u0935\u0917\u094D\u0930\u0939 \u091C\u093E\u092A \u090F\u0935\u0902 \u0939\u0935\u0928 \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0928\u0935 \u0917\u094D\u0930\u0939 \u0938\u0902\u0924\u0941\u0932\u0928",
     slug: "navgraha-jaap-havan-ujjain",
     urlSlug: "/pooja/navgraha-jaap-havan-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/navgraha-jaap-havan-ujjain",
     categoryId: "cat-jaap-havan",
     categoryName: "Jaap & Havan Services",
     pageType: "Jaap / Havan Service",
-    primaryKeyword: "navgraha jaap and havan in ujjain",
+    primaryKeyword: "navgraha jaap & havan in ujjain",
+    focusKeyword: "navgraha jaap & havan in ujjain",
     secondaryKeywords: [
       "navgraha jaap ujjain",
-      "navgraha havan ujjain",
-      "complete navgraha pooja ujjain",
-      "navgraha jaap price ujjain"
+      "navgraha havan yajna ujjain",
+      "nine planet mantra jaap ujjain",
+      "navgraha samidha havan ujjain"
     ],
     searchIntent: "Transactional & Informational (Devotees seeking complete 9-planet Jaap and Havan in Ujjain)",
     seoTitle: "Navgraha Jaap & Havan in Ujjain | Aastha Sey Raasta Seva",
@@ -2384,10 +2414,12 @@ Organizing a navgraha jaap and havan in ujjain through Aastha Sey Raasta Seva en
     hindiName: "\u0936\u0924\u091A\u0902\u0921\u0940 \u092A\u093E\u0920 \u090F\u0935\u0902 \u0939\u0935\u0928 \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u092E\u0939\u093E \u0926\u0941\u0930\u094D\u0917\u093E \u0938\u092A\u094D\u0924\u0936\u0924\u0940 \u092F\u091C\u094D\u091E",
     slug: "shatchandi-path-havan-ujjain",
     urlSlug: "/pooja/shatchandi-path-havan-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/shatchandi-path-havan-ujjain",
     categoryId: "cat-jaap-havan",
     categoryName: "Jaap & Havan Services",
     pageType: "Jaap / Havan Service",
-    primaryKeyword: "shatchandi path and havan in ujjain",
+    primaryKeyword: "shatchandi path & havan in ujjain",
+    focusKeyword: "shatchandi path & havan in ujjain",
     secondaryKeywords: [
       "shatchandi yajna ujjain",
       "shatchandi pooja ujjain",
@@ -2482,10 +2514,12 @@ Organizing a shatchandi path and havan in ujjain through Aastha Sey Raasta Seva 
     hindiName: "\u0928\u0935\u091A\u0902\u0921\u0940 \u092A\u093E\u0920 \u090F\u0935\u0902 \u0939\u0935\u0928 \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0936\u0915\u094D\u0924\u093F \u0915\u0943\u092A\u093E \u090F\u0935\u0902 \u0935\u093F\u091C\u092F",
     slug: "navchandi-path-havan-ujjain",
     urlSlug: "/pooja/navchandi-path-havan-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/navchandi-path-havan-ujjain",
     categoryId: "cat-jaap-havan",
     categoryName: "Jaap & Havan Services",
     pageType: "Jaap / Havan Service",
-    primaryKeyword: "navchandi path and havan in ujjain",
+    primaryKeyword: "navchandi path & havan in ujjain",
+    focusKeyword: "navchandi path & havan in ujjain",
     secondaryKeywords: [
       "navchandi pooja ujjain",
       "navchandi harsiddhi ujjain",
@@ -2580,10 +2614,12 @@ Organizing a navchandi path and havan in ujjain through Aastha Sey Raasta Seva e
     hindiName: "\u0938\u0902\u0924\u093E\u0928 \u0917\u094B\u092A\u093E\u0932 \u091C\u093E\u092A \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0938\u0902\u0924\u093E\u0928 \u092A\u094D\u0930\u093E\u092A\u094D\u0924\u093F \u090F\u0935\u0902 \u0915\u0932\u094D\u092F\u093E\u0923",
     slug: "santan-gopal-jaap-path-ujjain",
     urlSlug: "/pooja/santan-gopal-jaap-path-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/santan-gopal-jaap-path-ujjain",
     categoryId: "cat-jaap-havan",
     categoryName: "Jaap & Havan Services",
     pageType: "Jaap / Havan Service",
     primaryKeyword: "santan gopal jaap in ujjain",
+    focusKeyword: "santan gopal jaap in ujjain",
     secondaryKeywords: [
       "santan gopal pooja ujjain",
       "santan gopal mantra jaap ujjain",
@@ -2679,10 +2715,12 @@ Organizing a santan gopal jaap in ujjain through Aastha Sey Raasta Seva ensures 
     hindiName: "\u0932\u0918\u0941\u0930\u0941\u0926\u094D\u0930 \u092A\u0942\u091C\u093E \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0936\u094D\u0930\u0940 \u092E\u0939\u093E\u0915\u093E\u0932\u0947\u0936\u094D\u0935\u0930 121 \u0930\u0941\u0926\u094D\u0930\u093E\u092D\u093F\u0937\u0947\u0915",
     slug: "laghurudra-pooja-mahakal-ujjain",
     urlSlug: "/pooja/laghurudra-pooja-mahakal-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/laghurudra-pooja-mahakal-ujjain",
     categoryId: "cat-jaap-havan",
     categoryName: "Jaap & Havan Services",
     pageType: "Jaap / Havan Service",
     primaryKeyword: "laghurudra pooja in ujjain",
+    focusKeyword: "laghurudra pooja in ujjain",
     secondaryKeywords: [
       "laghurudra mahakal ujjain",
       "121 rudrabhishek ujjain",
@@ -2777,10 +2815,12 @@ Organizing a laghurudra pooja in ujjain through Aastha Sey Raasta Seva ensures c
     hindiName: "108 \u0939\u0928\u0941\u092E\u093E\u0928 \u091A\u093E\u0932\u0940\u0938\u093E \u092A\u093E\u0920 \u090F\u0935\u0902 \u092E\u093E\u0930\u0941\u0924\u093F \u0939\u0935\u0928 \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0938\u0902\u0915\u091F \u092E\u094B\u091A\u0928 \u090F\u0935\u0902 \u0930\u0915\u094D\u0937\u093E",
     slug: "108-hanuman-chalisa-havan-ujjain",
     urlSlug: "/pooja/108-hanuman-chalisa-havan-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/108-hanuman-chalisa-havan-ujjain",
     categoryId: "cat-special-jaap",
     categoryName: "Special Jaap & Path",
     pageType: "Special Jaap & Path",
     primaryKeyword: "108 hanuman chalisa havan in ujjain",
+    focusKeyword: "108 hanuman chalisa havan in ujjain",
     secondaryKeywords: [
       "hanuman chalisa havan ujjain",
       "108 hanuman chalisa path ujjain",
@@ -2790,7 +2830,7 @@ Organizing a laghurudra pooja in ujjain through Aastha Sey Raasta Seva ensures c
     ],
     searchIntent: "Transactional & Informational (Devotees seeking 108 Hanuman Chalisa recitation and continuous Maruti Havan for courage, protection, and Saturn relief in Ujjain)",
     seoTitle: "108 Hanuman Chalisa Havan in Ujjain | Aastha Sey Raasta Seva",
-    metaDescription: "Book 108 Hanuman Chalisa Havan in Ujjain at Veer Hanuman Sanctum. 108 recitations with continuous Maruti Havan, Sindoor Chola, and Bajrang Baan for courage and protection.",
+    metaDescription: "Book 108 Hanuman Chalisa Havan in Ujjain at Veer Hanuman Sanctum with Maruti Havan, Sindoor Chola & Bajrang Baan for courage and protection.",
     h1: "108 Hanuman Chalisa Havan in Ujjain \u2014 Courage & Protection",
     quickAnswer: "108 hanuman chalisa havan in ujjain is a sacred devotional ritual wherein the 40 holy verses of the Hanuman Chalisa composed by Goswami Tulsidas are recited 108 times alongside a continuous Maruti Havan at Veer Hanuman Temple or sacred sanctums in Ujjain, Madhya Pradesh. Arranged by Aastha Sey Raasta Seva, the ceremony incorporates Sindoor Chola offering, Jasmine oil (Chameli Tel), Boondi Bhog, Bajrang Baan recitations, and protective Raksha Sutra blessings to pray for courage, protection from negative energies, and Saturn (Shani) relief.",
     shortDescription: "Book 108 Hanuman Chalisa Havan in Ujjain at Veer Hanuman Sanctum. 108 recitations with continuous Maruti Havan, Sindoor Chola, and Bajrang Baan for courage and protection.",
@@ -2862,10 +2902,12 @@ Organizing a 108 hanuman chalisa havan in ujjain through Aastha Sey Raasta Seva 
     hindiName: "108 \u0936\u094D\u0930\u0940 \u0938\u0942\u0915\u094D\u0924 \u092A\u093E\u0920 \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0932\u0915\u094D\u0937\u094D\u092E\u0940 \u0915\u0943\u092A\u093E \u090F\u0935\u0902 \u0938\u092E\u0943\u0926\u094D\u0927\u093F",
     slug: "108-shri-sukt-path-ujjain",
     urlSlug: "/pooja/108-shri-sukt-path-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/108-shri-sukt-path-ujjain",
     categoryId: "cat-special-jaap",
     categoryName: "Special Jaap & Path",
     pageType: "Special Jaap & Path",
     primaryKeyword: "108 shri sukt path in ujjain",
+    focusKeyword: "108 shri sukt path in ujjain",
     secondaryKeywords: [
       "shri sukt path ujjain",
       "shri sukt kamalgatta havan ujjain",
@@ -2945,10 +2987,12 @@ Arranging a 108 shri sukt path in ujjain through Aastha Sey Raasta Seva guarante
     hindiName: "108 \u0935\u093F\u0937\u094D\u0923\u0941 \u0938\u0939\u0938\u094D\u0930\u0928\u093E\u092E \u092A\u093E\u0920 \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0938\u0941\u0916-\u0936\u093E\u0902\u0924\u093F \u090F\u0935\u0902 \u0938\u093F\u0926\u094D\u0927\u093F",
     slug: "108-vishnu-sahastranama-path-ujjain",
     urlSlug: "/pooja/108-vishnu-sahastranama-path-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/108-vishnu-sahastranama-path-ujjain",
     categoryId: "cat-special-jaap",
     categoryName: "Special Jaap & Path",
     pageType: "Special Jaap & Path",
     primaryKeyword: "108 vishnu sahastranama path in ujjain",
+    focusKeyword: "108 vishnu sahastranama path in ujjain",
     secondaryKeywords: [
       "vishnu sahastranama path ujjain",
       "vishnu sahastranama sandipani ashram ujjain",
@@ -3024,10 +3068,12 @@ Arranging a 108 vishnu sahastranama path in ujjain through Aastha Sey Raasta Sev
     hindiName: "108 \u0917\u0923\u0947\u0936 \u0905\u0925\u0930\u094D\u0935\u0936\u0940\u0930\u094D\u0937 \u092A\u093E\u0920",
     slug: "108-ganesh-atharvashirsha-path-ujjain",
     urlSlug: "/pooja/108-ganesh-atharvashirsha-path-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/108-ganesh-atharvashirsha-path-ujjain",
     categoryId: "cat-special-jaap",
     categoryName: "Special Jaap & Path",
     pageType: "Special Jaap & Path",
     primaryKeyword: "108 ganesh atharvashirsha path in ujjain",
+    focusKeyword: "108 ganesh atharvashirsha path in ujjain",
     secondaryKeywords: [
       "ganesh atharvashirsha path ujjain",
       "chintaman ganesh path ujjain",
@@ -3105,19 +3151,21 @@ Arranging a 108 ganesh atharvashirsha path in ujjain through Aastha Sey Raasta S
     hindiName: "108 \u0938\u0902\u0924\u093E\u0928 \u0917\u094B\u092A\u093E\u0932 \u0938\u0939\u0938\u094D\u0930\u0928\u093E\u092E \u092A\u093E\u0920",
     slug: "108-santan-gopal-sahastranama-ujjain",
     urlSlug: "/pooja/108-santan-gopal-sahastranama-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/108-santan-gopal-sahastranama-ujjain",
     categoryId: "cat-special-jaap",
     categoryName: "Special Jaap & Path",
     pageType: "Special Jaap & Path",
     primaryKeyword: "108 santan gopal sahastranama in ujjain",
+    focusKeyword: "108 santan gopal sahastranama in ujjain",
     secondaryKeywords: [
       "santan gopal sahastranama path ujjain",
       "bal gopal 1000 names ujjain",
-      "santan gopal pooja ujjain",
-      "pregnancy blessings path ujjain"
+      "santan gopal stotra 108 path ujjain",
+      "gopal mandir santan path ujjain"
     ],
     searchIntent: "Transactional & Informational (Couples seeking 108 Santan Gopal Sahastranama for progeny blessings and family happiness in Ujjain)",
     seoTitle: "108 Santan Gopal Sahastranama in Ujjain | Aastha Sey Raasta Seva",
-    metaDescription: "Book 108 Santan Gopal Sahastranama Path in Ujjain at Gopal Mandir. 1,000 names of Bal Gopal recited by Vedic Brahmins for child blessings.",
+    metaDescription: "Book 108 Santan Gopal Sahastranama in Ujjain at Gopal Mandir. 1,000 names of Bal Gopal recited 108 times by Vedic Brahmins for child blessings.",
     h1: "108 Santan Gopal Sahastranama in Ujjain \u2014 Progeny Blessings",
     quickAnswer: "108 santan gopal sahastranama in ujjain is a specialized Vaishnava chanting service wherein the 1,000 holy names of Lord Bal Krishna are recited 108 times by learned Vedic Pandits at Gopal Mandir or sacred sanctums in Ujjain. Arranged by Aastha Sey Raasta Seva, the ceremony incorporates fresh butter (Makhan-Misri) offerings, Tulsi Archana, and a protective Havan to pray for child blessings, smooth pregnancy, and domestic happiness.",
     shortDescription: "Book 108 Santan Gopal Sahastranama Path in Ujjain at Gopal Mandir. 1,000 names of Bal Gopal recited by Vedic Brahmins for child blessings.",
@@ -3186,10 +3234,12 @@ Organizing 108 santan gopal sahastranama in ujjain through Aastha Sey Raasta Sev
     hindiName: "1.25 \u0932\u093E\u0916 \u092E\u0939\u093E\u0932\u0915\u094D\u0937\u094D\u092E\u0940 \u092C\u0940\u091C \u092E\u0902\u0924\u094D\u0930 \u091C\u093E\u092A",
     slug: "1-25-lakh-mahalaxmi-beez-mantra-jaap-ujjain",
     urlSlug: "/pooja/1-25-lakh-mahalaxmi-beez-mantra-jaap-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/1-25-lakh-mahalaxmi-beez-mantra-jaap-ujjain",
     categoryId: "cat-special-jaap",
     categoryName: "Special Jaap & Path",
     pageType: "Special Jaap & Path",
     primaryKeyword: "1.25 lakh mahalaxmi beez mantra jaap in ujjain",
+    focusKeyword: "1.25 lakh mahalaxmi beez mantra jaap",
     secondaryKeywords: [
       "mahalaxmi beez mantra jaap ujjain",
       "mahalaxmi 125000 jaap ujjain",
@@ -3197,7 +3247,7 @@ Organizing 108 santan gopal sahastranama in ujjain through Aastha Sey Raasta Sev
       "kamalgatta mahalaxmi havan ujjain"
     ],
     searchIntent: "Transactional & Informational (Devotees seeking 1.25 Lakh Mahalaxmi Beez Mantra Anushthan at Maa Harsiddhi Peeth in Ujjain)",
-    seoTitle: "1.25 Lakh Mahalaxmi Beez Mantra Jaap in Ujjain | Aastha Sey Raasta Seva",
+    seoTitle: "1.25 Lakh Mahalaxmi Beez Mantra Jaap | Aastha Sey Raasta",
     metaDescription: "Book 1.25 Lakh Mahalaxmi Beez Mantra Jaap in Ujjain at Maa Harsiddhi Peeth. Multi-day Anushthan by Vedic Brahmins with Lotus flower Yajna.",
     h1: "1.25 Lakh Mahalaxmi Beez Mantra Jaap in Ujjain \u2014 Ultimate Abundance",
     quickAnswer: "1.25 lakh mahalaxmi beez mantra jaap in ujjain is a grand multi-day Vedic Anushthan wherein 1,25,000 recitations of the sacred Mahalakshmi Beez Mantra are completed by a dedicated team of Vedic Brahmins at Maa Harsiddhi Shakti Peeth in Ujjain. Arranged by Aastha Sey Raasta Seva, the ceremony culminates in a grand Lotus flower (Kamalgatta) and pure ghee Havan to pray for financial stability, business prosperity, and economic abundance.",
@@ -3268,10 +3318,12 @@ Organizing a 1.25 lakh mahalaxmi beez mantra jaap in ujjain through Aastha Sey R
     hindiName: "\u0915\u0941\u0902\u092D \u0935\u093F\u0935\u093E\u0939",
     slug: "kumbh-vivah-ujjain",
     urlSlug: "/pooja/kumbh-vivah-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/kumbh-vivah-ujjain",
     categoryId: "cat-special-vedic",
     categoryName: "Special Vedic Rituals",
     pageType: "Special Vedic Rituals",
     primaryKeyword: "kumbh vivah in ujjain",
+    focusKeyword: "kumbh vivah in ujjain",
     secondaryKeywords: [
       "kumbh vivah pooja ujjain",
       "kumbh vivah cost ujjain",
@@ -3348,10 +3400,12 @@ Ujjain's Kshipra Riverbanks (Ramghat) provide a sacred setting for Vedic sanskar
     hindiName: "\u0905\u0930\u094D\u0915 \u0935\u093F\u0935\u093E\u0939",
     slug: "ark-vivah-ujjain",
     urlSlug: "/pooja/ark-vivah-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/ark-vivah-ujjain",
     categoryId: "cat-special-vedic",
     categoryName: "Special Vedic Rituals",
     pageType: "Special Vedic Rituals",
     primaryKeyword: "ark vivah in ujjain",
+    focusKeyword: "ark vivah in ujjain",
     secondaryKeywords: [
       "ark vivah pooja ujjain",
       "ark vivah cost ujjain",
@@ -3429,10 +3483,12 @@ Ujjain's Kshipra Ramghat offers a sacred setting for Vedic sanskars. Sponsoring 
     hindiName: "\u0928\u093E\u0917\u092C\u0932\u0940 \u092A\u0942\u091C\u093E \u0935\u093F\u0927\u093E\u0928 \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u0938\u0930\u094D\u092A \u0926\u094B\u0937 \u090F\u0935\u0902 \u0935\u0902\u0936 \u0936\u093E\u0902\u0924\u093F",
     slug: "nagbali-pooja-ujjain",
     urlSlug: "/pooja/nagbali-pooja-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/nagbali-pooja-ujjain",
     categoryId: "cat-pitru",
     categoryName: "Pitru Rituals",
     pageType: "Pitru Rituals",
     primaryKeyword: "nagbali pooja in ujjain",
+    focusKeyword: "nagbali pooja in ujjain",
     secondaryKeywords: [
       "nagbali vidhi ujjain",
       "nagbali pooja cost ujjain",
@@ -3508,18 +3564,21 @@ Arranging a nagbali pooja in ujjain through Aastha Sey Raasta Seva guarantees co
     hindiName: "\u092A\u093F\u0924\u0943 \u0926\u094B\u0937 \u0936\u093E\u0902\u0924\u093F \u090F\u0935\u0902 \u0928\u093E\u0930\u093E\u092F\u0923 \u092C\u0932\u0940 \u092A\u0942\u091C\u093E \u0935\u093F\u0927\u093E\u0928 \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u092A\u093F\u0924\u0943 \u092E\u094B\u0915\u094D\u0937 \u090F\u0935\u0902 \u0936\u093E\u0902\u0924\u093F",
     slug: "pitru-dosh-shanti-narayan-bali-ujjain",
     urlSlug: "/pooja/pitru-dosh-shanti-narayan-bali-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/pitru-dosh-shanti-narayan-bali-ujjain",
     categoryId: "cat-pitru",
     categoryName: "Pitru Rituals",
     pageType: "Pitru Rituals",
     primaryKeyword: "narayan bali pooja in ujjain",
+    focusKeyword: "narayan bali pooja in ujjain",
     secondaryKeywords: [
       "narayan bali vidhi ujjain",
       "narayan bali pooja cost ujjain",
-      "pitru dosh narayan bali ujjain"
+      "pitru dosh narayan bali ujjain",
+      "narayan bali moksha siddhvat ujjain"
     ],
     searchIntent: "Transactional & Informational (Devotees seeking Narayan Bali Pooja for ancestral soul liberation and Pitru Dosh Shanti in Ujjain)",
     seoTitle: "Narayan Bali Pooja in Ujjain | Aastha Sey Raasta Seva",
-    metaDescription: "Book Narayan Bali Pooja in Ujjain at Siddhvat / Ramghat for ancestral soul liberation (Moksha) and Pitru Dosh Shanti.",
+    metaDescription: "Book authentic Narayan Bali Pooja in Ujjain at Siddhvat & Ramghat for ancestral soul Moksha, 16-Pind Daan, and Pitru Dosh Shanti by Vedic Pandits.",
     h1: "Narayan Bali Pooja in Ujjain \u2014 Moksha for Ancestral Souls",
     quickAnswer: "Narayan bali pooja in ujjain is a specialized Garuda Purana ancestral ritual performed to grant salvation (Moksha) to the souls of ancestors who suffered unnatural or premature deaths, conducted at Siddhvat or Ramghat in Ujjain. Arranged by Aastha Sey Raasta Seva, the ceremony invokes Lord Vishnu (Sriman Narayana) through 16 Pind offerings, black sesame, barley, Kusha grass, and Shraddha recitations to resolve Pitru Dosh and restore family peace.",
     shortDescription: "Book Narayan Bali Pooja in Ujjain at Siddhvat / Ramghat for ancestral soul liberation (Moksha) and Pitru Dosh Shanti.",
@@ -8518,6 +8577,422 @@ if (process.argv[1] && process.argv[1].endsWith("generateSitemap.ts")) {
   writeSitemapFile();
 }
 
+// src/utils/seoSchemas.ts
+var DEFAULT_BASE_URL = "https://aasthasaysrasta.com";
+var ORGANIZATION_NAME = "Aastha Sey Raasta Seva";
+var LOGO_URL = "https://aasthasaysrasta.com/assets/images/logo.png";
+function getBaseUrl() {
+  if (typeof window !== "undefined" && window.location.origin) {
+    return window.location.origin;
+  }
+  return DEFAULT_BASE_URL;
+}
+function buildLocalBusinessSchema(customSettings) {
+  const baseUrl = getBaseUrl();
+  const phone = customSettings?.phone1 || "+91 9111099799";
+  const altPhone = customSettings?.phone2 || "+91 9516355155";
+  const email = customSettings?.email || "aasthaserasta@gmail.com";
+  const businessName = customSettings?.businessName || ORGANIZATION_NAME;
+  const addressStr = customSettings?.address || "78 Manipark Way";
+  const city = customSettings?.city || "Ujjain";
+  const state = customSettings?.state || "Madhya Pradesh";
+  const pincode = customSettings?.pincode || "456001";
+  return {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": `${baseUrl}/#organization`,
+    name: businessName,
+    alternateName: [
+      "Aastha Sey Raasta - Ujjain Temple Pooja & Yatra Seva Kendra",
+      "Ujjain Mahakaleshwar Pandit Booking Kendra",
+      "Aastha Sey Raasta Seva Foundation Ujjain"
+    ],
+    url: baseUrl,
+    logo: LOGO_URL,
+    image: [
+      LOGO_URL,
+      `${baseUrl}/assets/images/header_bg_spiritual_1786196057015.jpg`,
+      `${baseUrl}/assets/images/pooja_rudrabhishek_1786196070818.jpg`
+    ],
+    description: "Certified Gurukul Brahmins & Vedic Acharyas in Ujjain providing authentic Mahakaleshwar Rudrabhishek, Mangalnath Bhat Pooja, Kaal Sarp Dosh Shanti, Pitru Dosh Narayan Bali, Baglamukhi Havan at Nalkheda, and spiritual pilgrimage yatra packages across Madhya Pradesh.",
+    telephone: phone,
+    email,
+    priceRange: "\u20B9500 - \u20B951000",
+    currenciesAccepted: "INR",
+    paymentAccepted: "Cash, UPI, Credit Card, Debit Card, Net Banking",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: addressStr,
+      addressLocality: city,
+      addressRegion: state,
+      postalCode: pincode,
+      addressCountry: "IN"
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 23.1827,
+      longitude: 75.7682
+    },
+    hasMap: "https://maps.google.com/?q=23.1827,75.7682",
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        opens: "00:00",
+        closes: "23:59",
+        description: "24/7 Helpline & Sankalp Booking Center for Ujjain Temple Poojas & Yatras"
+      }
+    ],
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        telephone: phone,
+        contactType: "customer service",
+        areaServed: "IN",
+        availableLanguage: ["Hindi", "English", "Sanskrit"]
+      },
+      {
+        "@type": "ContactPoint",
+        telephone: altPhone,
+        contactType: "reservations",
+        areaServed: "IN",
+        availableLanguage: ["Hindi", "English"]
+      }
+    ],
+    areaServed: [
+      "Ujjain",
+      "Omkareshwar",
+      "Nalkheda",
+      "Indore",
+      "Madhya Pradesh",
+      "India"
+    ],
+    knowsAbout: [
+      "Ujjain Mahakaleshwar Temple",
+      "Rudrabhishek Pooja Vidhi & Samagri",
+      "Mangalnath & Angareshwar Bhat Pooja for Mangal Dosh Shanti",
+      "Kaal Sarp Dosh Shanti Pooja Ujjain",
+      "Pitru Dosh & Narayan Bali Pooja at Ramghat Ujjain",
+      "Maa Baglamukhi Havan at Nalkheda",
+      "Mahamrityunjaya Jaap & Chandi Path",
+      "84 Mahadev Yatra Ujjain",
+      "Ujjain Omkareshwar Tour Packages",
+      "Char Dham Yatra Uttarakhand"
+    ],
+    sameAs: [
+      "https://facebook.com/aasthaserasta",
+      "https://instagram.com/aasthaserasta",
+      "https://youtube.com/@aasthaserasta"
+    ]
+  };
+}
+function buildWebSiteSchema() {
+  const baseUrl = getBaseUrl();
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${baseUrl}/#website`,
+    url: baseUrl,
+    name: "Aastha Sey Raasta Seva",
+    publisher: {
+      "@id": `${baseUrl}/#organization`
+    },
+    potentialAction: {
+      "@type": "SearchAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: `${baseUrl}/pooja-services?search={search_term_string}`
+      },
+      "query-input": "required name=search_term_string"
+    }
+  };
+}
+function buildBreadcrumbSchema(items) {
+  const baseUrl = getBaseUrl();
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: item.url.startsWith("http") ? item.url : `${baseUrl}${item.url}`
+    }))
+  };
+}
+function buildFAQSchema(faqs) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: typeof f.answer === "string" ? f.answer.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1") : f.answer
+      }
+    }))
+  };
+}
+function buildPoojaServiceSchema(pooja, customSettings) {
+  const baseUrl = getBaseUrl();
+  const pageUrl = `${baseUrl}/pooja/${pooja.slug}`;
+  const phone = customSettings?.phone1 || "+91 9111099799";
+  const addressStr = customSettings?.address || "78 Manipark Way";
+  const defaultPrice = pooja.price || 3500;
+  const minPrice = pooja.packages?.length ? Math.min(...pooja.packages.map((p) => p.price)) : defaultPrice;
+  const maxPrice = pooja.packages?.length ? Math.max(...pooja.packages.map((p) => p.price)) : defaultPrice * 3;
+  const image = pooja.featuredImage ? pooja.featuredImage.startsWith("http") ? pooja.featuredImage : `${baseUrl}${pooja.featuredImage}` : LOGO_URL;
+  const temple = pooja.templeName || "Sacred Temples & Teerth Kshetra, Ujjain";
+  const cityName = pooja.city || "Ujjain";
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${pageUrl}/#service`,
+    name: pooja.name,
+    alternateName: pooja.hindiName,
+    url: pageUrl,
+    image,
+    description: pooja.description || pooja.shortDescription,
+    category: pooja.categoryName || "Dosh Shanti & Vedic Poojas",
+    serviceType: "Vedic Pooja & Temple Remedial Ritual",
+    provider: {
+      "@type": "LocalBusiness",
+      name: "Aastha Sey Raasta Seva",
+      url: baseUrl,
+      telephone: phone,
+      priceRange: "\u20B91100 - \u20B921000",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: addressStr,
+        addressLocality: cityName,
+        addressRegion: pooja.state || "Madhya Pradesh",
+        postalCode: "456001",
+        addressCountry: "IN"
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 23.1827,
+        longitude: 75.7682
+      }
+    },
+    areaServed: {
+      "@type": "AdministrativeArea",
+      name: `${temple}, ${cityName}, Madhya Pradesh, India`
+    },
+    termsOfService: `${baseUrl}/terms-and-conditions`,
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: "INR",
+      lowPrice: minPrice,
+      highPrice: maxPrice,
+      offerCount: pooja.packages?.length || 1,
+      availability: "https://schema.org/InStock",
+      seller: {
+        "@type": "Organization",
+        name: "Aastha Sey Raasta Seva",
+        url: baseUrl
+      }
+    }
+  };
+  return schema;
+}
+function buildHowToSchema(pooja) {
+  const baseUrl = getBaseUrl();
+  const pageUrl = `${baseUrl}/pooja/${pooja.slug}`;
+  const steps = pooja.procedureSteps || [];
+  if (steps.length === 0) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "@id": `${pageUrl}/#howto`,
+    name: `Vedic Vidhi & Steps for ${pooja.name}`,
+    description: `Complete step-by-step Vedic ritual process for ${pooja.name} conducted at ${pooja.templeName || "sacred Vedic sanctums"} in ${pooja.city || "Ujjain"}.`,
+    totalTime: pooja.duration ? `PT3H` : "PT3H",
+    image: pooja.featuredImage ? pooja.featuredImage.startsWith("http") ? pooja.featuredImage : `${baseUrl}${pooja.featuredImage}` : LOGO_URL,
+    step: steps.map((s, idx) => {
+      const colonIdx = s.indexOf(":");
+      const title = colonIdx > -1 ? s.substring(0, colonIdx).trim() : `Step ${idx + 1}`;
+      const text = colonIdx > -1 ? s.substring(colonIdx + 1).trim() : s;
+      return {
+        "@type": "HowToStep",
+        position: idx + 1,
+        name: title,
+        text,
+        url: `${pageUrl}#step-${idx + 1}`
+      };
+    })
+  };
+}
+function buildTourSchema(tour) {
+  const baseUrl = getBaseUrl();
+  const pageUrl = `${baseUrl}/spiritual-tours/${tour.slug}`;
+  const defaultPrice = tour.price || 2500;
+  const minPrice = tour.packages?.length ? Math.min(...tour.packages.map((p) => p.price)) : defaultPrice;
+  const maxPrice = tour.packages?.length ? Math.max(...tour.packages.map((p) => p.price)) : defaultPrice * 3;
+  const image = tour.featuredImage ? tour.featuredImage.startsWith("http") ? tour.featuredImage : `${baseUrl}${tour.featuredImage}` : LOGO_URL;
+  return {
+    "@context": "https://schema.org",
+    "@type": "TouristTrip",
+    "@id": `${pageUrl}/#touristtrip`,
+    name: tour.name,
+    url: pageUrl,
+    image,
+    description: tour.description || tour.shortDescription,
+    touristType: ["Pilgrimage", "Spiritual Traveler", "Trekker", "Cultural Tourist"],
+    itinerary: tour.itinerary && tour.itinerary.length > 0 ? {
+      "@type": "ItemList",
+      numberOfItems: tour.itinerary.length,
+      itemListElement: tour.itinerary.map((it, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        name: `Day ${it.dayNumber || it.day || idx + 1}: ${it.title}`,
+        description: it.description
+      }))
+    } : void 0,
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: "INR",
+      lowPrice: minPrice,
+      highPrice: maxPrice,
+      offerCount: tour.packages?.length || 1,
+      availability: "https://schema.org/InStock",
+      seller: {
+        "@type": "Organization",
+        name: "Aastha Sey Raasta Seva",
+        url: baseUrl
+      }
+    },
+    provider: {
+      "@type": "TravelAgency",
+      name: "Aastha Sey Raasta Seva",
+      url: baseUrl,
+      telephone: "+91 9111099799",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "78 Manipark Way",
+        addressLocality: "Ujjain",
+        addressRegion: "Madhya Pradesh",
+        postalCode: "456001",
+        addressCountry: "IN"
+      }
+    }
+  };
+}
+function buildBlogSchema(post) {
+  const baseUrl = getBaseUrl();
+  const pageUrl = `${baseUrl}/blog/${post.slug}`;
+  const image = post.featuredImage ? post.featuredImage.startsWith("http") ? post.featuredImage : `${baseUrl}${post.featuredImage}` : LOGO_URL;
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": `${pageUrl}/#article`,
+    headline: post.title,
+    url: pageUrl,
+    description: post.excerpt,
+    articleBody: post.content,
+    image,
+    datePublished: post.publishedAt || (/* @__PURE__ */ new Date()).toISOString(),
+    dateModified: post.updatedAt || post.publishedAt || (/* @__PURE__ */ new Date()).toISOString(),
+    author: {
+      "@type": "Organization",
+      name: post.author || "Team Aastha Sey Raasta Seva",
+      url: `${baseUrl}/blog`
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "Aastha Sey Raasta Seva",
+      logo: {
+        "@type": "ImageObject",
+        url: LOGO_URL
+      }
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": pageUrl
+    }
+  };
+}
+
+// src/utils/seoTitles.ts
+var DEFAULT_BRAND_NAME = "Aastha Sey Raasta";
+var formatTitleWithBrand = (title, brand = DEFAULT_BRAND_NAME) => {
+  if (!title) {
+    return `Official Pooja Services & Spiritual Tours Ujjain | ${brand}`;
+  }
+  const lowerTitle = title.toLowerCase();
+  const lowerBrand = brand.toLowerCase();
+  if (lowerTitle.includes(lowerBrand)) {
+    return title.trim().replace(/\s+/g, " ");
+  }
+  let cleanTitle = title.trim().replace(/[\s\-|:|—]+$/, "");
+  const maxTitleLen = 65 - (brand.length + 3);
+  if (cleanTitle.length > maxTitleLen) {
+    cleanTitle = cleanTitle.substring(0, maxTitleLen - 3).trim() + "...";
+  }
+  return `${cleanTitle} | ${brand}`;
+};
+var cleanRawName = (name) => {
+  return name.replace(/\s*—\s*At\s+.*$/i, "").replace(/\s*-\s*At\s+.*$/i, "").replace(/\s*—\s*.*$/i, "").trim();
+};
+var generatePoojaTitle = (pooja, brand = DEFAULT_BRAND_NAME) => {
+  if (pooja.seoTitle && pooja.seoTitle.trim().length > 0) {
+    return formatTitleWithBrand(pooja.seoTitle, brand);
+  }
+  const rawName = pooja.name ? cleanRawName(pooja.name) : "Vedic Pooja";
+  const city = pooja.city || "Ujjain";
+  const nameHasCity = rawName.toLowerCase().includes(city.toLowerCase());
+  let baseTitle = rawName;
+  if (!nameHasCity) {
+    baseTitle = `${rawName} in ${city}`;
+  }
+  const hasRitualType = /pooja|puja|jaap|havan|anushthan|abhishek|shanti/i.test(baseTitle);
+  if (!hasRitualType) {
+    baseTitle = `${baseTitle} Pooja`;
+  }
+  return formatTitleWithBrand(baseTitle, brand);
+};
+var generateTourTitle = (tour, brand = DEFAULT_BRAND_NAME) => {
+  if (tour.seoTitle && tour.seoTitle.trim().length > 0) {
+    return formatTitleWithBrand(tour.seoTitle, brand);
+  }
+  const rawName = tour.name ? cleanRawName(tour.name) : "Spiritual Tour";
+  let baseTitle = rawName;
+  const hasTourKeyword = /tour|yatra|package|pilgrimage|darshan/i.test(baseTitle);
+  if (!hasTourKeyword) {
+    baseTitle = `${baseTitle} Tour Package`;
+  } else if (!/package|in ujjain|ujjain/i.test(baseTitle)) {
+    baseTitle = `${baseTitle} Package`;
+  }
+  return formatTitleWithBrand(baseTitle, brand);
+};
+var generateDestinationTitle = (dest, brand = DEFAULT_BRAND_NAME) => {
+  if (dest.seoTitle && dest.seoTitle.trim().length > 0) {
+    return formatTitleWithBrand(dest.seoTitle, brand);
+  }
+  const rawName = dest.name ? cleanRawName(dest.name) : "Sacred Shrine";
+  let baseTitle = rawName;
+  if (!/guide|temple|shrine|darshan|timings|ujjain/i.test(baseTitle)) {
+    baseTitle = `${baseTitle} Temple & Travel Guide`;
+  }
+  return formatTitleWithBrand(baseTitle, brand);
+};
+var generateBlogTitle = (post, brand = DEFAULT_BRAND_NAME) => {
+  if (post.seoTitle && post.seoTitle.trim().length > 0) {
+    return formatTitleWithBrand(post.seoTitle, brand);
+  }
+  const title = post.title || "Spiritual Article";
+  return formatTitleWithBrand(title, brand);
+};
+
 // src/db/mysql.ts
 var import_promise = __toESM(require("mysql2/promise"), 1);
 var pool = null;
@@ -9746,6 +10221,58 @@ async function startServer() {
   const PORT = process.env.PORT || 3001;
   app.use(import_express.default.json({ limit: "10mb" }));
   app.use(import_express.default.urlencoded({ extended: true, limit: "10mb" }));
+  const LEGACY_301_REDIRECTS = {
+    "/why-choose-us": "/about-us",
+    "/sitemap": "/site-map",
+    "/poojas": "/pooja-services",
+    "/pooja": "/pooja-services",
+    "/tours": "/spiritual-tours",
+    "/tour": "/spiritual-tours",
+    "/pooja/bhat-pooja-mangalnath": "/pooja/bhat-pooja-mangalnath-ujjain",
+    "/pooja/angarak-dosh": "/pooja/angarak-dosh-pooja-ujjain",
+    "/pooja/bhat-pooja-angareshwar": "/pooja/bhat-pooja-angareshwar-ujjain",
+    "/destinations/varanasi": "/spiritual-tours/varanasi-prayagraj-ayodhya-tour-package",
+    "/blog/mangalnath-bhat-pooja-ujjain-guide": "/blog/mangalnath-bhat-pooja-mangal-dosh-remedy-guide"
+  };
+  function resolveCanonicalPath(rawPath) {
+    const cleanPath = rawPath.length > 1 && rawPath.endsWith("/") ? rawPath.slice(0, -1) : rawPath;
+    if (LEGACY_301_REDIRECTS[cleanPath]) {
+      return LEGACY_301_REDIRECTS[cleanPath];
+    }
+    if (cleanPath.startsWith("/tour/")) {
+      return `/spiritual-tours/${cleanPath.replace("/tour/", "")}`;
+    }
+    if (cleanPath.startsWith("/tours/")) {
+      return `/spiritual-tours/${cleanPath.replace("/tours/", "")}`;
+    }
+    if (cleanPath.startsWith("/pooja-services/")) {
+      const inner = cleanPath.replace("/pooja-services/", "");
+      return resolveCanonicalPath(`/pooja/${inner}`);
+    }
+    if (cleanPath.startsWith("/poojas/")) {
+      const inner = cleanPath.replace("/poojas/", "");
+      return resolveCanonicalPath(`/pooja/${inner}`);
+    }
+    if (cleanPath.startsWith("/pooja/")) {
+      const slug = cleanPath.replace("/pooja/", "").trim();
+      const exactMatch = initialPoojas.find((p) => p.slug === slug);
+      if (!exactMatch && slug) {
+        const fuzzyMatch = initialPoojas.find(
+          (p) => p.slug === `${slug}-ujjain` || p.slug === `${slug}-pooja-ujjain` || p.slug === `${slug}-shanti-ujjain` || p.slug === `${slug}-dosh-shanti-ujjain`
+        );
+        if (fuzzyMatch) {
+          return `/pooja/${fuzzyMatch.slug}`;
+        }
+      }
+      return cleanPath;
+    }
+    const slugCandidate = cleanPath.replace(/^\//, "");
+    const matchingPooja = initialPoojas.find((p) => p.slug === slugCandidate);
+    if (matchingPooja) {
+      return `/pooja/${matchingPooja.slug}`;
+    }
+    return cleanPath;
+  }
   app.use((req, res, next) => {
     if (req.path.startsWith("/api/") || req.path.startsWith("/assets/") || req.path.startsWith("/src/assets/") || req.path.startsWith("/favicon") || req.path.endsWith(".ico") || req.path.endsWith(".png") || req.path.endsWith(".jpg") || req.path.endsWith(".jpeg") || req.path.endsWith(".webp") || req.path.endsWith(".svg") || req.path.endsWith(".js") || req.path.endsWith(".css") || req.path.endsWith(".xml") || req.path.endsWith(".txt")) {
       return next();
@@ -9753,52 +10280,18 @@ async function startServer() {
     const host = req.get("host") || "";
     const isLocal = host.includes("localhost") || host.includes("127.0.0.1");
     const proto = req.headers["x-forwarded-proto"];
-    if (!isLocal && proto === "http") {
-      return res.redirect(301, `https://${host}${req.originalUrl}`);
-    }
-    if (!isLocal && host.startsWith("www.")) {
-      const cleanHost = host.replace(/^www\./i, "");
-      return res.redirect(301, `https://${cleanHost}${req.originalUrl}`);
-    }
-    if (req.path.length > 1 && req.path.endsWith("/")) {
-      const cleanPath = req.path.slice(0, -1);
-      const queryIdx = req.originalUrl.indexOf("?");
-      const queryString = queryIdx > -1 ? req.originalUrl.slice(queryIdx) : "";
-      return res.redirect(301, cleanPath + queryString);
-    }
-    const path3 = req.path;
-    if (path3 === "/why-choose-us") {
-      return res.redirect(301, "/about-us");
-    }
-    if (path3 === "/sitemap") {
-      return res.redirect(301, "/site-map");
-    }
-    if (path3 === "/poojas" || path3 === "/pooja") {
-      return res.redirect(301, "/pooja-services");
-    }
-    if (path3 === "/tours" || path3 === "/tour") {
-      return res.redirect(301, "/spiritual-tours");
-    }
-    if (path3.startsWith("/tour/")) {
-      const slug = path3.replace("/tour/", "");
-      return res.redirect(301, `/spiritual-tours/${slug}`);
-    }
-    if (path3.startsWith("/tours/")) {
-      const slug = path3.replace("/tours/", "");
-      return res.redirect(301, `/spiritual-tours/${slug}`);
-    }
-    if (path3.startsWith("/pooja-services/")) {
-      const slug = path3.replace("/pooja-services/", "");
-      return res.redirect(301, `/pooja/${slug}`);
-    }
-    if (path3.startsWith("/poojas/")) {
-      const slug = path3.replace("/poojas/", "");
-      return res.redirect(301, `/pooja/${slug}`);
-    }
-    const slugCandidate = path3.replace(/^\//, "");
-    const matchingPooja = initialPoojas.find((p) => p.slug === slugCandidate);
-    if (matchingPooja) {
-      return res.redirect(301, `/pooja/${matchingPooja.slug}`);
+    const needsHttpsRedirect = !isLocal && proto === "http";
+    const needsNonWwwRedirect = !isLocal && /^www\./i.test(host);
+    const queryIdx = req.originalUrl.indexOf("?");
+    const queryString = queryIdx > -1 ? req.originalUrl.slice(queryIdx) : "";
+    const canonicalPath = resolveCanonicalPath(req.path);
+    const needsPathRedirect = canonicalPath !== req.path;
+    if (needsHttpsRedirect || needsNonWwwRedirect || needsPathRedirect) {
+      if (!isLocal) {
+        const cleanHost = host.replace(/^www\./i, "") || "aasthasaysrasta.com";
+        return res.redirect(301, `https://${cleanHost}${canonicalPath}${queryString}`);
+      }
+      return res.redirect(301, `${canonicalPath}${queryString}`);
     }
     next();
   });
@@ -10413,7 +10906,7 @@ async function startServer() {
     const categoryName = p.categoryName || (existingRow ? existingRow.category_name : initPooja ? initPooja.categoryName : "Temple Pooja Services");
     const hindiCategoryName = p.hindiCategoryName || (existingRow ? existingRow.hindi_category_name : initPooja ? initPooja.hindiCategoryName : "");
     const pageType = p.pageType || (existingRow ? existingRow.page_type : initPooja ? initPooja.pageType : categoryName);
-    const primaryKeyword = p.primaryKeyword !== void 0 ? p.primaryKeyword : p.focusKeyword !== void 0 ? p.focusKeyword : existingRow ? existingRow.primary_keyword : initPooja ? initPooja.primaryKeyword || "" : "";
+    const primaryKeyword = p.focusKeyword !== void 0 && p.focusKeyword !== "" ? p.focusKeyword : p.primaryKeyword !== void 0 ? p.primaryKeyword : existingRow ? existingRow.primary_keyword : initPooja ? initPooja.focusKeyword || initPooja.primaryKeyword || "" : "";
     const secondaryKeywords = p.secondaryKeywords || (existingRow && existingRow.secondary_keywords_json ? JSON.parse(existingRow.secondary_keywords_json) : initPooja ? initPooja.secondaryKeywords || [] : []);
     const searchIntent = p.searchIntent || (existingRow ? existingRow.search_intent : initPooja ? initPooja.searchIntent || "" : "");
     const seoTitle = p.seoTitle || p.metaTitle || (existingRow ? existingRow.seo_title || existingRow.meta_title : initPooja ? initPooja.seoTitle || "" : "");
@@ -12097,32 +12590,90 @@ Sitemap: ${baseUrl}/sitemap.xml
     res.header("Content-Type", "text/html");
     res.send(`google-site-verification: ${filename}`);
   });
+  function escapeHtml(str) {
+    return (str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+  function dedupeKeywords(list) {
+    const seen = /* @__PURE__ */ new Set();
+    return list.filter((k) => Boolean(k && k.trim())).filter((k) => {
+      const low = k.trim().toLowerCase();
+      if (seen.has(low)) return false;
+      seen.add(low);
+      return true;
+    }).join(", ");
+  }
+  function buildServerGraph(extraSchemas) {
+    const orgSchema = buildLocalBusinessSchema(initialSiteSettings);
+    const siteSchema = buildWebSiteSchema();
+    const allSchemas = [orgSchema, siteSchema, ...extraSchemas.filter(Boolean)];
+    const cleanGraphItems = [];
+    const seenKeys = /* @__PURE__ */ new Set();
+    for (const schema of allSchemas) {
+      if (!schema || typeof schema !== "object") continue;
+      const schemaId = schema["@id"] || schema["@type"];
+      if (schemaId && seenKeys.has(schemaId)) continue;
+      if (schemaId) seenKeys.add(schemaId);
+      const { "@context": _ctx, ...cleanItem } = schema;
+      cleanGraphItems.push(cleanItem);
+    }
+    return JSON.stringify({ "@context": "https://schema.org", "@graph": cleanGraphItems });
+  }
   function getRouteMetadata(reqPath) {
     const cleanPath = reqPath.length > 1 && reqPath.endsWith("/") ? reqPath.slice(0, -1) : reqPath;
     const BASE = "https://aasthasaysrasta.com";
     if (cleanPath === "" || cleanPath === "/") {
+      const faqSchema = buildFAQSchema(initialFAQs.slice(0, 8).map((f) => ({ question: f.question, answer: f.answer })));
       return {
         title: "Official Vedic Pooja Booking & Spiritual Tours in Ujjain | Aastha Sey Raasta",
         description: "Book authentic Vedic Poojas, Rudrabhishek, Bhat Pooja, Kaal Sarp Dosh Shanti & Baglamukhi Havan in Ujjain Mahakaleshwar & Omkareshwar. Certified Pandits, Live Video Pooja & Pilgrimage Packages.",
+        keywords: "Ujjain Pooja Booking, Mahakaleshwar Rudrabhishek, Kaal Sarp Dosh Pooja Ujjain, Mangalnath Bhat Pooja, Baglamukhi Havan Nalkheda, 84 Mahadev Yatra, Char Dham Yatra, Aastha Sey Raasta Seva",
         canonicalUrl: `${BASE}/`,
         ogImage: `${BASE}/assets/images/header_bg_spiritual_1786196057015.jpg`,
-        isKnownRoute: true
+        isKnownRoute: true,
+        jsonLdString: buildServerGraph([faqSchema]),
+        ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>Official Vedic Pooja Booking &amp; Spiritual Tours in Ujjain \u2014 Aastha Sey Raasta Seva</h1><p>Book authentic Vedic Poojas, Rudrabhishek, Mangalnath &amp; Angareshwar Bhat Pooja, Kaal Sarp Dosh Shanti, Baglamukhi Havan &amp; spiritual pilgrimage tours across Ujjain, Omkareshwar, and India.</p><nav><a href="/pooja-services">Pooja Services</a> | <a href="/spiritual-tours">Spiritual Tours</a> | <a href="/destinations">Destinations</a> | <a href="/faq">FAQ</a> | <a href="/site-map">Site Map</a> | <a href="/contact">Contact</a></nav></main>`
       };
     }
     if (cleanPath.startsWith("/pooja/")) {
       const slug = cleanPath.replace("/pooja/", "").trim();
       const pooja = initialPoojas.find((p) => p.slug === slug);
       if (pooja) {
-        const title = `${pooja.seoTitle || pooja.name} | Aastha Sey Raasta`;
+        const title = generatePoojaTitle(pooja);
         const description = pooja.metaDescription || pooja.shortDescription;
         const poojaImg = pooja.ogImage || pooja.featuredImage;
         const img = poojaImg?.startsWith("http") ? poojaImg : `${BASE}${poojaImg || "/assets/images/header_bg_spiritual_1786196057015.jpg"}`;
+        const keywords = dedupeKeywords([
+          pooja.focusKeyword,
+          pooja.primaryKeyword,
+          ...pooja.secondaryKeywords || [],
+          pooja.name,
+          pooja.templeName,
+          `${pooja.city || "Ujjain"} Pooja`
+        ]);
+        const poojaSchema = buildPoojaServiceSchema(pooja, initialSiteSettings);
+        const breadcrumbSchema = buildBreadcrumbSchema([
+          { name: "Home", url: "/" },
+          { name: "Pooja Services", url: "/pooja-services" },
+          { name: pooja.name, url: `/pooja/${pooja.slug}` }
+        ]);
+        const faqList = (pooja.faqs && pooja.faqs.length > 0 ? pooja.faqs : initialFAQs.slice(0, 5)).map((f) => ({
+          question: f.question,
+          answer: f.answer
+        }));
+        const faqSchema = buildFAQSchema(faqList);
+        const howToSchema = buildHowToSchema(pooja);
+        const ssrH1 = pooja.h1 || pooja.name;
+        const ssrSummary = pooja.quickAnswer || pooja.shortDescription || description;
+        const ssrLinks = (pooja.internalLinks || []).map((l) => `<a href="${escapeHtml(l.link)}">${escapeHtml(l.anchor)}</a>`).join(" | ");
         return {
           title,
           description,
-          canonicalUrl: `${BASE}/pooja/${pooja.slug}`,
+          keywords,
+          canonicalUrl: pooja.canonicalUrl || `${BASE}/pooja/${pooja.slug}`,
           ogImage: img,
-          isKnownRoute: true
+          isKnownRoute: true,
+          jsonLdString: buildServerGraph([poojaSchema, breadcrumbSchema, faqSchema, howToSchema]),
+          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(ssrH1)}</h1><p>${escapeHtml(ssrSummary)}</p><p><strong>Temple / Venue:</strong> ${escapeHtml(pooja.templeName || "Ujjain")}, ${escapeHtml(pooja.city || "Ujjain")}</p><p><strong>Arranged By:</strong> Aastha Sey Raasta Seva (78 Manipark Way, Ujjain | +91 9111099799)</p>${ssrLinks ? `<nav>${ssrLinks}</nav>` : ""}</main>`
         };
       }
     }
@@ -12130,15 +12681,30 @@ Sitemap: ${baseUrl}/sitemap.xml
       const slug = cleanPath.replace("/spiritual-tours/", "").trim();
       const tour = initialTours.find((t) => t.slug === slug);
       if (tour) {
-        const title = `${tour.seoTitle || tour.name} | Aastha Sey Raasta`;
+        const title = generateTourTitle(tour);
         const description = tour.metaDescription || tour.shortDescription;
         const img = tour.featuredImage?.startsWith("http") ? tour.featuredImage : `${BASE}${tour.featuredImage || "/assets/images/tour_ujjain_omkareshwar_1786196108956.jpg"}`;
+        const keywords = dedupeKeywords([
+          tour.focusKeyword,
+          ...tour.secondaryKeywords || [],
+          tour.name,
+          `${tour.startingPoint || "Ujjain"} Spiritual Tour`
+        ]);
+        const tourSchema = buildTourSchema(tour);
+        const breadcrumbSchema = buildBreadcrumbSchema([
+          { name: "Home", url: "/" },
+          { name: "Spiritual Tours", url: "/spiritual-tours" },
+          { name: tour.name, url: `/spiritual-tours/${tour.slug}` }
+        ]);
         return {
           title,
           description,
-          canonicalUrl: `${BASE}/spiritual-tours/${tour.slug}`,
+          keywords,
+          canonicalUrl: tour.canonicalUrl || `${BASE}/spiritual-tours/${tour.slug}`,
           ogImage: img,
-          isKnownRoute: true
+          isKnownRoute: true,
+          jsonLdString: buildServerGraph([tourSchema, breadcrumbSchema]),
+          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(tour.name)}</h1><p>${escapeHtml(description)}</p><p><strong>Duration:</strong> ${escapeHtml(tour.duration || "")} | <strong>Starting Point:</strong> ${escapeHtml(tour.startingPoint || "Ujjain")}</p></main>`
         };
       }
     }
@@ -12146,15 +12712,24 @@ Sitemap: ${baseUrl}/sitemap.xml
       const slug = cleanPath.replace("/destinations/", "").trim();
       const dest = initialDestinations.find((d) => d.slug === slug);
       if (dest) {
-        const title = `${dest.seoTitle || dest.name + " Temple & Travel Guide"} | Aastha Sey Raasta`;
+        const title = generateDestinationTitle(dest);
         const description = dest.metaDescription || dest.shortDescription;
         const img = dest.heroImage?.startsWith("http") ? dest.heroImage : `${BASE}${dest.heroImage || "/assets/images/header_bg_spiritual_1786196057015.jpg"}`;
+        const keywords = dedupeKeywords([dest.focusKeyword, dest.name, `${dest.name} Temple Guide`]);
+        const breadcrumbSchema = buildBreadcrumbSchema([
+          { name: "Home", url: "/" },
+          { name: "Destinations", url: "/destinations" },
+          { name: dest.name, url: `/destinations/${dest.slug}` }
+        ]);
         return {
           title,
           description,
+          keywords,
           canonicalUrl: `${BASE}/destinations/${dest.slug}`,
           ogImage: img,
-          isKnownRoute: true
+          isKnownRoute: true,
+          jsonLdString: buildServerGraph([breadcrumbSchema]),
+          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(dest.name)} Temple &amp; Travel Guide</h1><p>${escapeHtml(description)}</p></main>`
         };
       }
     }
@@ -12162,38 +12737,64 @@ Sitemap: ${baseUrl}/sitemap.xml
       const slug = cleanPath.replace("/blog/", "").trim();
       const blog = initialBlogPosts.find((b) => b.slug === slug);
       if (blog) {
-        const title = `${blog.seoTitle || blog.title} | Aastha Sey Raasta`;
+        const title = generateBlogTitle(blog);
         const description = blog.metaDescription || blog.excerpt;
         const img = blog.featuredImage?.startsWith("http") ? blog.featuredImage : `${BASE}${blog.featuredImage || "/assets/images/header_bg_spiritual_1786196057015.jpg"}`;
+        const keywords = dedupeKeywords([blog.focusKeyword, ...blog.secondaryKeywords || [], blog.title]);
+        const blogSchema = buildBlogSchema(blog);
+        const breadcrumbSchema = buildBreadcrumbSchema([
+          { name: "Home", url: "/" },
+          { name: "Blog", url: "/blog" },
+          { name: blog.title, url: `/blog/${blog.slug}` }
+        ]);
         return {
           title,
           description,
+          keywords,
           canonicalUrl: `${BASE}/blog/${blog.slug}`,
           ogImage: img,
-          isKnownRoute: true
+          isKnownRoute: true,
+          jsonLdString: buildServerGraph([blogSchema, breadcrumbSchema]),
+          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><article><h1>${escapeHtml(blog.title)}</h1><p>${escapeHtml(blog.quickAnswer || blog.excerpt)}</p></article></main>`
         };
       }
     }
     const staticMap = {
       "/pooja-services": {
         title: "Authentic Vedic Pooja Services in Ujjain | Aastha Sey Raasta",
-        description: "Book authentic Vedic Poojas in Ujjain including Rudrabhishek, Bhat Pooja at Angareshwar & Mangalnath, Mahamrityunjaya Jaap, Baglamukhi Havan, and Pitru Dosh Shanti.",
-        canonicalUrl: `${BASE}/pooja-services`
+        description: "Book Vedic Poojas in Ujjain: Rudrabhishek, Bhat Pooja at Mangalnath & Angareshwar, Kaal Sarp Dosh Shanti, Baglamukhi Havan & Pitru Shanti.",
+        keywords: "Ujjain Pooja Services, Mahakaleshwar Rudrabhishek, Bhat Pooja Mangalnath, Kaal Sarp Dosh Shanti Ujjain, Baglamukhi Havan Nalkheda, Pitru Dosh Shanti",
+        canonicalUrl: `${BASE}/pooja-services`,
+        h1: "Authentic Vedic Pooja Services in Ujjain",
+        extraHtml: `<ul>${initialPoojas.filter((p) => p.isPublished).map((p) => `<li><a href="/pooja/${escapeHtml(p.slug)}">${escapeHtml(p.name)}</a></li>`).join("")}</ul>`,
+        extraSchemas: [buildBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Pooja Services", url: "/pooja-services" }])]
       },
       "/spiritual-tours": {
         title: "Spiritual Tours & Yatra Packages in Ujjain | Aastha Sey Raasta",
         description: "Book customized spiritual pilgrimage tours in Ujjain, Omkareshwar, Baglamukhi Nalkheda, Indore, and Char Dham Uttarakhand with private AC transport and hotel stays.",
-        canonicalUrl: `${BASE}/spiritual-tours`
+        keywords: "Ujjain Spiritual Tours, Ujjain Omkareshwar Tour Package, Char Dham Yatra, Braj Dham Yatra, Pilgrimage Packages India",
+        canonicalUrl: `${BASE}/spiritual-tours`,
+        h1: "Spiritual Tours &amp; Yatra Packages in Ujjain",
+        extraHtml: `<ul>${initialTours.filter((t) => t.isPublished).map((t) => `<li><a href="/spiritual-tours/${escapeHtml(t.slug)}">${escapeHtml(t.name)}</a></li>`).join("")}</ul>`,
+        extraSchemas: [buildBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Spiritual Tours", url: "/spiritual-tours" }])]
       },
       "/destinations": {
         title: "Sacred Destinations & Temple Guides in Ujjain | Aastha Sey Raasta",
-        description: "Comprehensive temple guides and darshan timings for Ujjain Mahakaleshwar, Omkareshwar Jyotirlinga, Maa Baglamukhi Nalkheda, and Pashupatinath.",
-        canonicalUrl: `${BASE}/destinations`
+        description: "Comprehensive temple guides and darshan timings for Ujjain Mahakaleshwar, Omkareshwar Jyotirlinga, Maa Baglamukhi Nalkheda, and Indore.",
+        keywords: "Ujjain Temples, Mahakaleshwar Temple Guide, Omkareshwar Jyotirlinga, Baglamukhi Temple Nalkheda",
+        canonicalUrl: `${BASE}/destinations`,
+        h1: "Sacred Destinations &amp; Temple Guides",
+        extraHtml: `<ul>${initialDestinations.filter((d) => d.isPublished).map((d) => `<li><a href="/destinations/${escapeHtml(d.slug)}">${escapeHtml(d.name)}</a></li>`).join("")}</ul>`,
+        extraSchemas: [buildBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Destinations", url: "/destinations" }])]
       },
       "/blog": {
         title: "Spiritual Blog & Vedic Ritual Guides | Aastha Sey Raasta",
         description: "Read detailed articles on Rudrabhishek vidhi, Bhat Pooja significance at Mangalnath, Baglamukhi Havan Mahatmyam, and Ujjain pilgrimage tips.",
-        canonicalUrl: `${BASE}/blog`
+        keywords: "Ujjain Pooja Blog, Rudrabhishek Guide, Mangalnath Bhat Pooja Guide, Kaal Sarp Dosh Guide",
+        canonicalUrl: `${BASE}/blog`,
+        h1: "Spiritual Blog &amp; Vedic Ritual Guides",
+        extraHtml: `<ul>${initialBlogPosts.filter((b) => b.isPublished).map((b) => `<li><a href="/blog/${escapeHtml(b.slug)}">${escapeHtml(b.title)}</a></li>`).join("")}</ul>`,
+        extraSchemas: [buildBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Blog", url: "/blog" }])]
       },
       "/about-us": {
         title: "Vedic Brahmins & Pandit Seva Lineage in Ujjain | Aastha Sey Raasta",
@@ -12202,13 +12803,20 @@ Sitemap: ${baseUrl}/sitemap.xml
       },
       "/contact": {
         title: "Contact Ujjain Seva Kendra & Pandit Helpline | Aastha Sey Raasta",
-        description: "Reach out to Aastha Sey Raasta Seva at Mahakal Marg Ujjain for pooja reservations, gotra sankalp, and yatra guidance.",
+        description: "Reach out to Aastha Sey Raasta Seva at 78 Manipark Way, Ujjain (+91 9111099799 / WhatsApp +91 9516355155) for pooja reservations and yatra guidance.",
         canonicalUrl: `${BASE}/contact`
       },
       "/faq": {
         title: "Vedic Pooja & Pilgrimage FAQ | Questions & Answers | Aastha Sey Raasta",
         description: "Find verified answers to frequently asked questions about Mahakaleshwar Rudrabhishek, Mangalnath Bhat Pooja, Kaal Sarp Dosh Shanti, Pandit Gotra Sankalp, and Ujjain spiritual tours.",
-        canonicalUrl: `${BASE}/faq`
+        keywords: "Ujjain Pooja FAQ, Rudrabhishek Questions, Mangalnath Bhat Pooja FAQ, Kaal Sarp Dosh FAQ, Ujjain Pilgrimage Help",
+        canonicalUrl: `${BASE}/faq`,
+        h1: "Vedic Pooja &amp; Pilgrimage Frequently Asked Questions",
+        extraHtml: `<section>${initialFAQs.map((f) => `<h2>${escapeHtml(f.question)}</h2><p>${escapeHtml(f.answer)}</p>`).join("")}</section>`,
+        extraSchemas: [
+          buildFAQSchema(initialFAQs.map((f) => ({ question: f.question, answer: f.answer }))),
+          buildBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "FAQ", url: "/faq" }])
+        ]
       },
       "/testimonials": {
         title: "Devotee Testimonials & Reviews | Verified Experiences | Aastha Sey Raasta",
@@ -12243,7 +12851,11 @@ Sitemap: ${baseUrl}/sitemap.xml
       "/site-map": {
         title: "Complete Service & Yatra Directory Index | Aastha Sey Raasta",
         description: "Comprehensive Site Map of all Ujjain Pooja services, Spiritual Yatra packages, Temple destination guides, and Vedic blog articles.",
-        canonicalUrl: `${BASE}/site-map`
+        keywords: "Ujjain Sitemap, Aastha Sey Raasta Site Map, All Ujjain Poojas, All Spiritual Tours",
+        canonicalUrl: `${BASE}/site-map`,
+        h1: "Complete Pooja Services &amp; Spiritual Yatra Directory",
+        extraHtml: `<section><h2>Pooja Services</h2><ul>${initialPoojas.filter((p) => p.isPublished).map((p) => `<li><a href="/pooja/${escapeHtml(p.slug)}">${escapeHtml(p.name)}</a></li>`).join("")}</ul><h2>Spiritual Tours</h2><ul>${initialTours.filter((t) => t.isPublished).map((t) => `<li><a href="/spiritual-tours/${escapeHtml(t.slug)}">${escapeHtml(t.name)}</a></li>`).join("")}</ul><h2>Destinations &amp; Guides</h2><ul>${initialDestinations.filter((d) => d.isPublished).map((d) => `<li><a href="/destinations/${escapeHtml(d.slug)}">${escapeHtml(d.name)}</a></li>`).join("")}${initialBlogPosts.filter((b) => b.isPublished).map((b) => `<li><a href="/blog/${escapeHtml(b.slug)}">${escapeHtml(b.title)}</a></li>`).join("")}</ul></section>`,
+        extraSchemas: [buildBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Site Map", url: "/site-map" }])]
       },
       "/gallery": {
         title: "Spiritual Photo Gallery - Sacred Darshan & Vedic Pooja Photos | Aastha Sey Raasta",
@@ -12252,10 +12864,16 @@ Sitemap: ${baseUrl}/sitemap.xml
       }
     };
     if (staticMap[cleanPath]) {
+      const s = staticMap[cleanPath];
       return {
-        ...staticMap[cleanPath],
+        title: s.title,
+        description: s.description,
+        keywords: s.keywords,
+        canonicalUrl: s.canonicalUrl,
         ogImage: `${BASE}/assets/images/header_bg_spiritual_1786196057015.jpg`,
-        isKnownRoute: true
+        isKnownRoute: true,
+        jsonLdString: buildServerGraph(s.extraSchemas || []),
+        ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${s.h1 || escapeHtml(s.title)}</h1><p>${escapeHtml(s.description)}</p>${s.extraHtml || ""}</main>`
       };
     }
     if (cleanPath.startsWith("/admin") || cleanPath.startsWith("/dashboard")) {
@@ -12287,11 +12905,22 @@ Sitemap: ${baseUrl}/sitemap.xml
   function renderHtmlWithMeta(templateHtml, reqPath) {
     const meta = getRouteMetadata(reqPath);
     let html = templateHtml;
-    html = html.replace(/<title>.*?<\/title>/i, `<title>${meta.title}</title>`);
+    html = html.replace(/<title>.*?<\/title>/i, `<title>${escapeHtml(meta.title)}</title>`);
     html = html.replace(
       /<meta\s+name=["']description["']\s+content=["'][^"']*["']\s*\/?>/i,
-      `<meta name="description" content="${meta.description.replace(/"/g, "&quot;")}" />`
+      `<meta name="description" content="${escapeHtml(meta.description)}" />`
     );
+    if (meta.keywords) {
+      if (/<meta\s+name=["']keywords["']/i.test(html)) {
+        html = html.replace(
+          /<meta\s+name=["']keywords["']\s+content=["'][^"']*["']\s*\/?>/i,
+          `<meta name="keywords" content="${escapeHtml(meta.keywords)}" />`
+        );
+      } else {
+        html = html.replace("</head>", `    <meta name="keywords" content="${escapeHtml(meta.keywords)}" />
+  </head>`);
+      }
+    }
     const robotsContent = meta.robots || "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1";
     if (html.includes('<meta name="robots"')) {
       html = html.replace(
@@ -12312,17 +12941,41 @@ Sitemap: ${baseUrl}/sitemap.xml
     if (meta.ogImage) {
       html = html.replace(
         /<meta\s+property=["']og:image["']\s+content=["'][^"']*["']\s*\/?>/i,
-        `<meta property="og:image" content="${meta.ogImage}" />`
+        `<meta property="og:image" content="${escapeHtml(meta.ogImage)}" />`
+      );
+      html = html.replace(
+        /<meta\s+name=["']twitter:image["']\s+content=["'][^"']*["']\s*\/?>/i,
+        `<meta name="twitter:image" content="${escapeHtml(meta.ogImage)}" />`
       );
     }
     html = html.replace(
       /<meta\s+property=["']og:title["']\s+content=["'][^"']*["']\s*\/?>/i,
-      `<meta property="og:title" content="${meta.title.replace(/"/g, "&quot;")}" />`
+      `<meta property="og:title" content="${escapeHtml(meta.title)}" />`
     );
     html = html.replace(
       /<meta\s+property=["']og:description["']\s+content=["'][^"']*["']\s*\/?>/i,
-      `<meta property="og:description" content="${meta.description.replace(/"/g, "&quot;")}" />`
+      `<meta property="og:description" content="${escapeHtml(meta.description)}" />`
     );
+    html = html.replace(
+      /<meta\s+name=["']twitter:title["']\s+content=["'][^"']*["']\s*\/?>/i,
+      `<meta name="twitter:title" content="${escapeHtml(meta.title)}" />`
+    );
+    html = html.replace(
+      /<meta\s+name=["']twitter:description["']\s+content=["'][^"']*["']\s*\/?>/i,
+      `<meta name="twitter:description" content="${escapeHtml(meta.description)}" />`
+    );
+    if (!/<meta\s+property=["']og:url["']/i.test(html)) {
+      html = html.replace("</head>", `    <meta property="og:url" content="${escapeHtml(meta.canonicalUrl)}" />
+  </head>`);
+    }
+    if (meta.jsonLdString) {
+      const schemaTag = `    <script type="application/ld+json" id="seo-schema">${meta.jsonLdString}</script>
+`;
+      html = html.replace("</head>", `${schemaTag}  </head>`);
+    }
+    if (meta.ssrBodyHtml && html.includes('<div id="root"></div>')) {
+      html = html.replace('<div id="root"></div>', `<div id="root">${meta.ssrBodyHtml}</div>`);
+    }
     return {
       html,
       status: meta.isKnownRoute ? 200 : 404

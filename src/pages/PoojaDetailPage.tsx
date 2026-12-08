@@ -300,15 +300,29 @@ export const PoojaDetailPage: React.FC<PoojaDetailPageProps> = ({ slug, onOpenBo
   return (
     <div className="min-h-screen bg-[#FFFDF8] dark:bg-[#151312] text-stone-900 dark:text-stone-100">
 
-      {/* SEO Head — all existing signals preserved exactly */}
+      {/* SEO Head — all existing signals preserved + full focus/primary/secondary keywords */}
       <SEOHead
         title={generatePoojaTitle(pooja)}
         description={pooja.metaDescription || pooja.shortDescription}
-        keywords={
-          pooja.focusKeyword
-            ? `${pooja.focusKeyword}, ${pooja.name}, ${pooja.templeName}, ${pooja.city} Pooja`
-            : `${pooja.name}, ${pooja.templeName}, Ujjain Pooja Booking`
-        }
+        keywords={(() => {
+          const rawList = [
+            pooja.focusKeyword,
+            pooja.primaryKeyword,
+            ...(pooja.secondaryKeywords || []),
+            pooja.name,
+            pooja.templeName,
+            `${pooja.city || 'Ujjain'} Pooja`,
+          ].filter((k): k is string => Boolean(k && k.trim()));
+          const seen = new Set<string>();
+          return rawList
+            .filter((k) => {
+              const low = k.trim().toLowerCase();
+              if (seen.has(low)) return false;
+              seen.add(low);
+              return true;
+            })
+            .join(', ');
+        })()}
         canonicalUrl={
           pooja.canonicalUrl ||
           `${typeof window !== 'undefined' ? window.location.origin : 'https://aasthasaysrasta.com'}/pooja/${pooja.slug}`

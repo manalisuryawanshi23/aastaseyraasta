@@ -1150,8 +1150,14 @@ export const AdminServicesManager: React.FC = () => {
                       <label className="block font-semibold text-stone-700 dark:text-stone-300 mb-1">Focus Keyword</label>
                       <input
                         type="text"
-                        value={editingPooja.focusKeyword || ''}
-                        onChange={(e) => setEditingPooja({ ...editingPooja, focusKeyword: e.target.value })}
+                        value={editingPooja.focusKeyword || editingPooja.primaryKeyword || ''}
+                        onChange={(e) =>
+                          setEditingPooja({
+                            ...editingPooja,
+                            focusKeyword: e.target.value,
+                            primaryKeyword: e.target.value,
+                          })
+                        }
                         placeholder="Rudrabhishek Pooja Ujjain"
                         className="w-full p-2 rounded-lg border border-stone-300 dark:border-stone-700 bg-white dark:bg-stone-900"
                       />

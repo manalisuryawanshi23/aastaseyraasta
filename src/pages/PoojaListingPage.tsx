@@ -93,8 +93,8 @@ export const PoojaListingPage: React.FC<PoojaListingPageProps> = ({ onOpenBookin
     <div className="max-w-7xl mx-auto px-4 py-8 space-y-8">
       <SEOHead
         title={generatePoojaListingTitle(activeCategoryName, searchTerm)}
-        description="Book authentic Vedic Poojas in Ujjain including Rudrabhishek, Bhat Pooja at Angareshwar & Mangalnath, Mahamrityunjaya Jaap, Baglamukhi Havan, and Pitru Dosh Shanti."
-        keywords="Ujjain Pooja Services, Mahakaleshwar Rudrabhishek, Bhat Pooja Mangalnath, Baglamukhi Havan Nalkheda, Pitru Dosh Shanti"
+        description="Book Vedic Poojas in Ujjain: Rudrabhishek, Bhat Pooja at Mangalnath & Angareshwar, Kaal Sarp Dosh Shanti, Baglamukhi Havan & Pitru Shanti."
+        keywords="Ujjain Pooja Services, Mahakaleshwar Rudrabhishek, Bhat Pooja Mangalnath, Kaal Sarp Dosh Shanti Ujjain, Baglamukhi Havan Nalkheda, Pitru Dosh Shanti"
         canonicalUrl="https://aasthasaysrasta.com/pooja-services"
         ogImage="/assets/images/pooja_rudrabhishek_1786196070818.jpg"
         ogImageAlt="Vedic Pooja Services in Ujjain Mahakaleshwar"

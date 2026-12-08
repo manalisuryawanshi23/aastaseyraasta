@@ -49,11 +49,14 @@ results['PoojaService'] = {
   offersType: ps.offers['@type'],
   offersPriceRange: `₹${ps.offers.lowPrice} - ₹${ps.offers.highPrice}`,
   offersSeller: ps.offers.seller?.name,
-  ratingValue: ps.aggregateRating?.ratingValue,
-  reviewCount: ps.aggregateRating?.reviewCount,
   areaServedType: ps.areaServed?.['@type'],
   hasInvalidLocationProperty: 'location' in ps,
-  valid: ps['@type'] === 'Service' && !('location' in ps) && ps.provider.telephone.includes('9111099799'),
+  hasInvalidServiceAggregateRating: 'aggregateRating' in ps,
+  valid:
+    ps['@type'] === 'Service' &&
+    !('location' in ps) &&
+    !('aggregateRating' in ps) &&
+    ps.provider.telephone.includes('9111099799'),
 };
 
 // 4. HowTo

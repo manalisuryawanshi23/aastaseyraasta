@@ -159,7 +159,13 @@ export default function App() {
     }
 
     if (path.startsWith('/pooja/')) {
-      const slug = path.replace('/pooja/', '').trim();
+      const rawSlug = path.replace('/pooja/', '').trim();
+      const poojaAliases: Record<string, string> = {
+        'bhat-pooja-mangalnath': 'bhat-pooja-mangalnath-ujjain',
+        'angarak-dosh': 'angarak-dosh-pooja-ujjain',
+        'bhat-pooja-angareshwar': 'bhat-pooja-angareshwar-ujjain',
+      };
+      const slug = poojaAliases[rawSlug] || rawSlug;
       if (slug) return <PoojaDetailPage slug={slug} onOpenBooking={handleOpenBooking} />;
       return <PoojaListingPage onOpenBooking={handleOpenBooking} />;
     }
@@ -198,6 +204,9 @@ export default function App() {
 
     if (path.startsWith('/destinations/')) {
       const slug = path.replace('/destinations/', '').trim();
+      if (slug === 'varanasi') {
+        return <TourDetailPage slug="varanasi-prayagraj-ayodhya-tour-package" onOpenBooking={handleOpenBooking} />;
+      }
       if (slug) return <DestinationDetailPage slug={slug} onOpenBooking={handleOpenBooking} />;
       return <DestinationListingPage onOpenBooking={handleOpenBooking} />;
     }
@@ -207,7 +216,11 @@ export default function App() {
     }
 
     if (path.startsWith('/blog/')) {
-      const slug = path.replace('/blog/', '').trim();
+      const rawSlug = path.replace('/blog/', '').trim();
+      const slug =
+        rawSlug === 'mangalnath-bhat-pooja-ujjain-guide'
+          ? 'mangalnath-bhat-pooja-mangal-dosh-remedy-guide'
+          : rawSlug;
       if (slug) return <BlogDetailPage slug={slug} />;
       return <BlogListingPage />;
     }

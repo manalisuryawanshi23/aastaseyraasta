@@ -276,13 +276,6 @@ export function buildPoojaServiceSchema(
       '@type': 'AdministrativeArea',
       name: `${temple}, ${cityName}, Madhya Pradesh, India`,
     },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.9',
-      reviewCount: '142',
-      bestRating: '5',
-      worstRating: '1',
-    },
     termsOfService: `${baseUrl}/terms-and-conditions`,
     offers: {
       '@type': 'AggregateOffer',
