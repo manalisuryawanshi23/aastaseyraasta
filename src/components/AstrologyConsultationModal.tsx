@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { StoreService } from '../services/store';
 import { PreferredCallbackTime } from '../types';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 import {
   X,
   Sparkles,
@@ -135,9 +136,10 @@ export const AstrologyConsultationModal: React.FC<AstrologyConsultationModalProp
 
     const message = `Jai Shree Mahakal 🙏\n\nI would like to request a Free Astrology Consultation.\n\nName: ${fullName.trim()}\nAge: ${age.trim()}\nDate of Birth: ${dob.trim()}\nBirth Time: ${birthTime.trim()}\nBirth Place: ${birthPlace.trim()}\nMobile: ${mobile.trim()}\n\nMy Concern:\n${concern.trim()}\n\nPreferred Callback Time:\n${timeLabel}\n\nThank you.`;
 
-    const rawPhone = settings.whatsappNumber || settings.phone1 || '+919826000000';
-    const cleanPhone = rawPhone.replace(/[^0-9]/g, '');
-    const url = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
+    const url = buildWhatsAppUrl({
+      phone: settings.whatsappNumber || settings.phone1,
+      text: message,
+    });
     window.open(url, '_blank');
     onClose();
   };

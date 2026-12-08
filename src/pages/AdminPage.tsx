@@ -17,6 +17,7 @@ import { AdminSpecialOffersManager } from '../components/admin/AdminSpecialOffer
 import { AdminAstrologyConsultations } from '../components/admin/AdminAstrologyConsultations';
 import { AdminDbStatusBanner } from '../components/admin/AdminDbStatusBanner';
 import { apiGet, apiPost, apiPut, apiDelete } from '../services/apiService';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 import {
   Lock,
   Users,
@@ -1436,9 +1437,10 @@ export const AdminPage: React.FC<AdminPageProps> = ({ defaultPath }) => {
 
                           <td className="p-4 text-right space-x-2 whitespace-nowrap">
                             <a
-                              href={`https://wa.me/${lead.whatsapp || lead.phone.replace(/[^0-9]/g, '')}?text=Jai%20Shree%20Mahakal%20${encodeURIComponent(
-                                lead.name
-                              )},%20greeting%20from%20Aastha%20Sey%20Raasta%20Seva%20Ujjain.`}
+                              href={buildWhatsAppUrl({
+                                phone: lead.whatsapp || lead.phone,
+                                text: `Jai Shree Mahakal ${lead.name}, greeting from Aastha Sey Raasta Seva Ujjain.`,
+                              })}
                               target="_blank"
                               rel="noopener noreferrer"
                               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-colors shadow-sm"

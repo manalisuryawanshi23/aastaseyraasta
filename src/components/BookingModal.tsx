@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import { StoreService } from '../services/store';
 import { useLanguage } from '../context/LanguageContext';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 
 interface BookingModalProps {
   isOpen: boolean;
@@ -405,7 +406,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
     const text = language === 'hi'
       ? `जय श्री महाकाल 🙏\n*आस्था से रास्ता सेवा बुकिंग एवं पूछताछ*\n\n*नाम:* ${name || 'भक्त'}\n*फोन:* ${phone}\n*सेवा प्रकार:* ${serviceType} - ${serviceName || 'सामान्य'}\n*इच्छित तिथि:* ${preferredDate || 'विचारणीय'}\n*भक्तों की संख्या:* ${Number(numberOfPeople) || 1}${gotra ? '\n*गोत्र:* ' + gotra : ''}${message ? '\n*नोट:* ' + message : ''}\n\nकृपया बुकिंग प्रक्रिया एवं विधि विवरण साझा करें।`
       : `Jai Shree Mahakal 🙏\n*Aastha Sey Raasta Seva Booking Enquiry*\n\n*Name:* ${name || 'Devotee'}\n*Phone:* ${phone}\n*Service:* ${serviceType} - ${serviceName || 'General'}\n*Preferred Date:* ${preferredDate || 'To be decided'}\n*No. of Devotees:* ${Number(numberOfPeople) || 1}${gotra ? '\n*Gotra:* ' + gotra : ''}${message ? '\n*Note:* ' + message : ''}\n\nPlease share booking procedure and vidhi details.`;
-    return `https://wa.me/${settings.whatsappNumber}?text=${encodeURIComponent(text)}`;
+    return buildWhatsAppUrl({ phone: settings.whatsappNumber, text });
   };
 
   return (

@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import {
   buildOrganizationSchema,
   buildWebSiteSchema,
+  normalizeCanonicalUrl,
 } from '../utils/seoSchemas';
 import { formatTitleWithBrand } from '../utils/seoTitles';
 import { StoreService } from '../services/store';
@@ -47,7 +48,8 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
     };
 
     const origin = typeof window !== 'undefined' ? window.location.origin : 'https://aasthasaysrasta.com';
-    const currentUrl = canonicalUrl || (typeof window !== 'undefined' ? window.location.href.split('?')[0] : origin);
+    const rawCurrentUrl = canonicalUrl || (typeof window !== 'undefined' ? window.location.href.split('?')[0] : origin);
+    const currentUrl = normalizeCanonicalUrl(rawCurrentUrl);
 
     // Resolve absolute image URL for Social Media previews (WhatsApp, Facebook, Twitter, LinkedIn, iMessage)
     const resolveImageUrl = (img?: string): string => {

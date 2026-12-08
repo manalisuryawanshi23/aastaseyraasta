@@ -66,6 +66,7 @@ import { useTheme } from '../context/ThemeContext';
 import { SpecialOfferMarquee } from './SpecialOfferMarquee';
 import { usePwaInstall } from '../hooks/usePwaInstall';
 import { PWAInstallModal } from './PWAInstallModal';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 
 interface NavbarProps {
   onOpenBooking: (type?: 'Pooja' | 'Tour', name?: string) => void;
@@ -229,7 +230,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onOpenSearch }) =
               <span className="font-mono hidden sm:inline">{settings.phone1}</span>
             </a>
             <a
-              href={`https://wa.me/${settings.whatsappNumber}`}
+              href={buildWhatsAppUrl({ phone: settings.whatsappNumber })}
               target="_blank"
               rel="noopener noreferrer"
               className="hidden sm:flex items-center gap-1 text-emerald-400 font-medium hover:text-emerald-300 transition-colors"
@@ -1071,7 +1072,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onOpenSearch }) =
             {/* Drawer Footer Contact Section */}
             <div className="p-4 border-t border-stone-800 bg-stone-950/80 space-y-2 shrink-0">
               <a
-                href={`https://wa.me/${settings.whatsappNumber}`}
+                href={buildWhatsAppUrl({ phone: settings.whatsappNumber })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white font-semibold text-xs flex items-center justify-center gap-2 transition-colors min-h-[48px] shadow-sm shadow-emerald-950/40"

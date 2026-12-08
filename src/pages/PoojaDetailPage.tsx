@@ -10,6 +10,7 @@ import { AuspiciousCountdownTimer } from '../components/AuspiciousCountdownTimer
 import { FadeIn } from '../components/FadeIn';
 import { useLanguage } from '../context/LanguageContext';
 import { generatePoojaTitle } from '../utils/seoTitles';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 import {
   Flame,
   MapPin,
@@ -429,9 +430,10 @@ export const PoojaDetailPage: React.FC<PoojaDetailPageProps> = ({ slug, onOpenBo
                   {language === 'hi' ? 'अभी पूछताछ करें →' : 'ENQUIRE NOW →'}
                 </button>
                 <a
-                  href={`https://wa.me/${settings?.whatsappNumber || '9111099799'}?text=${encodeURIComponent(
-                    `Jai Shree Mahakal 🙏\nI would like to enquire about ${pooja.name}. Please share the available arrangements and pricing.`
-                  )}`}
+                  href={buildWhatsAppUrl({
+                    phone: settings?.whatsappNumber,
+                    text: `Jai Shree Mahakal 🙏\nI would like to enquire about ${pooja.name}. Please share the available arrangements and pricing.`,
+                  })}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto py-3 px-8 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer"
@@ -868,9 +870,10 @@ export const PoojaDetailPage: React.FC<PoojaDetailPageProps> = ({ slug, onOpenBo
                 <span>{language === 'hi' ? 'मूल्य हेतु पूछताछ करें' : 'ENQUIRE FOR PRICE'}</span>
               </button>
               <a
-                href={`https://wa.me/${settings?.whatsappNumber || '9111099799'}?text=${encodeURIComponent(
-                  `Jai Shree Mahakal 🙏\nI would like to enquire about ${pooja.name}. Please share the available arrangements and pricing.`
-                )}`}
+                href={buildWhatsAppUrl({
+                  phone: settings?.whatsappNumber,
+                  text: `Jai Shree Mahakal 🙏\nI would like to enquire about ${pooja.name}. Please share the available arrangements and pricing.`,
+                })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm transition-colors cursor-pointer"
@@ -1170,9 +1173,10 @@ export const PoojaDetailPage: React.FC<PoojaDetailPageProps> = ({ slug, onOpenBo
                 {language === 'hi' ? 'अभी पूछताछ करें' : 'ENQUIRE NOW'}
               </button>
               <a
-                href={`https://wa.me/${settings?.whatsappNumber || '9111099799'}?text=${encodeURIComponent(
-                  `Jai Shree Mahakal 🙏\nI would like to enquire about ${pooja.name}. Please share the available arrangements and pricing.`
-                )}`}
+                href={buildWhatsAppUrl({
+                  phone: settings?.whatsappNumber,
+                  text: `Jai Shree Mahakal 🙏\nI would like to enquire about ${pooja.name}. Please share the available arrangements and pricing.`,
+                })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto py-3.5 px-8 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-medium text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer"

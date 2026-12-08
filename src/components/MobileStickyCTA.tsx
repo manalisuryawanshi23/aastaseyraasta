@@ -2,6 +2,7 @@ import React from 'react';
 import { Phone, MessageSquare, Sparkles } from 'lucide-react';
 import { StoreService } from '../services/store';
 import { useLanguage } from '../context/LanguageContext';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 
 interface MobileStickyCTAProps {
   onOpenBooking: () => void;
@@ -25,9 +26,10 @@ export const MobileStickyCTA: React.FC<MobileStickyCTAProps> = ({ onOpenBooking 
 
         {/* WhatsApp */}
         <a
-          href={`https://wa.me/${settings.whatsappNumber}?text=${encodeURIComponent(
-            'Jai Shree Mahakal 🙏 I would like to enquire about Pooja / Yatra services.'
-          )}`}
+          href={buildWhatsAppUrl({
+            phone: settings.whatsappNumber,
+            text: 'Jai Shree Mahakal 🙏 I would like to enquire about Pooja / Yatra services.',
+          })}
           target="_blank"
           rel="noopener noreferrer"
           className="py-2.5 px-3 rounded-xl bg-emerald-600 text-white font-medium text-xs flex items-center justify-center gap-1.5 hover:bg-emerald-700 transition-colors shadow-sm"

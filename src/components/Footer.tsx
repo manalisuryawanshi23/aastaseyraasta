@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import { StoreService } from '../services/store';
 import { useLanguage } from '../context/LanguageContext';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 import { LocalBusinessSchema } from './LocalBusinessSchema';
 
 export const Footer: React.FC = () => {
@@ -94,7 +95,7 @@ export const Footer: React.FC = () => {
     },
     {
       label: language === 'hi' ? 'हमें क्यों चुनें' : 'Why Choose Our Pandits',
-      href: '/why-choose-us',
+      href: '/about-us',
       icon: ShieldCheck,
     },
     {
@@ -121,19 +122,19 @@ export const Footer: React.FC = () => {
     },
     {
       label: language === 'hi' ? 'महाकाल भस्म आरती दर्शन गाइड' : 'Mahakaleshwar Bhasma Aarti Timings',
-      href: '/blog/mahakal-bhasma-aarti-booking-guide',
+      href: '/blog/mahakaleshwar-bhasma-aarti-booking-timings-guide',
     },
     {
       label: language === 'hi' ? 'मंगलनाथ भात पूजा विधि व लाभ' : 'Mangalnath Bhat Pooja Vidhi',
-      href: '/blog/mangalnath-bhat-pooja-ujjain-guide',
+      href: '/blog/mangalnath-bhat-pooja-mangal-dosh-remedy-guide',
     },
     {
       label: language === 'hi' ? 'कालसर्प दोष निवारण महत्व' : 'Kaal Sarp Dosh Nivaran Significance',
-      href: '/blog/kaal-sarp-dosh-ujjain-complete-guide',
+      href: '/blog/kaal-sarp-dosh-shanti-pooja-ujjain-guide',
     },
     {
       label: language === 'hi' ? 'ओंकारेश्वर यात्रा यात्रा मार्गदर्शिका' : 'Omkareshwar Yatra Travel Guide',
-      href: '/blog/omkareshwar-jyotirlinga-yatra-guide',
+      href: '/blog/ujjain-to-omkareshwar-tour-itinerary-guide',
     },
   ];
 
@@ -189,7 +190,7 @@ export const Footer: React.FC = () => {
             {/* Quick Action Contact Buttons */}
             <div className="flex flex-wrap gap-2 pt-1">
               <a
-                href={`https://wa.me/${settings.whatsappNumber}`}
+                href={buildWhatsAppUrl({ phone: settings.whatsappNumber })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-3 py-1.5 rounded-lg bg-emerald-600/90 hover:bg-emerald-600 text-white text-xs font-medium flex items-center gap-1.5 transition-colors shadow-xs"

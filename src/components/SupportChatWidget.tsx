@@ -16,6 +16,7 @@ import {
   ArrowRight
 } from 'lucide-react';
 import { StoreService } from '../services/store';
+import { buildWhatsAppUrl, formatWhatsAppDisplay } from '../utils/whatsapp';
 
 interface Message {
   id: string;
@@ -183,7 +184,7 @@ export const SupportChatWidget: React.FC<SupportChatWidgetProps> = ({ onOpenBook
       timestamp: timeStr,
       action: {
         type: 'whatsapp',
-        label: 'Chat on WhatsApp (+91 ' + settings.whatsappNumber + ')',
+        label: 'Chat on WhatsApp (' + formatWhatsAppDisplay(settings.whatsappNumber) + ')',
       },
     };
   };
@@ -195,9 +196,10 @@ export const SupportChatWidget: React.FC<SupportChatWidgetProps> = ({ onOpenBook
       setIsOpen(false);
     } else if (action.type === 'whatsapp') {
       window.open(
-        `https://wa.me/${settings.whatsappNumber}?text=${encodeURIComponent(
-          'Jai Shri Mahakal! I have a question regarding Pooja availability and booking.'
-        )}`,
+        buildWhatsAppUrl({
+          phone: settings.whatsappNumber,
+          text: 'Jai Shri Mahakal! I have a question regarding Pooja availability and booking.',
+        }),
         '_blank'
       );
     }

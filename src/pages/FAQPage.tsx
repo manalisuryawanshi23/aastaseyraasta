@@ -5,6 +5,7 @@ import { Breadcrumbs } from '../components/Breadcrumbs';
 import { FadeIn } from '../components/FadeIn';
 import { buildFAQSchema, buildBreadcrumbSchema } from '../utils/seoSchemas';
 import { renderFormattedText } from '../utils/formatText';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 import { useLanguage } from '../context/LanguageContext';
 import {
   HelpCircle,
@@ -208,7 +209,10 @@ export const FAQPage: React.FC<FAQPageProps> = ({ onOpenBooking }) => {
         </div>
         <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
           <a
-            href={`https://wa.me/${settings.whatsappNumber}?text=${encodeURIComponent('Namaste, I have a question regarding Vedic Pooja / Spiritual Tour.')}`}
+            href={buildWhatsAppUrl({
+              phone: settings.whatsappNumber,
+              text: 'Namaste, I have a question regarding Vedic Pooja / Spiritual Tour.',
+            })}
             target="_blank"
             rel="noopener noreferrer"
             className="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-2 transition-colors shadow-md"

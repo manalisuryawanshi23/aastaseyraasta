@@ -3,6 +3,7 @@ import { StoreService } from '../services/store';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { SEOHead } from '../components/SEOHead';
 import { generateBlogTitle } from '../utils/seoTitles';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 import { BlogCard } from '../components/BlogCard';
 import { ReadingProgressBar } from '../components/ReadingProgressBar';
 import { SocialShareButtons } from '../components/SocialShareButtons';
@@ -306,7 +307,6 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({ slug }) => {
 
   const post = StoreService.getBlogPostBySlug(slug);
   const settings = StoreService.getSettings();
-  const whatsappNum = settings?.whatsappNumber || '919111099799';
   const phoneNum = settings?.phone1 || '+91 9111099799';
 
   if (!post) {
@@ -532,7 +532,10 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({ slug }) => {
           </div>
           <div className="flex flex-wrap items-center gap-3 pt-2">
             <a
-              href={`https://wa.me/${whatsappNum}?text=${encodeURIComponent(`Namaste, I read your article "${post.title}" and would like to consult with an Acharya regarding pooja and tour booking.`)}`}
+              href={buildWhatsAppUrl({
+                phone: settings?.whatsappNumber,
+                text: `Namaste, I read your article "${post.title}" and would like to consult with an Acharya regarding pooja and tour booking.`,
+              })}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-medium text-xs sm:text-sm shadow-sm transition-colors"

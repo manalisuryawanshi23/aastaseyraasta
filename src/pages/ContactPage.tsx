@@ -4,6 +4,7 @@ import { Breadcrumbs } from '../components/Breadcrumbs';
 import { SEOHead } from '../components/SEOHead';
 import { Phone, Mail, MapPin, MessageSquare, Send, CheckCircle2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { buildWhatsAppUrl, formatWhatsAppDisplay } from '../utils/whatsapp';
 
 export const ContactPage: React.FC = () => {
   const settings = StoreService.getSettings();
@@ -110,12 +111,12 @@ export const ContactPage: React.FC = () => {
                     {language === 'hi' ? 'व्हाट्सएप सहायता:' : 'WhatsApp Support:'}
                   </div>
                   <a
-                    href={`https://wa.me/${settings.whatsappNumber ? settings.whatsappNumber.replace(/\D/g, '') : '919516355155'}`}
+                    href={buildWhatsAppUrl({ phone: settings.whatsappNumber })}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-emerald-800 dark:text-emerald-400 font-medium hover:underline"
                   >
-                    +91 {settings.whatsappNumber ? settings.whatsappNumber.replace(/^(\+91|91)/, '') : '9516355155'} {language === 'hi' ? '(त्वरित उत्तर)' : '(Instant Response)'}
+                    {formatWhatsAppDisplay(settings.whatsappNumber)} {language === 'hi' ? '(त्वरित उत्तर)' : '(Instant Response)'}
                   </a>
                 </div>
               </div>

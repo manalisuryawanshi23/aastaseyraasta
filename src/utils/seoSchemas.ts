@@ -20,6 +20,31 @@ export function getBaseUrl(): string {
 }
 
 /**
+ * Normalizes a canonical URL to the primary https://aasthasaysrasta.com domain
+ * (correcting legacy aasthaserasta.com, http://, www., and trailing slashes).
+ */
+export function normalizeCanonicalUrl(url?: string | null, fallbackPath = ''): string {
+  const cleanFallback = fallbackPath
+    ? `${DEFAULT_BASE_URL}${fallbackPath.startsWith('/') ? fallbackPath : `/${fallbackPath}`}`
+    : DEFAULT_BASE_URL;
+  const raw = (url || '').trim() || cleanFallback;
+
+  let normalized = raw
+    .replace(/^https?:\/\/(?:www\.)?aasthaserasta\.com/i, DEFAULT_BASE_URL)
+    .replace(/^https?:\/\/(?:www\.)?aasthasaysrasta\.com/i, DEFAULT_BASE_URL);
+
+  if (normalized.startsWith('/')) {
+    normalized = `${DEFAULT_BASE_URL}${normalized}`;
+  }
+
+  if (normalized.length > `${DEFAULT_BASE_URL}/`.length && normalized.endsWith('/')) {
+    normalized = normalized.slice(0, -1);
+  }
+
+  return normalized;
+}
+
+/**
  * Organization & LocalBusiness JSON-LD Schema
  */
 export function buildLocalBusinessSchema(customSettings?: any) {
@@ -70,7 +95,7 @@ export function buildLocalBusinessSchema(customSettings?: any) {
       latitude: 23.1827,
       longitude: 75.7682,
     },
-    hasMap: 'https://maps.google.com/?q=23.1827,75.7682',
+    hasMap: customSettings?.googleBusinessProfile || 'https://share.google/K9C4Q4j0IYF7hrtLj',
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',

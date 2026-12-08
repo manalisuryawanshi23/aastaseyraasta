@@ -3,6 +3,8 @@ import { StoreService } from '../services/store';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { SEOHead } from '../components/SEOHead';
 import { generateTourTitle } from '../utils/seoTitles';
+import { normalizeCanonicalUrl } from '../utils/seoSchemas';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 import { TourCard } from '../components/TourCard';
 import { FavoriteButton } from '../components/FavoriteButton';
 import { SocialShareButtons } from '../components/SocialShareButtons';
@@ -431,7 +433,7 @@ export const TourDetailPage: React.FC<TourDetailPageProps> = ({ slug, onOpenBook
         title={tour.seoTitle || generateTourTitle(tour)}
         description={tour.metaDescription || tour.shortDescription}
         keywords={tour.focusKeyword ? `${tour.focusKeyword}, ${tour.name}, ${tour.startingPoint} Tour` : `${tour.name}, Spiritual Yatra, Ujjain Pilgrimage Package`}
-        canonicalUrl={tour.canonicalUrl || `https://aasthasaysrasta.com/spiritual-tours/${tour.slug}`}
+        canonicalUrl={normalizeCanonicalUrl(tour.canonicalUrl, `/spiritual-tours/${tour.slug}`)}
         ogImage={tour.featuredImage}
         ogImageAlt={`${tour.name} - ${tour.startingPoint}`}
         jsonLd={[tourSchema, breadcrumbSchema, finalFaqSchema]}
@@ -506,7 +508,7 @@ export const TourDetailPage: React.FC<TourDetailPageProps> = ({ slug, onOpenBook
                 {language === 'hi' ? 'दर के लिए संपर्क करें' : 'ENQUIRE FOR PRICE'}
               </button>
               <a
-                href={`https://wa.me/${settings.whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`}
+                href={buildWhatsAppUrl({ phone: settings.whatsappNumber, text: whatsappMessage })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto py-3.5 px-8 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-stone-955 font-bold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2"
@@ -1050,7 +1052,7 @@ export const TourDetailPage: React.FC<TourDetailPageProps> = ({ slug, onOpenBook
               {language === 'hi' ? 'मूल्य की पूछताछ करें' : 'ENQUIRE FOR PRICE'}
             </button>
             <a
-              href={`https://wa.me/${settings.whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`}
+              href={buildWhatsAppUrl({ phone: settings.whatsappNumber, text: whatsappMessage })}
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-stone-955 font-bold text-sm flex items-center gap-2 shadow-sm transition-colors"
@@ -1120,7 +1122,7 @@ export const TourDetailPage: React.FC<TourDetailPageProps> = ({ slug, onOpenBook
                 {language === 'hi' ? 'मूल्य की पूछताछ करें' : 'ENQUIRE FOR PRICE'}
               </button>
               <a
-                href={`https://wa.me/${settings.whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`}
+                href={buildWhatsAppUrl({ phone: settings.whatsappNumber, text: whatsappMessage })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-3 px-6 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-stone-955 font-bold text-xs flex items-center justify-center gap-2 transition-colors"
@@ -1229,7 +1231,7 @@ export const TourDetailPage: React.FC<TourDetailPageProps> = ({ slug, onOpenBook
               {language === 'hi' ? 'पूछताछ करें' : 'ENQUIRE FOR PRICE'}
             </button>
             <a
-              href={`https://wa.me/${settings.whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`}
+              href={buildWhatsAppUrl({ phone: settings.whatsappNumber, text: whatsappMessage })}
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm flex items-center gap-2 transition-colors"

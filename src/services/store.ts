@@ -17,6 +17,10 @@ import {
 } from '../types';
 
 import {
+  normalizeWhatsAppNumber,
+  VERIFIED_GOOGLE_BUSINESS_URL,
+} from '../utils/whatsapp';
+import {
   initialSiteSettings,
   initialPoojaCategories,
   initialPoojas,
@@ -164,11 +168,43 @@ function syncApiDelete(endpoint: string) {
   }
 }
 
+export function normalizeSiteSettings(settings: SiteSettings): SiteSettings {
+  const isLegacyGoogleUrl = (url?: string) =>
+    !url || url.includes('maps.google.com/?q=Mahakaleshwar') || url.includes('maps.google.com/?q=23.');
+
+  const normalizedHandles = (settings.socialHandles || initialSiteSettings.socialHandles || []).map((h) => {
+    const isGoogle = h.id === 'soc-6' || h.platform?.toLowerCase().includes('google');
+    if (isGoogle && isLegacyGoogleUrl(h.url)) {
+      return {
+        ...h,
+        handle: h.handle === 'Mahakaleshwar Ujjain Seva' ? 'Aastha Sey Raasta Seva' : (h.handle || 'Aastha Sey Raasta Seva'),
+        url: VERIFIED_GOOGLE_BUSINESS_URL,
+      };
+    }
+    if (h.url && h.url.includes('wa.me/')) {
+      return {
+        ...h,
+        url: h.url.replace(/https?:\/\/wa\.me\/([^/?#]+)/i, (_m, num) => `https://wa.me/${normalizeWhatsAppNumber(num)}`),
+      };
+    }
+    return h;
+  });
+
+  return {
+    ...settings,
+    whatsappNumber: normalizeWhatsAppNumber(settings.whatsappNumber),
+    googleBusinessProfile: isLegacyGoogleUrl(settings.googleBusinessProfile)
+      ? VERIFIED_GOOGLE_BUSINESS_URL
+      : settings.googleBusinessProfile,
+    socialHandles: normalizedHandles,
+  };
+}
+
 export class StoreService {
   // Settings
   static getSettings(): SiteSettings {
     const settings = getItem<SiteSettings>(KEYS.SETTINGS, initialSiteSettings);
-    const merged = { ...initialSiteSettings, ...settings };
+    const merged = normalizeSiteSettings({ ...initialSiteSettings, ...settings });
     if (merged && merged.brandPalette) {
       applyBrandColorPalette(merged.brandPalette);
     }
@@ -181,7 +217,7 @@ export class StoreService {
 
   static saveSettings(settings: Partial<SiteSettings>): SiteSettings {
     const current = this.getSettings();
-    const updated = { ...current, ...settings };
+    const updated = normalizeSiteSettings({ ...current, ...settings });
     setItem(KEYS.SETTINGS, updated);
     if (updated.brandPalette) {
       applyBrandColorPalette(updated.brandPalette);

@@ -13,6 +13,7 @@ import {
   ChevronRight, Train, Plane
 } from 'lucide-react';
 import { buildBreadcrumbSchema } from '../utils/seoSchemas';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 import { DESTINATION_FAQS } from '../data/destinationFAQs';
 
 interface DestinationDetailPageProps {
@@ -99,7 +100,6 @@ export const DestinationDetailPage: React.FC<DestinationDetailPageProps> = ({ sl
   }, []);
 
   const settings = StoreService.getSettings();
-  const whatsappNum = settings?.whatsappNumber || '919999999999';
   const dest = StoreService.getDestinationBySlug(slug);
 
   if (!dest) {
@@ -334,7 +334,7 @@ export const DestinationDetailPage: React.FC<DestinationDetailPageProps> = ({ sl
                 {language === 'hi' ? 'पूजा बुक करें' : 'BOOK A POOJA'}
               </button>
               <a
-                href={`https://wa.me/${whatsappNum}?text=${whatsappMsg}`}
+                href={buildWhatsAppUrl({ phone: settings?.whatsappNumber, encodedText: whatsappMsg })}
                 target="_blank" rel="noopener noreferrer"
                 className="w-full sm:w-auto py-3.5 px-8 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2"
               >
@@ -539,7 +539,7 @@ export const DestinationDetailPage: React.FC<DestinationDetailPageProps> = ({ sl
                 {language === 'hi' ? 'पूजा बुकिंग करें' : 'BOOK A POOJA'}
               </button>
               <a
-                href={`https://wa.me/${whatsappNum}?text=${whatsappMsg}`}
+                href={buildWhatsAppUrl({ phone: settings?.whatsappNumber, encodedText: whatsappMsg })}
                 target="_blank" rel="noopener noreferrer"
                 className="w-full py-3 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-2 transition-colors"
               >
@@ -642,7 +642,7 @@ export const DestinationDetailPage: React.FC<DestinationDetailPageProps> = ({ sl
               {language === 'hi' ? 'पूजा बुकिंग' : 'BOOK A POOJA'}
             </button>
             <a
-              href={`https://wa.me/${whatsappNum}?text=${whatsappMsg}`}
+              href={buildWhatsAppUrl({ phone: settings?.whatsappNumber, encodedText: whatsappMsg })}
               target="_blank" rel="noopener noreferrer"
               className="px-8 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm flex items-center gap-2 transition-colors"
             >

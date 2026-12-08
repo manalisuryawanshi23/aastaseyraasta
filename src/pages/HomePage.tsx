@@ -24,6 +24,7 @@ import {
   BookOpen,
 } from 'lucide-react';
 import { Tour } from '../types';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 
 const tourTabs = [
   { id: 'ujjain-yatra', label: 'Ujjain Yatra', hindiLabel: 'उज्जैन यात्रा' },
@@ -113,7 +114,7 @@ const TourDiscoveryCard: React.FC<{ tour: Tour; index: number; onBook: (name: st
         {/* CTA */}
         <div className="pt-2 border-t border-stone-100 dark:border-stone-800/80 flex items-center justify-between">
           <a
-            href={`/tour/${tour.slug}`}
+            href={`/spiritual-tours/${tour.slug}`}
             className="text-xs font-bold text-rose-800 dark:text-rose-400 hover:text-rose-950 dark:hover:text-rose-300 flex items-center gap-1 transition-all"
           >
             <span>Explore Tour</span>
@@ -748,7 +749,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking, onOpenSearch 
                     {language === 'hi' ? 'अभी पूछताछ करें →' : 'ENQUIRE NOW →'}
                   </button>
                   <a
-                    href={`https://wa.me/${settings.whatsappNumber}`}
+                    href={buildWhatsAppUrl({ phone: settings.whatsappNumber })}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="w-full sm:w-auto py-2.5 px-6 rounded-xl bg-emerald-600 text-white font-medium text-xs hover:bg-emerald-700 transition-colors flex items-center justify-center gap-2"
@@ -1182,7 +1183,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking, onOpenSearch 
                   {t('action.book_now', 'Book / Enquire Now')}
                 </button>
                 <a
-                  href={`https://wa.me/${settings.whatsappNumber}`}
+                  href={buildWhatsAppUrl({ phone: settings.whatsappNumber })}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto py-3.5 px-8 rounded-xl bg-emerald-600 text-white font-medium text-sm hover:bg-emerald-700 transition-colors flex items-center justify-center gap-2"

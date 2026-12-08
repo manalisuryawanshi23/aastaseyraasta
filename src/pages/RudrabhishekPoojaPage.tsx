@@ -4,6 +4,7 @@ import { ContentService } from '../services/contentService';
 import { SEOHead } from '../components/SEOHead';
 import { PoojaCard } from '../components/PoojaCard';
 import { useLanguage } from '../context/LanguageContext';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 import { FadeIn } from '../components/FadeIn';
 import {
   Flame,
@@ -291,7 +292,10 @@ export const RudrabhishekPoojaPage: React.FC<RudrabhishekPoojaPageProps> = ({ on
                   {language === 'hi' ? 'अभी पूछताछ करें →' : 'ENQUIRE NOW →'}
                 </button>
                 <a
-                  href={`https://wa.me/${settings?.whatsappNumber || '9111099799'}?text=${encodeURIComponent('Jai Shree Mahakal 🙏 I want to enquire about Rudrabhishek Pooja in Ujjain.')}`}
+                  href={buildWhatsAppUrl({
+                    phone: settings?.whatsappNumber,
+                    text: 'Jai Shree Mahakal 🙏 I want to enquire about Rudrabhishek Pooja in Ujjain.',
+                  })}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto py-3 px-8 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2"
@@ -558,7 +562,10 @@ export const RudrabhishekPoojaPage: React.FC<RudrabhishekPoojaPageProps> = ({ on
                 <span>{language === 'hi' ? 'रुद्राभिषेक पूजा बुक करें' : 'Book a Pooja - Rudrabhishek in Ujjain'}</span>
               </button>
               <a
-                href={`https://wa.me/${settings?.whatsappNumber || '9111099799'}?text=${encodeURIComponent('Jai Shree Mahakal 🙏 I want to enquire about Rudrabhishek Pooja in Ujjain.')}`}
+                href={buildWhatsAppUrl({
+                    phone: settings?.whatsappNumber,
+                    text: 'Jai Shree Mahakal 🙏 I want to enquire about Rudrabhishek Pooja in Ujjain.',
+                  })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm transition-colors cursor-pointer mt-3"
@@ -656,7 +663,10 @@ export const RudrabhishekPoojaPage: React.FC<RudrabhishekPoojaPageProps> = ({ on
                 {language === 'hi' ? 'अभी पूछताछ करें' : 'ENQUIRE NOW'}
               </button>
               <a
-                href={`https://wa.me/${settings?.whatsappNumber || '9111099799'}?text=${encodeURIComponent('Jai Shree Mahakal 🙏 I want to enquire about Rudrabhishek Pooja in Ujjain.')}`}
+                href={buildWhatsAppUrl({
+                    phone: settings?.whatsappNumber,
+                    text: 'Jai Shree Mahakal 🙏 I want to enquire about Rudrabhishek Pooja in Ujjain.',
+                  })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto py-3.5 px-8 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-medium text-sm transition-colors flex items-center justify-center gap-2"

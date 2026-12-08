@@ -5,6 +5,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { ContentService } from '../services/contentService';
 import { StoreService } from '../services/store';
 import { renderFormattedText } from '../utils/formatText';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 
 interface FAQAccordionProps {
   faqs: FAQ[];
@@ -180,7 +181,7 @@ export const FAQAccordion: React.FC<FAQAccordionProps> = ({
           </div>
         </div>
         <a
-          href={`https://wa.me/${(settings.whatsappNumber || '919111099799').replace(/[^0-9]/g, '')}?text=${whatsappMessage}`}
+          href={buildWhatsAppUrl({ phone: settings.whatsappNumber, encodedText: whatsappMessage })}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-medium text-xs sm:text-sm shadow-sm transition-all shrink-0 hover:scale-[1.02]"

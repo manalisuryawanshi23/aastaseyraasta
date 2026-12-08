@@ -10,6 +10,7 @@ import { FadeIn } from '../components/FadeIn';
 import { SkeletonGrid } from '../components/Skeletons';
 import { ContentFade } from '../components/PageTransition';
 import { useLanguage } from '../context/LanguageContext';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 
 interface DestinationListingPageProps {
   onOpenBooking?: (type?: 'Pooja' | 'Tour' | 'Destination' | 'General', name?: string) => void;
@@ -55,7 +56,6 @@ export const DestinationListingPage: React.FC<DestinationListingPageProps> = ({ 
 
   const allDestinations = StoreService.getDestinations();
   const settings = StoreService.getSettings();
-  const whatsappNumber = settings?.whatsappNumber?.replace(/\D/g, '') || '919999999999';
 
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedRegion, setSelectedRegion] = useState('all');
@@ -124,7 +124,13 @@ export const DestinationListingPage: React.FC<DestinationListingPageProps> = ({ 
                 {language === 'hi' ? 'यात्रा पैकेज देखें' : 'Explore Tour Packages'}
               </a>
               <a
-                href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(language === 'hi' ? '\u0928\u092e\u0938\u094d\u0924\u0947! \u092e\u0948\u0902 \u0924\u0940\u0930\u094d\u0925 \u092f\u093e\u0924\u094d\u0930\u093e \u0915\u0947 \u092c\u093e\u0930\u0947 \u092e\u0947\u0902 \u091c\u093e\u0928\u0915\u093e\u0930\u0940 \u091a\u093e\u0939\u0924\u093e \u0939\u0942\u0901\u0964' : 'Namaste! I need information about pilgrimage destinations.')}`}
+                href={buildWhatsAppUrl({
+                  phone: settings?.whatsappNumber,
+                  text:
+                    language === 'hi'
+                      ? 'नमस्ते! मैं तीर्थ यात्रा के बारे में जानकारी चाहता हूँ।'
+                      : 'Namaste! I need information about pilgrimage destinations.',
+                })}
                 target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/15 text-white font-semibold text-xs border border-white/30 hover:bg-white/25 transition-all backdrop-blur-sm"
               >
@@ -252,7 +258,13 @@ export const DestinationListingPage: React.FC<DestinationListingPageProps> = ({ 
               {language === 'hi' ? 'यात्रा परामर्श बुक करें' : 'Book a Pilgrimage Consultation'}
             </button>
             <a
-              href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(language === 'hi' ? '\u0928\u092e\u0938\u094d\u0924\u0947! \u092e\u0948\u0902 \u0924\u0940\u0930\u094d\u0925 \u092f\u093e\u0924\u094d\u0930\u093e \u0915\u0940 \u0935\u094d\u092f\u0935\u0938\u094d\u0925\u093e \u0915\u0947 \u092c\u093e\u0930\u0947 \u092e\u0947\u0902 \u091c\u093e\u0928\u0915\u093e\u0930\u0940 \u091a\u093e\u0939\u0924\u093e \u0939\u0942\u0901\u0964' : 'Namaste! I need help planning a pilgrimage itinerary.')}`}
+              href={buildWhatsAppUrl({
+                phone: settings?.whatsappNumber,
+                text:
+                  language === 'hi'
+                    ? 'नमस्ते! मैं तीर्थ यात्रा की व्यवस्था के बारे में जानकारी चाहता हूँ।'
+                    : 'Namaste! I need help planning a pilgrimage itinerary.',
+              })}
               target="_blank" rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-8 py-3 rounded-2xl border border-amber-500/50 text-amber-300 font-semibold text-sm hover:bg-amber-500/10 transition-all"
             >

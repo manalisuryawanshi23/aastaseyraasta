@@ -1,4 +1,5 @@
 import React from 'react';
+import { normalizeWhatsAppNumber } from './whatsapp';
 
 /**
  * Safely parses markdown links [text](url) into styled, clickable React <a> elements.
@@ -16,8 +17,11 @@ export const renderFormattedText = (text: string): React.ReactNode => {
       parts.push(text.substring(lastIndex, match.index));
     }
     const linkText = match[1];
-    const linkUrl = match[2];
-    const isWhatsApp = linkUrl.includes('wa.me') || linkUrl.includes('whatsapp');
+    const rawUrl = match[2];
+    const isWhatsApp = rawUrl.includes('wa.me') || rawUrl.includes('whatsapp');
+    const linkUrl = isWhatsApp
+      ? rawUrl.replace(/https?:\/\/wa\.me\/([^/?#]+)/i, (_m, num) => `https://wa.me/${normalizeWhatsAppNumber(num)}`)
+      : rawUrl;
     const isExternal = linkUrl.startsWith('http');
 
     parts.push(

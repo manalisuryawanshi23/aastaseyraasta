@@ -50,14 +50,14 @@ var initialSiteSettings = {
   socialFacebook: "https://facebook.com/aasthaserasta",
   socialInstagram: "https://instagram.com/aasthaserasta",
   socialYoutube: "https://youtube.com/@aasthaserasta",
-  googleBusinessProfile: "https://maps.google.com/?q=Mahakaleshwar+Ujjain",
+  googleBusinessProfile: "https://share.google/K9C4Q4j0IYF7hrtLj",
   socialHandles: [
     { id: "soc-1", platform: "Facebook", handle: "@aasthaserasta", url: "https://facebook.com/aasthaserasta", isActive: true },
     { id: "soc-2", platform: "Instagram", handle: "@aasthaserasta", url: "https://instagram.com/aasthaserasta", isActive: true },
     { id: "soc-3", platform: "YouTube", handle: "@aasthaserasta", url: "https://youtube.com/@aasthaserasta", isActive: true },
     { id: "soc-4", platform: "WhatsApp Channel", handle: "Aastha Sey Raasta Seva", url: "https://whatsapp.com/channel/0029VaAastha", isActive: true },
     { id: "soc-5", platform: "Telegram", handle: "@aasthaserasta_official", url: "https://t.me/aasthaserasta", isActive: true },
-    { id: "soc-6", platform: "Google Business", handle: "Mahakaleshwar Ujjain Seva", url: "https://maps.google.com/?q=Mahakaleshwar+Ujjain", isActive: true }
+    { id: "soc-6", platform: "Google Business", handle: "Aastha Sey Raasta Seva", url: "https://share.google/K9C4Q4j0IYF7hrtLj", isActive: true }
   ],
   defaultSeoTitle: "Aastha Sey Raasta Seva | Authentic Pooja Services & Spiritual Tours Ujjain",
   defaultMetaDescription: "Book authentic Vedic Poojas, Rudrabhishek, Bhat Pooja, Jaap & Havan and Spiritual Pilgrimage Tours in Ujjain, Omkareshwar, Nalkheda & Char Dham with experienced Pandits.",
@@ -8587,6 +8587,18 @@ function getBaseUrl() {
   }
   return DEFAULT_BASE_URL;
 }
+function normalizeCanonicalUrl(url, fallbackPath = "") {
+  const cleanFallback = fallbackPath ? `${DEFAULT_BASE_URL}${fallbackPath.startsWith("/") ? fallbackPath : `/${fallbackPath}`}` : DEFAULT_BASE_URL;
+  const raw = (url || "").trim() || cleanFallback;
+  let normalized = raw.replace(/^https?:\/\/(?:www\.)?aasthaserasta\.com/i, DEFAULT_BASE_URL).replace(/^https?:\/\/(?:www\.)?aasthasaysrasta\.com/i, DEFAULT_BASE_URL);
+  if (normalized.startsWith("/")) {
+    normalized = `${DEFAULT_BASE_URL}${normalized}`;
+  }
+  if (normalized.length > `${DEFAULT_BASE_URL}/`.length && normalized.endsWith("/")) {
+    normalized = normalized.slice(0, -1);
+  }
+  return normalized;
+}
 function buildLocalBusinessSchema(customSettings) {
   const baseUrl = getBaseUrl();
   const phone = customSettings?.phone1 || "+91 9111099799";
@@ -8633,7 +8645,7 @@ function buildLocalBusinessSchema(customSettings) {
       latitude: 23.1827,
       longitude: 75.7682
     },
-    hasMap: "https://maps.google.com/?q=23.1827,75.7682",
+    hasMap: customSettings?.googleBusinessProfile || "https://share.google/K9C4Q4j0IYF7hrtLj",
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
@@ -8920,6 +8932,23 @@ function buildBlogSchema(post) {
       "@id": pageUrl
     }
   };
+}
+
+// src/utils/whatsapp.ts
+var DEFAULT_WHATSAPP_NUMBER = "919516355155";
+var VERIFIED_GOOGLE_BUSINESS_URL = "https://share.google/K9C4Q4j0IYF7hrtLj";
+function normalizeWhatsAppNumber(raw) {
+  const digits = String(raw || "").replace(/\D/g, "");
+  if (!digits) {
+    return DEFAULT_WHATSAPP_NUMBER;
+  }
+  if (digits.length === 10) {
+    return `91${digits}`;
+  }
+  if (digits.length === 11 && digits.startsWith("0")) {
+    return `91${digits.slice(1)}`;
+  }
+  return digits;
 }
 
 // src/utils/seoTitles.ts
@@ -10232,7 +10261,10 @@ async function startServer() {
     "/pooja/angarak-dosh": "/pooja/angarak-dosh-pooja-ujjain",
     "/pooja/bhat-pooja-angareshwar": "/pooja/bhat-pooja-angareshwar-ujjain",
     "/destinations/varanasi": "/spiritual-tours/varanasi-prayagraj-ayodhya-tour-package",
-    "/blog/mangalnath-bhat-pooja-ujjain-guide": "/blog/mangalnath-bhat-pooja-mangal-dosh-remedy-guide"
+    "/blog/mangalnath-bhat-pooja-ujjain-guide": "/blog/mangalnath-bhat-pooja-mangal-dosh-remedy-guide",
+    "/blog/mahakal-bhasma-aarti-booking-guide": "/blog/mahakaleshwar-bhasma-aarti-booking-timings-guide",
+    "/blog/kaal-sarp-dosh-ujjain-complete-guide": "/blog/kaal-sarp-dosh-shanti-pooja-ujjain-guide",
+    "/blog/omkareshwar-jyotirlinga-yatra-guide": "/blog/ujjain-to-omkareshwar-tour-itinerary-guide"
   };
   function resolveCanonicalPath(rawPath) {
     const cleanPath = rawPath.length > 1 && rawPath.endsWith("/") ? rawPath.slice(0, -1) : rawPath;
@@ -10638,7 +10670,7 @@ async function startServer() {
             tagline: row.tagline,
             phone1: row.phone1,
             phone2: row.phone2,
-            whatsappNumber: row.whatsapp_number,
+            whatsappNumber: normalizeWhatsAppNumber(row.whatsapp_number),
             emergencyHelpline: row.emergency_helpline,
             email: row.email,
             address: row.address,
@@ -10650,8 +10682,24 @@ async function startServer() {
             socialFacebook: row.social_facebook,
             socialInstagram: row.social_instagram,
             socialYoutube: row.social_youtube,
-            googleBusinessProfile: row.google_business_profile,
-            socialHandles: row.social_handles_json ? JSON.parse(row.social_handles_json) : [],
+            googleBusinessProfile: !row.google_business_profile || String(row.google_business_profile).includes("Mahakaleshwar") ? VERIFIED_GOOGLE_BUSINESS_URL : row.google_business_profile,
+            socialHandles: (row.social_handles_json ? JSON.parse(row.social_handles_json) : []).map((h) => {
+              const isGoogle = h?.id === "soc-6" || String(h?.platform || "").toLowerCase().includes("google");
+              if (isGoogle && (!h?.url || String(h.url).includes("Mahakaleshwar"))) {
+                return {
+                  ...h,
+                  handle: h.handle === "Mahakaleshwar Ujjain Seva" ? "Aastha Sey Raasta Seva" : h.handle || "Aastha Sey Raasta Seva",
+                  url: VERIFIED_GOOGLE_BUSINESS_URL
+                };
+              }
+              if (h?.url && String(h.url).includes("wa.me/")) {
+                return {
+                  ...h,
+                  url: String(h.url).replace(/https?:\/\/wa\.me\/([^/?#]+)/i, (_m, num) => `https://wa.me/${normalizeWhatsAppNumber(num)}`)
+                };
+              }
+              return h;
+            }),
             defaultSeoTitle: row.default_seo_title,
             defaultMetaDescription: row.default_meta_description,
             defaultOgImage: row.default_og_image,
@@ -10730,7 +10778,7 @@ async function startServer() {
             s.tagline || "",
             s.phone1 || "",
             s.phone2 || "",
-            s.whatsappNumber || "",
+            normalizeWhatsAppNumber(s.whatsappNumber),
             s.emergencyHelpline || "",
             s.email || "",
             s.address || "",
@@ -10833,7 +10881,7 @@ async function startServer() {
       isPublished: Boolean(p.is_published),
       metaTitle: p.seo_title || p.meta_title,
       focusKeyword: p.primary_keyword,
-      canonicalUrl: p.canonical_url || (p.slug ? `https://aasthasaysrasta.com/pooja/${p.slug}` : p.url_slug),
+      canonicalUrl: normalizeCanonicalUrl(p.canonical_url, p.slug ? `/pooja/${p.slug}` : p.url_slug),
       ogTitle: p.seo_title || p.meta_title,
       ogDescription: p.meta_description,
       ogImage: p.image,
@@ -11169,7 +11217,7 @@ async function startServer() {
       category: t.category,
       focusKeyword: t.focus_keyword,
       secondaryKeywords: t.secondary_keywords_json ? JSON.parse(t.secondary_keywords_json) : [],
-      canonicalUrl: t.canonical_url,
+      canonicalUrl: normalizeCanonicalUrl(t.canonical_url, `/spiritual-tours/${t.slug}`),
       ogTitle: t.og_title,
       ogDescription: t.og_description,
       ogImage: t.og_image,
@@ -12669,7 +12717,7 @@ Sitemap: ${baseUrl}/sitemap.xml
           title,
           description,
           keywords,
-          canonicalUrl: pooja.canonicalUrl || `${BASE}/pooja/${pooja.slug}`,
+          canonicalUrl: normalizeCanonicalUrl(pooja.canonicalUrl, `/pooja/${pooja.slug}`),
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([poojaSchema, breadcrumbSchema, faqSchema, howToSchema]),
@@ -12700,7 +12748,7 @@ Sitemap: ${baseUrl}/sitemap.xml
           title,
           description,
           keywords,
-          canonicalUrl: tour.canonicalUrl || `${BASE}/spiritual-tours/${tour.slug}`,
+          canonicalUrl: normalizeCanonicalUrl(tour.canonicalUrl, `/spiritual-tours/${tour.slug}`),
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([tourSchema, breadcrumbSchema]),

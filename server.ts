@@ -139,7 +139,12 @@ import {
   buildFAQSchema,
   buildBreadcrumbSchema,
   buildHowToSchema,
+  normalizeCanonicalUrl,
 } from './src/utils/seoSchemas';
+import {
+  normalizeWhatsAppNumber,
+  VERIFIED_GOOGLE_BUSINESS_URL,
+} from './src/utils/whatsapp';
 import {
   generatePoojaTitle,
   generateTourTitle,
@@ -171,6 +176,9 @@ async function startServer() {
     '/pooja/bhat-pooja-angareshwar': '/pooja/bhat-pooja-angareshwar-ujjain',
     '/destinations/varanasi': '/spiritual-tours/varanasi-prayagraj-ayodhya-tour-package',
     '/blog/mangalnath-bhat-pooja-ujjain-guide': '/blog/mangalnath-bhat-pooja-mangal-dosh-remedy-guide',
+    '/blog/mahakal-bhasma-aarti-booking-guide': '/blog/mahakaleshwar-bhasma-aarti-booking-timings-guide',
+    '/blog/kaal-sarp-dosh-ujjain-complete-guide': '/blog/kaal-sarp-dosh-shanti-pooja-ujjain-guide',
+    '/blog/omkareshwar-jyotirlinga-yatra-guide': '/blog/ujjain-to-omkareshwar-tour-itinerary-guide',
   };
 
   function resolveCanonicalPath(rawPath: string): string {
@@ -649,7 +657,7 @@ async function startServer() {
             tagline: row.tagline,
             phone1: row.phone1,
             phone2: row.phone2,
-            whatsappNumber: row.whatsapp_number,
+            whatsappNumber: normalizeWhatsAppNumber(row.whatsapp_number),
             emergencyHelpline: row.emergency_helpline,
             email: row.email,
             address: row.address,
@@ -661,8 +669,28 @@ async function startServer() {
             socialFacebook: row.social_facebook,
             socialInstagram: row.social_instagram,
             socialYoutube: row.social_youtube,
-            googleBusinessProfile: row.google_business_profile,
-            socialHandles: row.social_handles_json ? JSON.parse(row.social_handles_json) : [],
+            googleBusinessProfile:
+              !row.google_business_profile ||
+              String(row.google_business_profile).includes('Mahakaleshwar')
+                ? VERIFIED_GOOGLE_BUSINESS_URL
+                : row.google_business_profile,
+            socialHandles: (row.social_handles_json ? JSON.parse(row.social_handles_json) : []).map((h: any) => {
+              const isGoogle = h?.id === 'soc-6' || String(h?.platform || '').toLowerCase().includes('google');
+              if (isGoogle && (!h?.url || String(h.url).includes('Mahakaleshwar'))) {
+                return {
+                  ...h,
+                  handle: h.handle === 'Mahakaleshwar Ujjain Seva' ? 'Aastha Sey Raasta Seva' : (h.handle || 'Aastha Sey Raasta Seva'),
+                  url: VERIFIED_GOOGLE_BUSINESS_URL,
+                };
+              }
+              if (h?.url && String(h.url).includes('wa.me/')) {
+                return {
+                  ...h,
+                  url: String(h.url).replace(/https?:\/\/wa\.me\/([^/?#]+)/i, (_m, num) => `https://wa.me/${normalizeWhatsAppNumber(num)}`),
+                };
+              }
+              return h;
+            }),
             defaultSeoTitle: row.default_seo_title,
             defaultMetaDescription: row.default_meta_description,
             defaultOgImage: row.default_og_image,
@@ -744,7 +772,7 @@ async function startServer() {
             s.tagline || '',
             s.phone1 || '',
             s.phone2 || '',
-            s.whatsappNumber || '',
+            normalizeWhatsAppNumber(s.whatsappNumber),
             s.emergencyHelpline || '',
             s.email || '',
             s.address || '',
@@ -851,7 +879,7 @@ async function startServer() {
       isPublished: Boolean(p.is_published),
       metaTitle: p.seo_title || p.meta_title,
       focusKeyword: p.primary_keyword,
-      canonicalUrl: p.canonical_url || (p.slug ? `https://aasthasaysrasta.com/pooja/${p.slug}` : p.url_slug),
+      canonicalUrl: normalizeCanonicalUrl(p.canonical_url, p.slug ? `/pooja/${p.slug}` : p.url_slug),
       ogTitle: p.seo_title || p.meta_title,
       ogDescription: p.meta_description,
       ogImage: p.image,
@@ -1303,7 +1331,7 @@ async function startServer() {
       category: t.category,
       focusKeyword: t.focus_keyword,
       secondaryKeywords: t.secondary_keywords_json ? JSON.parse(t.secondary_keywords_json) : [],
-      canonicalUrl: t.canonical_url,
+      canonicalUrl: normalizeCanonicalUrl(t.canonical_url, `/spiritual-tours/${t.slug}`),
       ogTitle: t.og_title,
       ogDescription: t.og_description,
       ogImage: t.og_image,
@@ -2994,7 +3022,7 @@ Sitemap: ${baseUrl}/sitemap.xml
           title,
           description,
           keywords,
-          canonicalUrl: pooja.canonicalUrl || `${BASE}/pooja/${pooja.slug}`,
+          canonicalUrl: normalizeCanonicalUrl(pooja.canonicalUrl, `/pooja/${pooja.slug}`),
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([poojaSchema, breadcrumbSchema, faqSchema, howToSchema]),
@@ -3027,7 +3055,7 @@ Sitemap: ${baseUrl}/sitemap.xml
           title,
           description,
           keywords,
-          canonicalUrl: tour.canonicalUrl || `${BASE}/spiritual-tours/${tour.slug}`,
+          canonicalUrl: normalizeCanonicalUrl(tour.canonicalUrl, `/spiritual-tours/${tour.slug}`),
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([tourSchema, breadcrumbSchema]),

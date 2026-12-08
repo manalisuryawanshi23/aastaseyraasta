@@ -3,6 +3,7 @@ import { StoreService } from '../services/store';
 import { SEOHead } from '../components/SEOHead';
 import { PoojaCard } from '../components/PoojaCard';
 import { useLanguage } from '../context/LanguageContext';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 import { FadeIn } from '../components/FadeIn';
 import {
   Flame,
@@ -158,7 +159,12 @@ export const MoolShantiPoojaPage: React.FC<MoolShantiPoojaPageProps> = ({ onOpen
                   {language === 'hi' ? 'अभी पूछताछ करें →' : 'ENQUIRE NOW →'}
                 </button>
                 <a
-                  href={`https://wa.me/${settings.whatsappNumber}`}
+                  href={buildWhatsAppUrl({
+                  phone: settings?.whatsappNumber,
+                  serviceName: 'Mool Shanti Pooja',
+                  serviceType: 'Pooja',
+                  language,
+                })}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto py-3 px-8 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2"
@@ -534,7 +540,12 @@ export const MoolShantiPoojaPage: React.FC<MoolShantiPoojaPageProps> = ({ onOpen
 
               {/* Secondary WhatsApp Button */}
               <a
-                href={`https://wa.me/${settings?.whatsappNumber || '9111099799'}`}
+                href={buildWhatsAppUrl({
+                  phone: settings?.whatsappNumber,
+                  serviceName: 'Mool Shanti Pooja',
+                  serviceType: 'Pooja',
+                  language,
+                })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm transition-colors cursor-pointer mt-3"
@@ -674,7 +685,12 @@ export const MoolShantiPoojaPage: React.FC<MoolShantiPoojaPageProps> = ({ onOpen
                 {language === 'hi' ? 'अभी पूछताछ करें' : 'ENQUIRE NOW'}
               </button>
               <a
-                href={`https://wa.me/${settings.whatsappNumber}`}
+                href={buildWhatsAppUrl({
+                  phone: settings?.whatsappNumber,
+                  serviceName: 'Mool Shanti Pooja',
+                  serviceType: 'Pooja',
+                  language,
+                })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto py-3.5 px-8 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-medium text-sm transition-colors flex items-center justify-center gap-2"
