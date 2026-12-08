@@ -149,11 +149,25 @@ export function buildLocalBusinessSchema(customSettings?: any) {
       'Ujjain Omkareshwar Tour Packages',
       'Char Dham Yatra Uttarakhand',
     ],
-    sameAs: [
-      'https://facebook.com/aasthaserasta',
-      'https://instagram.com/aasthaserasta',
-      'https://youtube.com/@aasthaserasta',
-    ],
+    sameAs: Array.from(
+      new Set(
+        [
+          customSettings?.socialFacebook &&
+          !customSettings.socialFacebook.includes('facebook.com/aasthaserasta')
+            ? customSettings.socialFacebook
+            : 'https://www.facebook.com/aasthaseyraasta',
+          customSettings?.socialInstagram &&
+          !customSettings.socialInstagram.includes('instagram.com/aasthaserasta')
+            ? customSettings.socialInstagram
+            : 'https://www.instagram.com/aasthaseyraasta',
+          customSettings?.socialYoutube &&
+          !customSettings.socialYoutube.includes('youtube.com/@aasthaserasta')
+            ? customSettings.socialYoutube
+            : 'https://www.youtube.com/@aasthaseyraasta',
+          customSettings?.googleBusinessProfile || 'https://share.google/K9C4Q4j0IYF7hrtLj',
+        ].filter(Boolean)
+      )
+    ),
   };
 }
 

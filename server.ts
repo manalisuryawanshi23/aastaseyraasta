@@ -683,6 +683,9 @@ async function startServer() {
                   url: VERIFIED_GOOGLE_BUSINESS_URL,
                 };
               }
+              if (h?.url && String(h.url).includes('0029VaAastha')) {
+                return { ...h, isActive: false };
+              }
               if (h?.url && String(h.url).includes('wa.me/')) {
                 return {
                   ...h,

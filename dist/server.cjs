@@ -47,16 +47,16 @@ var initialSiteSettings = {
   country: "India",
   pincode: "456001",
   logoText: "Aastha Sey Raasta Seva",
-  socialFacebook: "https://facebook.com/aasthaserasta",
-  socialInstagram: "https://instagram.com/aasthaserasta",
-  socialYoutube: "https://youtube.com/@aasthaserasta",
+  socialFacebook: "https://facebook.com/aasthaseyraasta",
+  socialInstagram: "https://instagram.com/aasthaseyraasta",
+  socialYoutube: "https://youtube.com/@aasthaseyraasta",
   googleBusinessProfile: "https://share.google/K9C4Q4j0IYF7hrtLj",
   socialHandles: [
-    { id: "soc-1", platform: "Facebook", handle: "@aasthaserasta", url: "https://facebook.com/aasthaserasta", isActive: true },
-    { id: "soc-2", platform: "Instagram", handle: "@aasthaserasta", url: "https://instagram.com/aasthaserasta", isActive: true },
-    { id: "soc-3", platform: "YouTube", handle: "@aasthaserasta", url: "https://youtube.com/@aasthaserasta", isActive: true },
-    { id: "soc-4", platform: "WhatsApp Channel", handle: "Aastha Sey Raasta Seva", url: "https://whatsapp.com/channel/0029VaAastha", isActive: true },
-    { id: "soc-5", platform: "Telegram", handle: "@aasthaserasta_official", url: "https://t.me/aasthaserasta", isActive: true },
+    { id: "soc-1", platform: "Facebook", handle: "@aasthaseyraasta", url: "https://facebook.com/aasthaseyraasta", isActive: true },
+    { id: "soc-2", platform: "Instagram", handle: "@aasthaseyraasta", url: "https://instagram.com/aasthaseyraasta", isActive: true },
+    { id: "soc-3", platform: "YouTube", handle: "@aasthaseyraasta", url: "https://youtube.com/@aasthaseyraasta", isActive: true },
+    { id: "soc-4", platform: "WhatsApp Channel", handle: "Aastha Sey Raasta Seva", url: "https://whatsapp.com/channel/0029VaAastha", isActive: false },
+    { id: "soc-5", platform: "Telegram", handle: "@aasthaserasta_official", url: "https://t.me/aasthaserasta", isActive: false },
     { id: "soc-6", platform: "Google Business", handle: "Aastha Sey Raasta Seva", url: "https://share.google/K9C4Q4j0IYF7hrtLj", isActive: true }
   ],
   defaultSeoTitle: "Aastha Sey Raasta Seva | Authentic Pooja Services & Spiritual Tours Ujjain",
@@ -8893,11 +8893,16 @@ function buildLocalBusinessSchema(customSettings) {
       "Ujjain Omkareshwar Tour Packages",
       "Char Dham Yatra Uttarakhand"
     ],
-    sameAs: [
-      "https://facebook.com/aasthaserasta",
-      "https://instagram.com/aasthaserasta",
-      "https://youtube.com/@aasthaserasta"
-    ]
+    sameAs: Array.from(
+      new Set(
+        [
+          customSettings?.socialFacebook && !customSettings.socialFacebook.includes("facebook.com/aasthaserasta") ? customSettings.socialFacebook : "https://www.facebook.com/aasthaseyraasta",
+          customSettings?.socialInstagram && !customSettings.socialInstagram.includes("instagram.com/aasthaserasta") ? customSettings.socialInstagram : "https://www.instagram.com/aasthaseyraasta",
+          customSettings?.socialYoutube && !customSettings.socialYoutube.includes("youtube.com/@aasthaserasta") ? customSettings.socialYoutube : "https://www.youtube.com/@aasthaseyraasta",
+          customSettings?.googleBusinessProfile || "https://share.google/K9C4Q4j0IYF7hrtLj"
+        ].filter(Boolean)
+      )
+    )
   };
 }
 function buildWebSiteSchema() {
@@ -10885,6 +10890,9 @@ async function startServer() {
                   handle: h.handle === "Mahakaleshwar Ujjain Seva" ? "Aastha Sey Raasta Seva" : h.handle || "Aastha Sey Raasta Seva",
                   url: VERIFIED_GOOGLE_BUSINESS_URL
                 };
+              }
+              if (h?.url && String(h.url).includes("0029VaAastha")) {
+                return { ...h, isActive: false };
               }
               if (h?.url && String(h.url).includes("wa.me/")) {
                 return {

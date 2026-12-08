@@ -181,6 +181,9 @@ export function normalizeSiteSettings(settings: SiteSettings): SiteSettings {
         url: VERIFIED_GOOGLE_BUSINESS_URL,
       };
     }
+    if (h.url && h.url.includes('0029VaAastha')) {
+      return { ...h, isActive: false };
+    }
     if (h.url && h.url.includes('wa.me/')) {
       return {
         ...h,
