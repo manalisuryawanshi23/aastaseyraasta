@@ -160,11 +160,11 @@ export const MoolShantiPoojaPage: React.FC<MoolShantiPoojaPageProps> = ({ onOpen
                 </button>
                 <a
                   href={buildWhatsAppUrl({
-                  phone: settings?.whatsappNumber,
-                  serviceName: 'Mool Shanti Pooja',
-                  serviceType: 'Pooja',
-                  language,
-                })}
+                    phone: settings?.whatsappNumber,
+                    serviceName: 'Mool Shanti Pooja',
+                    serviceType: 'Pooja',
+                    language,
+                  })}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto py-3 px-8 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2"
@@ -491,7 +491,7 @@ export const MoolShantiPoojaPage: React.FC<MoolShantiPoojaPageProps> = ({ onOpen
       <section className="bg-[#FFFDF8] dark:bg-[#1E1B19] py-16 border-b border-stone-250/60 dark:border-stone-850">
         <div className="max-w-4xl mx-auto px-4">
           <div className="bg-white dark:bg-[#1C1917] border-2 border-amber-400 dark:border-amber-500 rounded-3xl p-6 sm:p-8 shadow-xl text-center md:text-left md:grid md:grid-cols-12 md:gap-8 md:items-center">
-            
+
             {/* Left Column: Title, Subhead & Details Box */}
             <div className="md:col-span-7 space-y-4">
               <span className="text-amber-800 dark:text-amber-400 text-xs sm:text-sm font-bold uppercase tracking-wider block">

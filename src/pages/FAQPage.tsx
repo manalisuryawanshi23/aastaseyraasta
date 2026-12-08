@@ -134,11 +134,10 @@ export const FAQPage: React.FC<FAQPageProps> = ({ onOpenBooking }) => {
                 <button
                   key={c.id}
                   onClick={() => setActiveCategory(c.id)}
-                  className={`px-3.5 py-2 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-all whitespace-nowrap cursor-pointer ${
-                    isActive
-                      ? 'bg-amber-800 text-white shadow-md'
-                      : 'bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 hover:bg-stone-200'
-                  }`}
+                  className={`px-3.5 py-2 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-all whitespace-nowrap cursor-pointer ${isActive
+                    ? 'bg-amber-800 text-white shadow-md'
+                    : 'bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300 hover:bg-stone-200'
+                    }`}
                 >
                   <Icon className="w-3.5 h-3.5" />
                   <span>{c.label}</span>
@@ -177,9 +176,8 @@ export const FAQPage: React.FC<FAQPageProps> = ({ onOpenBooking }) => {
                     {faq.question}
                   </span>
                   <div
-                    className={`w-8 h-8 rounded-full bg-amber-100 dark:bg-amber-950/80 flex items-center justify-center shrink-0 transition-transform duration-200 ${
-                      isOpen ? 'rotate-180 bg-amber-800 text-white dark:bg-amber-800' : 'text-amber-800 dark:text-amber-300'
-                    }`}
+                    className={`w-8 h-8 rounded-full bg-amber-100 dark:bg-amber-950/80 flex items-center justify-center shrink-0 transition-transform duration-200 ${isOpen ? 'rotate-180 bg-amber-800 text-white dark:bg-amber-800' : 'text-amber-800 dark:text-amber-300'
+                      }`}
                   >
                     <ChevronDown className="w-4 h-4" />
                   </div>

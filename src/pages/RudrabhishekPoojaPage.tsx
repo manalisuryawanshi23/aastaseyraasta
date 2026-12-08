@@ -69,33 +69,33 @@ export const RudrabhishekPoojaPage: React.FC<RudrabhishekPoojaPageProps> = ({ on
   const offers = language === 'hi' && (poojaData as any)?.hindiWhatWeOffer?.length
     ? (poojaData as any).hindiWhatWeOffer
     : poojaData?.whatWeOffer || [
-        'Complete arrangements for the ceremony organized with complete devotion, authenticity, and convenience.',
-        'Rituals conducted strictly by experienced, hereditary, and Vedic-qualified Pandits of Ujjain.',
-        'Provision of pure, satvik ritual materials including fresh Panchamrit, Belpatra, flowers, Bhasma, and holy water.',
-        'Personal guidance for devotees regarding temple reporting times, dress codes, and ritual participation.',
-      ];
+      'Complete arrangements for the ceremony organized with complete devotion, authenticity, and convenience.',
+      'Rituals conducted strictly by experienced, hereditary, and Vedic-qualified Pandits of Ujjain.',
+      'Provision of pure, satvik ritual materials including fresh Panchamrit, Belpatra, flowers, Bhasma, and holy water.',
+      'Personal guidance for devotees regarding temple reporting times, dress codes, and ritual participation.',
+    ];
 
   const benefits = language === 'hi' && poojaData?.hindiBenefits?.length
     ? poojaData.hindiBenefits
     : poojaData?.benefits || [
-        'Seeking Divine Blessings: Considered one of the most powerful Vedic rituals to seek Lord Shiva\'s direct grace and benevolence.',
-        'Spiritual Purification: Traditionally believed to purify the mind, body, and soul, helping to dissolve past accumulated karmic burdens.',
-        'Mental Peace and Calmness: Brings deep inner tranquility, emotional balance, and a sense of spiritual awakening during stressful life phases.',
-        'Deepening Devotion: Strengthens an individual\'s personal connection with the divine and fosters heartfelt devotion (Bhakti).',
-        'Pacifying Shani Influences: In traditional astrology, the ritual is frequently associated with pacifying the malefic effects of planet Saturn (Shani), including Sade Sati or Shani Dosh.',
-        'Addressing Astrological Combinations: Traditionally associated with seeking peace from complex planetary positions, including Kaal Sarp Dosh and Pitru Dosh combinations.',
-        'Support for Moon Afflictions: May help reduce the negative emotional influences associated with a weak or afflicted Moon in one\'s birth chart.',
-        'Overcoming Life Hurdles: Traditionally performed with the intention of removing obstacles affecting career progression, marital harmony, and health matters.',
-      ];
+      'Seeking Divine Blessings: Considered one of the most powerful Vedic rituals to seek Lord Shiva\'s direct grace and benevolence.',
+      'Spiritual Purification: Traditionally believed to purify the mind, body, and soul, helping to dissolve past accumulated karmic burdens.',
+      'Mental Peace and Calmness: Brings deep inner tranquility, emotional balance, and a sense of spiritual awakening during stressful life phases.',
+      'Deepening Devotion: Strengthens an individual\'s personal connection with the divine and fosters heartfelt devotion (Bhakti).',
+      'Pacifying Shani Influences: In traditional astrology, the ritual is frequently associated with pacifying the malefic effects of planet Saturn (Shani), including Sade Sati or Shani Dosh.',
+      'Addressing Astrological Combinations: Traditionally associated with seeking peace from complex planetary positions, including Kaal Sarp Dosh and Pitru Dosh combinations.',
+      'Support for Moon Afflictions: May help reduce the negative emotional influences associated with a weak or afflicted Moon in one\'s birth chart.',
+      'Overcoming Life Hurdles: Traditionally performed with the intention of removing obstacles affecting career progression, marital harmony, and health matters.',
+    ];
 
   const whoCanConsider = language === 'hi' && (poojaData as any)?.hindiWhoIsItFor?.length
     ? (poojaData as any).hindiWhoIsItFor
     : poojaData?.whoCanConsider || [
-        'Devotees seeking Lord Shiva\'s divine grace, peace, and spiritual purification.',
-        'Individuals going through Saturn (Shani) Sade Sati, Dhaiya, or malefic planetary periods.',
-        'People experiencing emotional distress, weak Moon influence, or restless thoughts.',
-        'Families wishing to pray for general well-being, health protection, and hurdle removal in Ujjain.',
-      ];
+      'Devotees seeking Lord Shiva\'s divine grace, peace, and spiritual purification.',
+      'Individuals going through Saturn (Shani) Sade Sati, Dhaiya, or malefic planetary periods.',
+      'People experiencing emotional distress, weak Moon influence, or restless thoughts.',
+      'Families wishing to pray for general well-being, health protection, and hurdle removal in Ujjain.',
+    ];
 
   const preparation = language === 'hi' && poojaData?.hindiPreparation?.length
     ? poojaData.hindiPreparation
@@ -110,12 +110,12 @@ export const RudrabhishekPoojaPage: React.FC<RudrabhishekPoojaPageProps> = ({ on
     Array.isArray(rawFaqs) && rawFaqs.length > 0
       ? rawFaqs
       : [
-          { question: 'What is the main purpose of Rudrabhishek Pooja?', answer: 'It is a sacred Vedic ritual dedicated to Lord Shiva, performed by bathing the Shivling with Panchamrit while chanting Sri Rudram for spiritual purification, peace, and divine grace.' },
-          { question: 'What ingredients are used in Rudrabhishek?', answer: 'The ritual uses traditional sacred fluids including holy Ganga water, pure cow milk, fresh curd, honey, desi ghee, sugarcane juice, and bilva leaves.' },
-          { question: 'Is personal Gotra Sankalp included?', answer: 'Yes, every Rudrabhishek ritual performed through Aastha Sey Raasta Seva begins with a personalized Name and Gotra Sankalp for the devotee and their family.' },
-          { question: 'Where is the ritual conducted in Ujjain?', answer: 'The ritual is arranged at sacred Shiva sanctums and temples in Ujjain, Madhya Pradesh.' },
-          { question: 'What benefits are traditionally associated with this pooja?', answer: 'Traditional benefits include seeking divine Shiva grace, spiritual purification, mental peace, pacifying Shani and Moon afflictions, and removing obstacles.' },
-        ];
+        { question: 'What is the main purpose of Rudrabhishek Pooja?', answer: 'It is a sacred Vedic ritual dedicated to Lord Shiva, performed by bathing the Shivling with Panchamrit while chanting Sri Rudram for spiritual purification, peace, and divine grace.' },
+        { question: 'What ingredients are used in Rudrabhishek?', answer: 'The ritual uses traditional sacred fluids including holy Ganga water, pure cow milk, fresh curd, honey, desi ghee, sugarcane juice, and bilva leaves.' },
+        { question: 'Is personal Gotra Sankalp included?', answer: 'Yes, every Rudrabhishek ritual performed through Aastha Sey Raasta Seva begins with a personalized Name and Gotra Sankalp for the devotee and their family.' },
+        { question: 'Where is the ritual conducted in Ujjain?', answer: 'The ritual is arranged at sacred Shiva sanctums and temples in Ujjain, Madhya Pradesh.' },
+        { question: 'What benefits are traditionally associated with this pooja?', answer: 'Traditional benefits include seeking divine Shiva grace, spiritual purification, mental peace, pacifying Shani and Moon afflictions, and removing obstacles.' },
+      ];
 
   const internalLinks: { anchor: string; link: string }[] = (poojaData as any)?.internalLinks || [
     { anchor: 'Navgraha Shanti Pooja', link: '/pooja/navgraha-shanti-pooja-ujjain' },
@@ -563,9 +563,9 @@ export const RudrabhishekPoojaPage: React.FC<RudrabhishekPoojaPageProps> = ({ on
               </button>
               <a
                 href={buildWhatsAppUrl({
-                    phone: settings?.whatsappNumber,
-                    text: 'Jai Shree Mahakal 🙏 I want to enquire about Rudrabhishek Pooja in Ujjain.',
-                  })}
+                  phone: settings?.whatsappNumber,
+                  text: 'Jai Shree Mahakal 🙏 I want to enquire about Rudrabhishek Pooja in Ujjain.',
+                })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm transition-colors cursor-pointer mt-3"
@@ -664,9 +664,9 @@ export const RudrabhishekPoojaPage: React.FC<RudrabhishekPoojaPageProps> = ({ on
               </button>
               <a
                 href={buildWhatsAppUrl({
-                    phone: settings?.whatsappNumber,
-                    text: 'Jai Shree Mahakal 🙏 I want to enquire about Rudrabhishek Pooja in Ujjain.',
-                  })}
+                  phone: settings?.whatsappNumber,
+                  text: 'Jai Shree Mahakal 🙏 I want to enquire about Rudrabhishek Pooja in Ujjain.',
+                })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto py-3.5 px-8 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-medium text-sm transition-colors flex items-center justify-center gap-2"
