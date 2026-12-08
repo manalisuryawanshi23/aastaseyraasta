@@ -7974,6 +7974,200 @@ Explore our [Varanasi Destination Guide](/destinations/varanasi) and [Ujjain Spi
     "createdAt": "2026-10-05T08:00:00Z",
     "updatedAt": "2026-10-05T10:00:00Z",
     "publishedAt": "2026-10-05T10:00:00Z"
+  },
+  {
+    "id": "blog-kumbh-vivah-pooja-ujjain-guide",
+    "title": "Kumbh Vivah Pooja in Ujjain: Vidhi, Cost, Rules & Manglik Dosh Nivaran Guide 2026",
+    "hindiTitle": "\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u0915\u0941\u0902\u092D \u0935\u093F\u0935\u093E\u0939 \u092A\u0942\u091C\u093E: \u0938\u0902\u092A\u0942\u0930\u094D\u0923 \u0935\u093F\u0927\u093F, \u0928\u093F\u092F\u092E, \u0916\u0930\u094D\u091A \u090F\u0935\u0902 \u092E\u093E\u0902\u0917\u0932\u093F\u0915 \u0926\u094B\u0937 \u0928\u093F\u0935\u093E\u0930\u0923 \u0917\u093E\u0907\u0921 2026",
+    "slug": "kumbh-vivah-pooja-ujjain-vidhi-cost-guide",
+    "excerpt": "Complete guide to Kumbh Vivah Pooja in Ujjain for Manglik Dosh nivaran. Covers step-by-step Vedic vidhi, dakshina cost factors, Ark Vivah comparison, muhurat timings, and rules.",
+    "hindiExcerpt": "\u092E\u093E\u0902\u0917\u0932\u093F\u0915 \u0926\u094B\u0937 \u090F\u0935\u0902 \u0935\u093F\u0935\u093E\u0939 \u092C\u093E\u0927\u093E \u0928\u093F\u0935\u093E\u0930\u0923 \u0939\u0947\u0924\u0941 \u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u0915\u0941\u0902\u092D \u0935\u093F\u0935\u093E\u0939 \u092A\u0942\u091C\u093E \u0915\u0940 \u0938\u0902\u092A\u0942\u0930\u094D\u0923 \u091C\u093E\u0928\u0915\u093E\u0930\u0940\u2014\u0935\u0948\u0926\u093F\u0915 \u0935\u093F\u0927\u093F, \u0916\u0930\u094D\u091A, \u0905\u0930\u094D\u0915 \u0935\u093F\u0935\u093E\u0939 \u0905\u0902\u0924\u0930, \u0936\u0941\u092D \u092E\u0941\u0939\u0942\u0930\u094D\u0924 \u0914\u0930 \u0928\u093F\u092F\u092E\u0964",
+    "featuredImage": "/assets/images/kumbh-vivah-ujjain.webp",
+    "author": "Team Aastha Sey Raasta Seva",
+    "hindiAuthor": "\u091F\u0940\u092E \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E \u0938\u0947\u0935\u093E",
+    "category": "Vedic Pooja & Kundali Remedies",
+    "hindiCategory": "\u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u090F\u0935\u0902 \u0915\u0941\u0902\u0921\u0932\u0940 \u0909\u092A\u093E\u092F",
+    "tags": [
+      "Kumbh Vivah Pooja",
+      "Ujjain",
+      "Manglik Dosh",
+      "Ark Vivah",
+      "Mangalnath Temple",
+      "Marriage Delay Remedy",
+      "Kundali Dosh Nivaran"
+    ],
+    "focusKeyword": "Kumbh Vivah Pooja in Ujjain",
+    "secondaryKeywords": [
+      "Kumbh Vivah Ujjain cost",
+      "Kumbh Vivah vidhi in Ujjain",
+      "Manglik Dosh Nivaran Ujjain",
+      "Ark Vivah in Ujjain",
+      "Kumbh Vivah for girl",
+      "Ujjain Mangalnath Kumbh Vivah Pandit",
+      "Kumbh Vivah rules after pooja"
+    ],
+    "readingTime": "10 min read",
+    "hindiReadingTime": "10 \u092E\u093F\u0928\u091F \u092A\u0920\u0928",
+    "isFeatured": true,
+    "isPublished": true,
+    "seoTitle": "Kumbh Vivah Pooja in Ujjain: Vidhi, Cost & Rules Guide 2026",
+    "metaDescription": "Complete guide to Kumbh Vivah Pooja in Ujjain for Manglik Dosh nivaran. Learn authentic Vedic vidhi, timings, dakshina cost, Ark Vivah difference & temple rules.",
+    "canonicalUrl": "https://aasthasaysrasta.com/blog/kumbh-vivah-pooja-ujjain-vidhi-cost-guide",
+    "quickAnswer": "Kumbh Vivah Pooja in Ujjain is an authentic Vedic Kundali remedy performed for brides (and Ark Vivah for grooms) suffering from Manglik Dosh (Kuja Dosha) or Dwi-Vivah Yog in their horoscope. Conducted by certified Gurukul Pandits in Ujjain along the sacred banks of River Kshipra (Ramghat) or near Mangalnath Temple, the 2 to 3 hour ritual symbolically marries the bride to a consecrated earthen pot (Kumbh) infused with Lord Vishnu's energy before immersing it\u2014neutralizing marital obstacles, marriage delays, and spouse-related planetary afflictions.",
+    "keyTakeaways": [
+      "Kumbh Vivah Pooja in Ujjain neutralizes severe Manglik Dosh, Saptama Bhava afflictions, and delayed marriage yogas before a real wedding.",
+      "While Kumbh Vivah is prescribed for unmarried females using a consecrated clay Kumbh pot or Vishnu idol, unmarried males perform Ark Vivah in Ujjain with the sacred Ark plant.",
+      "Ujjain is globally preferred for Kumbh Vivah Pooja because it is the scriptural birthplace of Mars (Mangal Graha) at Mangalnath Temple on the sacred River Kshipra.",
+      "The complete Vedic ceremony lasts 2 to 3 hours, followed by Kumbh Visarjan and blessings at Shri Mahakaleshwar Jyotirlinga."
+    ],
+    "geoCity": "Ujjain",
+    "geoRegion": "Madhya Pradesh, India",
+    "geoEntities": [
+      "Ujjain",
+      "River Kshipra Ramghat",
+      "Shri Mangalnath Temple Ujjain",
+      "Shri Mahakaleshwar Jyotirlinga",
+      "Vishnu Temple Ujjain",
+      "Avantika Kshetra"
+    ],
+    "aeoQuestions": [
+      {
+        "question": "Why is Kumbh Vivah Pooja in Ujjain considered the most effective Manglik Dosh remedy?",
+        "answer": "According to the Skanda Purana and Vedic Jyotish tradition, Ujjain is the origin place (Janma Sthana) of Mars (Mangal), the planet responsible for Manglik Dosh. Performing Kumbh Vivah Pooja in Ujjain near River Kshipra and Mangalnath Temple yields stronger planetary pacification than home rituals."
+      },
+      {
+        "question": "What is the difference between Kumbh Vivah and Ark Vivah in Ujjain?",
+        "answer": "Kumbh Vivah Pooja in Ujjain is performed for unmarried females with Manglik or Dwi-Vivah Yog using a sacred earthen pot (Kumbh) or Lord Vishnu idol. Ark Vivah is the equivalent Vedic ritual for unmarried males, performed with a sacred Ark (Madar) plant before wedding ceremonies."
+      },
+      {
+        "question": "What is the cost or dakshina for Kumbh Vivah Pooja in Ujjain?",
+        "answer": "Dakshina for Kumbh Vivah Pooja in Ujjain depends on the number of officiating Vedic Acharyas, Kundali havan requirements, and whether standard or combined Mangalnath samagri is included. Devotees can contact our Ujjain desk directly on [WhatsApp (+91 9516355155)](https://wa.me/919516355155?text=Namaste%2C%20I%20want%20to%20enquire%20about%20booking%20Kumbh%20Vivah%20Pooja%20in%20Ujjain.) or through the [Contact page](/contact) for a transparent estimate."
+      },
+      {
+        "question": "How long does Kumbh Vivah Pooja in Ujjain take, and what should the bride wear?",
+        "answer": "The complete Vedic vidhi takes 2 to 3 hours. The bride traditionally wears clean yellow, pink, or red traditional attire (avoiding black or dark blue) without leather accessories, and brings her Janma Kundali details, Gotra, and parents' names for Sankalp."
+      },
+      {
+        "question": "Can Kumbh Vivah and Bhat Pooja be performed on the same day in Ujjain?",
+        "answer": "Yes. Many devotees combine Kumbh Vivah Pooja in Ujjain in the morning with [Bhat Pooja at Mangalnath Temple](/pooja/bhat-pooja-mangalnath-ujjain) or [Angarak Dosh Pooja](/pooja/angarak-dosh-pooja-ujjain) on the same day under Acharya guidance."
+      },
+      {
+        "question": "Is a second person or prospective groom required during Kumbh Vivah Pooja?",
+        "answer": "No. The prospective groom and his family do not need to attend. Only the bride and ideally her parents (or guardians for Kanyadaan Sankalp) participate in Kumbh Vivah Pooja in Ujjain."
+      }
+    ],
+    "content": `# Kumbh Vivah Pooja in Ujjain: Vidhi, Cost, Rules & Manglik Dosh Nivaran Guide 2026
+
+In Vedic astrology (*Jyotish Shastra*), delayed marriage, repeated engagement breakdowns, and post-marital discord are frequently linked to **Manglik Dosh (Kuja Dosha)** or **Dwi-Vivah Yog** in the birth chart. Among all scriptural remedies, performing **Kumbh Vivah Pooja in Ujjain** stands as the most trusted and decisive Vedic solution for brides and families seeking peaceful, timely, and harmonious married life.
+
+Located along the sacred banks of **River Kshipra** in Madhya Pradesh, **Ujjain (Avantika Nagari)** is not just home to **Shri Mahakaleshwar Jyotirlinga**\u2014it is also venerated as the cosmic birthplace of **Mangal Graha (Mars)**. Because Mars governs Manglik Dosh, conducting **Kumbh Vivah Pooja in Ujjain** under certified Gurukul Acharyas carries unmatched astrological potency.
+
+This comprehensive guide covers everything families ask before booking **Kumbh Vivah Pooja in Ujjain**: scriptural meaning, step-by-step Vedic *vidhi*, **Kumbh Vivah Ujjain cost** factors, **Kumbh Vivah vs Ark Vivah**, muhurat timings, dress code, and post-pooja rules.
+
+> **Quick Answer (AEO Summary):** Kumbh Vivah Pooja in Ujjain is an authentic Vedic Kundali remedy performed for brides with Manglik Dosh or Dwi-Vivah Yog before their wedding. Conducted in 2 to 3 hours by qualified Ujjain Pandits near River Kshipra Ramghat or Vishnu/Mangalnath shrines, the ceremony symbolically binds planetary affliction to a consecrated clay pot (Kumbh), followed by sacred immersion (Visarjan), clearing the path for a harmonious marriage.
+
+---
+
+## What is Kumbh Vivah Pooja in Ujjain & Why Is It Performed?
+
+When Mars (*Mangal*), Rahu, Saturn (*Shani*), or Sun (*Surya*) occupy sensitive marriage houses (**1st, 4th, 7th, 8th, or 12th house**) in a female horoscope, astrologers identify **Manglik Dosh**, **Anshik Manglik Dosh**, or **Vaidhavya / Dwi-Vivah Yog**. Without proper Vedic pacification, elders and astrologers believe these planetary placements create:
+
+- Unexplained delays in marriage proposals despite strong family compatibility
+- Sudden cancellation of engagements or mismatches in *Ashta-Koota Gun Milan*
+- Post-marriage ego clashes, separation risk, or health stress on the partner
+
+During **Kumbh Vivah Pooja in Ujjain**, the bride participates in a condensed Vedic wedding ceremony with a sanctified **earthen pot (Kumbh)** invoked with the divine presence of **Lord Vishnu** (the Cosmic Preserver). Once the *Mangal* / *Dwi-Vivah* karmic impact is absorbed by the *Kumbh*, the pot is respectfully immersed in flowing water (*Visarjan*). When the bride later marries her actual groom, the dosha is considered astrologically exhausted\u2014protecting the real marriage.
+
+For personalized ritual arrangement with verified Gurukul priests, explore our dedicated [Kumbh Vivah Pooja in Ujjain Service Page](/pooja/kumbh-vivah-ujjain).
+
+---
+
+## Why Choose Ujjain for Kumbh Vivah Pooja? (GEO Significance)
+
+Thousands of families travel from Delhi, Mumbai, Pune, Jaipur, Ahmedabad, Bengaluru, and overseas to perform **Kumbh Vivah Pooja in Ujjain** rather than in their hometowns. Three sacred geographical (*GEO*) reasons make Ujjain supreme:
+
+1. **Birthplace of Mars (*Mangalnath Kshetra*):** Ancient Puranas (*Matsya Purana* and *Skanda Purana*) identify **Shri Mangalnath Temple** in Ujjain as the exact spot where a drop of Lord Shiva's sweat fell to give birth to Mangal (Mars). Combining **Kumbh Vivah in Ujjain** with [Bhat Pooja at Mangalnath Temple](/pooja/bhat-pooja-mangalnath-ujjain) directly pacifies Mars at its earthly source.
+2. **Prime Meridian & River Kshipra Energy:** Ancient astronomers set Ujjain on the Tropic of Cancer (*Kark Rekha*) as India's prime meridian (*0\xB0 Longitude* of antiquity). Rituals chanted at **Ramghat on River Kshipra** amplify *Mantra Shakti*.
+3. **Hereditary Gurukul Pandits:** Ujjain preserves authentic Yajurvedic *Shukla* and *Krishna* marriage-remedy traditions performed strictly by Sandipani-lineage and temple-affiliated Vedic Pandits.
+
+---
+
+## Kumbh Vivah vs Ark Vivah in Ujjain: Key Comparison Table
+
+Many parents ask whether **Kumbh Vivah Pooja in Ujjain** applies to boys as well. Vedic scriptures separate the female and male rituals clearly:
+
+| Feature | Kumbh Vivah Pooja in Ujjain | Ark Vivah Pooja in Ujjain |
+| :--- | :--- | :--- |
+| **Who Performs It** | Unmarried Bride / Female (*Kanya*) | Unmarried Groom / Male (*Var*) |
+| **Primary Doshas Addressed** | Manglik Dosh, Dwi-Vivah Yog, 7th/8th House Mars/Saturn affliction | Severe Manglik Dosh, Dwi-Vivah Yog, Repeated marriage delays for men |
+| **Sacred Symbolic Partner** | Sanctified Clay Pot (*Kumbh*) or Shaligram / Vishnu Idol | Sacred **Ark (Madar)** Plant / White Aak Tree Branch |
+| **Location in Ujjain** | River Kshipra Ramghat / Vishnu Shrine / Mangalnath Zone | Sacred Ark-Tree Temple Grounds / Ramghat Zone, Ujjain |
+| **Duration** | 2 to 3 Hours | 2 to 3 Hours |
+| **Post-Ritual Step** | Sacred *Kumbh Visarjan* in flowing water | Reverent *Arka* tree farewell ritual & Mahakal Darshan |
+| **Service Link** | [Book Kumbh Vivah in Ujjain](/pooja/kumbh-vivah-ujjain) | [Book Ark Vivah in Ujjain](/pooja/ark-vivah-ujjain) |
+
+---
+
+## Step-by-Step Vedic Vidhi of Kumbh Vivah Pooja in Ujjain
+
+An authentic **Kumbh Vivah Pooja in Ujjain** follows complete Vedic *Vivah Sanskar* discipline\u2014never a rushed 15-minute formality:
+
+1. **Shuddhi & Gotra Sankalp:** Before beginning **Kumbh Vivah Pooja in Ujjain**, the bride takes a holy *Achaman* purification and joins her parents for *Gotra Sankalp*, reciting her birth nakshatra, rashi, and family lineage.
+2. **Ganesh & Matrika Pujan:** Lord Ganesha and the *Shodasha Matrikas* are invoked so the *Kumbh Vivah vidhi* proceeds without obstacles.
+3. **Kalash & Kumbh Pratishtha (Vishnu Avahan):** A fresh, unbroken earthen pot (*Kumbh*) is decorated with turmeric, vermilion (*Kumkum*), *Mauli* sacred thread, and mango leaves. Through Vedic mantras, **Lord Vishnu** is invoked inside the Kumbh.
+4. **Havan & Mangal Graha Shanti:** Sacred offerings (*Ahuti*) of cow ghee, *Havan Samagri*, red sandalwood, and *Navgraha* wood (*Samidha*) are offered into the fire while chanting *Mangal* and *Shanti* suktas. If the chart also shows Rahu-Mars conjunction, devotees combine this with [Angarak Dosh Pooja in Ujjain](/pooja/angarak-dosh-pooja-ujjain).
+5. **Symbolic Kanyadaan, Varmala & Saptapadi:** The bride\u2019s father or guardian performs *Kanyadaan Sankalp*, followed by *Varmala*, *Mangalashtak* chants, and seven symbolic circumambulations (*Pheras*) around the sacred fire with the Kumbh.
+6. **Kumbh Visarjan & Purnahuti:** Following *Purnahuti*, *Aarti*, and *Brahmin Bhojan/Dakshina*, the earthen Kumbh is ceremonially immersed in River Kshipra\u2014symbolizing completion and release of the karmic obstacle.
+
+---
+
+## Best Days & Auspicious Muhurat for Kumbh Vivah in Ujjain
+
+To maximize astrological results from **Kumbh Vivah Pooja in Ujjain**, Pandits check the bride\u2019s *Chandra Bala* and *Panchang* along with these key guidelines:
+
+- **Preferred Weekdays:** **Tuesday** (ruled by Mangal) and **Thursday / Friday** (ruled by Guru and Shukra\u2014planets of marital bliss) are widely chosen for **Kumbh Vivah in Ujjain**.
+- **Best Time of Day:** Morning hours between **06:30 AM and 12:00 PM** (*Abhijit* or morning *Choghadiya*) are ideal while fasting or eating light sattvic food before ritual completion.
+- **Avoided Periods:** *Holika Ashtak*, *Pitru Paksha (Shraddh)*, and menstrual days should be avoided. Consult our Ujjain Acharyas via the [Contact Page](/contact) for free Panchang date checking before booking your train or flight tickets.
+
+---
+
+## Kumbh Vivah Pooja in Ujjain: Cost, Samagri & Booking Transparency
+
+Parents often search for **"Kumbh Vivah Pooja in Ujjain cost"** before planning travel. Unlike commercial packages with hidden temple surcharges, **Kumbh Vivah Ujjain dakshina** depends directly on your specific requirements:
+
+| Arrangement Element | Standard Kumbh Vivah Setup | Comprehensive Kundali + Mangalnath Combo |
+| :--- | :--- | :--- |
+| **Officiating Priests** | 1\u20132 Certified Gurukul Acharyas | 2\u20133 Senior Vedic Acharyas |
+| **Samagri Included** | Complete Kumbh, Kalash, Havan Samagri, Pure Cow Ghee, Vastra | Full Kumbh Vivah Samagri + Mangalnath Bhat Puja Samagri |
+| **Additional Dosha Care** | Standard *Mangal* & *Navgraha* Havan | Paired with [Bhat Pooja](/pooja/bhat-pooja-mangalnath-ujjain) or [Kaal Sarp Dosh Shanti](/pooja/kaal-sarp-dosh-shanti-ujjain) |
+| **Quote & Availability** | [WhatsApp for Exact Dakshina](https://wa.me/919516355155?text=Namaste%2C%20I%20want%20to%20enquire%20about%20booking%20Kumbh%20Vivah%20Pooja%20in%20Ujjain.) | [Enquire via Booking Desk](/contact) |
+
+Every devotee booking through **Aastha Sey Raasta Seva** receives full *Samagri* arrangements, clean seating near Ramghat/temple venue, transparent dakshina clarity beforehand, and complete darshan coordination.
+
+---
+
+## Important Rules & Checklist After Kumbh Vivah Pooja in Ujjain
+
+Follow these traditional rules before, during, and after your **Kumbh Vivah Pooja in Ujjain**:
+
+1. **Maintain Secrecy & Dignity (*Gopniyata*):** Traditionally, families keep **Kumbh Vivah Pooja** private within close parents and the bride rather than announcing it publicly like a reception.
+2. **Post-Pooja Temple Darshan:** After completing *Kumbh Visarjan*, visit **Shri Mahakaleshwar Jyotirlinga**, **Harsiddhi Mata Shaktipeeth**, and **Mangalnath Temple** for divine blessings. You can combine your ritual with our guided [1-Day Ujjain Spiritual Tour](/spiritual-tours/ujjain-spiritual-tour).
+3. **Attire & Conduct:** Wear fresh traditional ethnic clothes (preferably yellow, pink, or red\u2014avoid black or dark blue during **Kumbh Vivah Pooja in Ujjain**).
+4. **Sattvic Diet:** All family members participating in the *Sankalp* should follow strict vegetarian, non-onion/garlic sattvic food on the pooja day.
+5. **No Gap Requirement:** You do not need to wait months after **Kumbh Vivah Pooja in Ujjain**\u2014once the ritual and *Visarjan* are complete, auspicious wedding dates (*Shubh Vivah Muhurat*) can proceed immediately as advised by your astrologer.
+
+---
+
+## Plan Your Ujjain Kumbh Vivah & Temple Yatra Seamlessly
+
+If your family is looking for genuine, confidential, and scripturally accurate **Kumbh Vivah Pooja in Ujjain**, our certified Vedic Acharyas at **Aastha Sey Raasta Seva (78 Manipark Way, Ujjain)** handle everything\u2014from Kundali muhurat verification and complete puja samagri to private Ramghat/temple setup, airport/railway pickup from Indore or Ujjain, and Mahakaleshwar VIP darshan guidance.
+
+- **Book Dedicated Ritual:** [Kumbh Vivah Pooja in Ujjain](/pooja/kumbh-vivah-ujjain) | [Ark Vivah Pooja in Ujjain](/pooja/ark-vivah-ujjain)
+- **Explore All Ujjain Temples:** [Ujjain Pilgrimage & Temple Guide](/destinations/ujjain)
+- **Speak Directly to Pandit Ji:** [Chat on WhatsApp (+91 9516355155)](https://wa.me/919516355155?text=Namaste%2C%20I%20want%20to%20enquire%20about%20booking%20Kumbh%20Vivah%20Pooja%20in%20Ujjain.) | [Contact & Enquiry Form](/contact)`,
+    "createdAt": "2026-12-08T08:00:00Z",
+    "updatedAt": "2026-12-08T09:00:00Z",
+    "publishedAt": "2026-12-08T09:00:00Z"
   }
 ];
 var initialFAQs = [
@@ -11639,7 +11833,11 @@ async function startServer() {
           metaTitle: b.meta_title,
           metaDescription: b.meta_description
         }));
-        return res.json({ success: true, data: formatted });
+        const seedSource = isAll ? initialBlogPosts : initialBlogPosts.filter((b) => b.isPublished);
+        const missingFromDb = seedSource.filter(
+          (ib) => !formatted.some((f) => f.id === ib.id || f.slug === ib.slug)
+        );
+        return res.json({ success: true, data: [...missingFromDb, ...formatted] });
       } catch (err) {
         console.error("[DB ERROR] Failed to fetch blogs:", err);
       }
@@ -12790,6 +12988,7 @@ Sitemap: ${baseUrl}/sitemap.xml
         const img = blog.featuredImage?.startsWith("http") ? blog.featuredImage : `${BASE}${blog.featuredImage || "/assets/images/header_bg_spiritual_1786196057015.jpg"}`;
         const keywords = dedupeKeywords([blog.focusKeyword, ...blog.secondaryKeywords || [], blog.title]);
         const blogSchema = buildBlogSchema(blog);
+        const faqSchema = blog.aeoQuestions && blog.aeoQuestions.length > 0 ? buildFAQSchema(blog.aeoQuestions) : null;
         const breadcrumbSchema = buildBreadcrumbSchema([
           { name: "Home", url: "/" },
           { name: "Blog", url: "/blog" },
@@ -12802,7 +13001,7 @@ Sitemap: ${baseUrl}/sitemap.xml
           canonicalUrl: `${BASE}/blog/${blog.slug}`,
           ogImage: img,
           isKnownRoute: true,
-          jsonLdString: buildServerGraph([blogSchema, breadcrumbSchema]),
+          jsonLdString: buildServerGraph([blogSchema, breadcrumbSchema, ...faqSchema ? [faqSchema] : []]),
           ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><article><h1>${escapeHtml(blog.title)}</h1><p>${escapeHtml(blog.quickAnswer || blog.excerpt)}</p></article></main>`
         };
       }

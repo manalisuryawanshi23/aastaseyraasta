@@ -1840,7 +1840,11 @@ async function startServer() {
           metaTitle: b.meta_title,
           metaDescription: b.meta_description,
         }));
-        return res.json({ success: true, data: formatted });
+        const seedSource = isAll ? initialBlogPosts : initialBlogPosts.filter((b) => b.isPublished);
+        const missingFromDb = seedSource.filter(
+          (ib) => !formatted.some((f: any) => f.id === ib.id || f.slug === ib.slug)
+        );
+        return res.json({ success: true, data: [...missingFromDb, ...formatted] });
       } catch (err) {
         console.error('[DB ERROR] Failed to fetch blogs:', err);
       }
@@ -3101,6 +3105,10 @@ Sitemap: ${baseUrl}/sitemap.xml
         const img = blog.featuredImage?.startsWith('http') ? blog.featuredImage : `${BASE}${blog.featuredImage || '/assets/images/header_bg_spiritual_1786196057015.jpg'}`;
         const keywords = dedupeKeywords([blog.focusKeyword, ...(blog.secondaryKeywords || []), blog.title]);
         const blogSchema = buildBlogSchema(blog as any);
+        const faqSchema =
+          blog.aeoQuestions && blog.aeoQuestions.length > 0
+            ? buildFAQSchema(blog.aeoQuestions)
+            : null;
         const breadcrumbSchema = buildBreadcrumbSchema([
           { name: 'Home', url: '/' },
           { name: 'Blog', url: '/blog' },
@@ -3113,7 +3121,7 @@ Sitemap: ${baseUrl}/sitemap.xml
           canonicalUrl: `${BASE}/blog/${blog.slug}`,
           ogImage: img,
           isKnownRoute: true,
-          jsonLdString: buildServerGraph([blogSchema, breadcrumbSchema]),
+          jsonLdString: buildServerGraph([blogSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])]),
           ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><article><h1>${escapeHtml(blog.title)}</h1><p>${escapeHtml(blog.quickAnswer || blog.excerpt)}</p></article></main>`,
         };
       }
