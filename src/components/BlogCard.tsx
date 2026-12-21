@@ -24,7 +24,8 @@ export const BlogCard: React.FC<BlogCardProps> = ({ post }) => {
       <div className="relative h-44 w-full overflow-hidden bg-stone-100 dark:bg-stone-900">
         <img
           src={post.featuredImage || '/assets/images/hero_mahakaleshwar_ujjain_1786193880733.jpg'}
-          alt={postTitle}
+          alt={post.featuredImageAlt || postTitle}
+          title={post.featuredImageAlt || postTitle}
           width={600}
           height={352}
           loading="lazy"

@@ -1831,6 +1831,7 @@ async function startServer() {
           hindiCategory: b.hindi_category,
           image: b.image,
           featuredImage: b.image,
+          featuredImageAlt: b.title,
           excerpt: b.excerpt,
           hindiExcerpt: b.hindi_excerpt,
           content: b.content,
@@ -1840,6 +1841,7 @@ async function startServer() {
           tags: b.tags_json ? JSON.parse(b.tags_json) : [],
           isFeatured: false,
           isPublished: Boolean(b.is_published),
+          publishedAt: b.created_at ? new Date(b.created_at).toISOString() : undefined,
           metaTitle: b.meta_title,
           metaDescription: b.meta_description,
         }));
@@ -1847,12 +1849,19 @@ async function startServer() {
         const missingFromDb = seedSource.filter(
           (ib) => !formatted.some((f: any) => f.id === ib.id || f.slug === ib.slug)
         );
-        return res.json({ success: true, data: [...missingFromDb, ...formatted] });
+        const combined = [...missingFromDb, ...formatted].sort(
+          (a: any, b: any) =>
+            new Date(b.publishedAt || b.createdAt || 0).getTime() -
+            new Date(a.publishedAt || a.createdAt || 0).getTime()
+        );
+        return res.json({ success: true, data: combined });
       } catch (err) {
         console.error('[DB ERROR] Failed to fetch blogs:', err);
       }
     }
-    const fallbackList = isAll ? initialBlogPosts : initialBlogPosts.filter((b) => b.isPublished);
+    const fallbackList = (isAll ? initialBlogPosts : initialBlogPosts.filter((b) => b.isPublished)).sort(
+      (a, b) => new Date(b.publishedAt || b.createdAt || 0).getTime() - new Date(a.publishedAt || a.createdAt || 0).getTime()
+    );
     res.json({ success: true, data: fallbackList });
   });
 
@@ -3117,6 +3126,35 @@ Sitemap: ${baseUrl}/sitemap.xml
           { name: 'Blog', url: '/blog' },
           { name: blog.title, url: `/blog/${blog.slug}` },
         ]);
+        const ssrImgAlt = (blog as any).featuredImageAlt || blog.title;
+        const ssrTakeaways = (blog.keyTakeaways || [])
+          .map((t) => `<li>${escapeHtml(t)}</li>`)
+          .join('');
+        const ssrFaqsHtml = (blog.aeoQuestions || [])
+          .map((q) => `<h3>${escapeHtml(q.question)}</h3><p>${escapeHtml(String(q.answer).replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1'))}</p>`)
+          .join('');
+        // Extract internal links and subheadings from article markdown for Googlebot crawlability
+        const mdLinks: string[] = [];
+        const linkRe = /\[([^\]]+)\]\(([^)]+)\)/g;
+        let lm: RegExpExecArray | null;
+        while ((lm = linkRe.exec(blog.content || '')) !== null) {
+          if (lm[2].startsWith('/') || lm[2].startsWith('https://')) {
+            mdLinks.push(`<a href="${escapeHtml(lm[2])}">${escapeHtml(lm[1])}</a>`);
+          }
+        }
+        const mdSections = (blog.content || '')
+          .split(/\n\n+/)
+          .filter((block) => block.trim() && !block.startsWith('# ') && !block.startsWith('|'))
+          .slice(0, 12)
+          .map((block) => {
+            const trimmed = block.trim();
+            if (trimmed.startsWith('## ')) {
+              return `<h2>${escapeHtml(trimmed.replace(/^##\s+/, ''))}</h2>`;
+            }
+            const cleanText = trimmed.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+            return `<p>${escapeHtml(cleanText)}</p>`;
+          })
+          .join('');
         return {
           title,
           description,
@@ -3125,7 +3163,7 @@ Sitemap: ${baseUrl}/sitemap.xml
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([blogSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])]),
-          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><article><h1>${escapeHtml(blog.title)}</h1><p>${escapeHtml(blog.quickAnswer || blog.excerpt)}</p></article></main>`,
+          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><article><h1>${escapeHtml(blog.title)}</h1><figure><img src="${escapeHtml(img)}" alt="${escapeHtml(ssrImgAlt)}" width="1200" height="675" /></figure><p>${escapeHtml(blog.quickAnswer || blog.excerpt)}</p>${ssrTakeaways ? `<ul>${ssrTakeaways}</ul>` : ''}${mdSections}${ssrFaqsHtml ? `<section><h2>Frequently Asked Questions</h2>${ssrFaqsHtml}</section>` : ''}${mdLinks.length ? `<nav>${Array.from(new Set(mdLinks)).join(' | ')}</nav>` : ''}</article></main>`,
         };
       }
     }

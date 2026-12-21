@@ -358,7 +358,7 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({ slug }) => {
         }
         canonicalUrl={post.canonicalUrl || `https://aasthasaysrasta.com/blog/${post.slug}`}
         ogImage={post.featuredImage}
-        ogImageAlt={post.title}
+        ogImageAlt={post.featuredImageAlt || post.title}
         ogType="article"
         jsonLd={[articleSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])]}
       />
@@ -409,22 +409,32 @@ export const BlogDetailPage: React.FC<BlogDetailPageProps> = ({ slug }) => {
         </div>
       </FadeIn>
 
-      {/* Featured Image */}
+      {/* Featured Image (SEO optimized with explicit dimensions, alt & caption) */}
       <FadeIn delay={100} direction="up">
-        <div className="rounded-2xl overflow-hidden border border-[#121212]/10 dark:border-stone-800 shadow-sm h-80 sm:h-96 bg-[#E8E4DF] dark:bg-stone-900">
-          <img
-            src={post.featuredImage || '/assets/images/hero_mahakaleshwar_ujjain_1786193880733.jpg'}
-            alt={postTitle}
-            loading="eager"
-            decoding="async"
-            {...({ fetchPriority: 'high' } as any)}
-            referrerPolicy="no-referrer"
-            onError={(e) => {
-              (e.currentTarget as HTMLImageElement).src = '/assets/images/hero_mahakaleshwar_ujjain_1786193880733.jpg';
-            }}
-            className="w-full h-full object-cover"
-          />
-        </div>
+        <figure className="space-y-2">
+          <div className="rounded-2xl overflow-hidden border border-[#121212]/10 dark:border-stone-800 shadow-sm h-80 sm:h-96 bg-[#E8E4DF] dark:bg-stone-900">
+            <img
+              src={post.featuredImage || '/assets/images/hero_mahakaleshwar_ujjain_1786193880733.jpg'}
+              alt={post.featuredImageAlt || `${postTitle} - ${post.focusKeyword || 'Aastha Sey Raasta Seva'}`}
+              title={post.featuredImageAlt || postTitle}
+              width={1200}
+              height={675}
+              loading="eager"
+              decoding="async"
+              {...({ fetchPriority: 'high' } as any)}
+              referrerPolicy="no-referrer"
+              onError={(e) => {
+                (e.currentTarget as HTMLImageElement).src = '/assets/images/hero_mahakaleshwar_ujjain_1786193880733.jpg';
+              }}
+              className="w-full h-full object-cover"
+            />
+          </div>
+          {post.featuredImageAlt && (
+            <figcaption className="text-center text-xs text-stone-500 dark:text-stone-400 italic">
+              {post.featuredImageAlt}
+            </figcaption>
+          )}
+        </figure>
       </FadeIn>
 
       {/* AEO Quick Answer Box */}

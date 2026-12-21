@@ -209,6 +209,7 @@ export interface BlogPost {
   content: string;
   hindiContent?: string;
   featuredImage?: string;
+  featuredImageAlt?: string;
   author: string;
   hindiAuthor?: string;
   category: string;

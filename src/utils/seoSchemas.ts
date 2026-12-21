@@ -471,6 +471,7 @@ export function buildBlogSchema(post: {
   excerpt: string;
   content: string;
   featuredImage?: string;
+  featuredImageAlt?: string;
   author: string;
   publishedAt?: string;
   updatedAt?: string;
@@ -479,7 +480,7 @@ export function buildBlogSchema(post: {
   const baseUrl = getBaseUrl();
   const pageUrl = `${baseUrl}/blog/${post.slug}`;
 
-  const image = post.featuredImage
+  const imageUrl = post.featuredImage
     ? post.featuredImage.startsWith('http')
       ? post.featuredImage
       : `${baseUrl}${post.featuredImage}`
@@ -493,7 +494,14 @@ export function buildBlogSchema(post: {
     url: pageUrl,
     description: post.excerpt,
     articleBody: post.content,
-    image,
+    image: {
+      '@type': 'ImageObject',
+      url: imageUrl,
+      width: 1200,
+      height: 675,
+      caption: post.featuredImageAlt || post.title,
+      representativeOfPage: true,
+    },
     datePublished: post.publishedAt || new Date().toISOString(),
     dateModified: post.updatedAt || post.publishedAt || new Date().toISOString(),
     author: {
