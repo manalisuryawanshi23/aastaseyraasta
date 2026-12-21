@@ -3144,10 +3144,12 @@ Sitemap: ${baseUrl}/sitemap.xml
         }
         const mdSections = (blog.content || '')
           .split(/\n\n+/)
-          .filter((block) => block.trim() && !block.startsWith('# ') && !block.startsWith('|'))
-          .slice(0, 12)
+          .filter((block) => block.trim() && !block.startsWith('# ') && !block.startsWith('---'))
           .map((block) => {
             const trimmed = block.trim();
+            if (trimmed.startsWith('### ')) {
+              return `<h3>${escapeHtml(trimmed.replace(/^###\s+/, ''))}</h3>`;
+            }
             if (trimmed.startsWith('## ')) {
               return `<h2>${escapeHtml(trimmed.replace(/^##\s+/, ''))}</h2>`;
             }
