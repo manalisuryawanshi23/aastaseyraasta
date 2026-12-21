@@ -25,6 +25,8 @@ export const BlogCard: React.FC<BlogCardProps> = ({ post }) => {
         <img
           src={post.featuredImage || '/assets/images/hero_mahakaleshwar_ujjain_1786193880733.jpg'}
           alt={postTitle}
+          width={600}
+          height={352}
           loading="lazy"
           decoding="async"
           referrerPolicy="no-referrer"

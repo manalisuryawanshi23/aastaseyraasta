@@ -55,23 +55,51 @@ export const HeroBackgroundSlider: React.FC<HeroBackgroundSliderProps> = ({
 }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isPlaying, setIsPlaying] = useState(true);
+  const [loadedSlides, setLoadedSlides] = useState<Set<number>>(() => new Set([0]));
+
+  const markSlideLoaded = (idx: number) => {
+    setLoadedSlides((prev) => {
+      if (prev.has(idx)) return prev;
+      const next = new Set(prev);
+      next.add(idx);
+      return next;
+    });
+  };
+
+  useEffect(() => {
+    if (slides.length <= 1) return;
+    // Defer preloading next hero slide until after initial LCP settles
+    const warmTimer = setTimeout(() => {
+      markSlideLoaded((currentIndex + 1) % slides.length);
+    }, 2500);
+    return () => clearTimeout(warmTimer);
+  }, [currentIndex, slides.length]);
 
   useEffect(() => {
     if (!isPlaying || slides.length <= 1) return;
 
     const timer = setInterval(() => {
-      setCurrentIndex((prev) => (prev + 1) % slides.length);
+      setCurrentIndex((prev) => {
+        const nextIdx = (prev + 1) % slides.length;
+        markSlideLoaded(nextIdx);
+        markSlideLoaded((nextIdx + 1) % slides.length);
+        return nextIdx;
+      });
     }, intervalMs);
 
     return () => clearInterval(timer);
   }, [isPlaying, slides.length, intervalMs]);
 
   const goToNext = () => {
-    setCurrentIndex((prev) => (prev + 1) % slides.length);
+    const nextIdx = (currentIndex + 1) % slides.length;
+    markSlideLoaded(nextIdx);
+    setCurrentIndex(nextIdx);
   };
 
   const goToPrev = () => {
-    setCurrentIndex((prev) => (prev - 1 + slides.length) % slides.length);
+    const prevIdx = (currentIndex - 1 + slides.length) % slides.length;
+    markSlideLoaded(prevIdx);
+    setCurrentIndex(prevIdx);
   };
 
   const currentSlide = slides[currentIndex];
@@ -80,7 +108,25 @@ export const HeroBackgroundSlider: React.FC<HeroBackgroundSliderProps> = ({
     <div className="absolute inset-0 z-0 overflow-hidden select-none">
       {/* Background Images Layer */}
       {slides.map((slide, index) => {
+        if (!loadedSlides.has(index)) return null;
         const isActive = index === currentIndex;
+        const isHeroDefaultJpg =
+          slide.url === '/assets/images/header_bg_spiritual_1786196057015.jpg';
+        const imgEl = (
+          <img
+            src={slide.url}
+            alt={slide.title}
+            width={1376}
+            height={768}
+            referrerPolicy="no-referrer"
+            loading={index === 0 ? 'eager' : 'lazy'}
+            decoding="async"
+            {...(index === 0 ? { fetchPriority: 'high' } : {})}
+            className={`w-full h-full object-cover object-center transform transition-transform duration-[7000ms] ease-out ${
+              isActive ? 'scale-110' : 'scale-100'
+            }`}
+          />
+        );
         return (
           <div
             key={slide.url + index}
@@ -88,17 +134,17 @@ export const HeroBackgroundSlider: React.FC<HeroBackgroundSliderProps> = ({
               isActive ? 'opacity-100 z-10' : 'opacity-0 z-0 pointer-events-none'
             }`}
           >
-            <img
-              src={slide.url}
-              alt={slide.title}
-              referrerPolicy="no-referrer"
-              loading={index === 0 ? 'eager' : 'lazy'}
-              decoding="async"
-              {...(index === 0 ? { fetchPriority: 'high' } : {})}
-              className={`w-full h-full object-cover object-center transform transition-transform duration-[7000ms] ease-out ${
-                isActive ? 'scale-110' : 'scale-100'
-              }`}
-            />
+            {isHeroDefaultJpg ? (
+              <picture className="block w-full h-full">
+                <source
+                  srcSet="/assets/images/header_bg_spiritual_1786196057015.webp"
+                  type="image/webp"
+                />
+                {imgEl}
+              </picture>
+            ) : (
+              imgEl
+            )}
           </div>
         );
       })}
@@ -136,7 +182,10 @@ export const HeroBackgroundSlider: React.FC<HeroBackgroundSliderProps> = ({
               {slides.map((_, idx) => (
                 <button
                   key={idx}
-                  onClick={() => setCurrentIndex(idx)}
+                  onClick={() => {
+                    markSlideLoaded(idx);
+                    setCurrentIndex(idx);
+                  }}
                   className={`h-1.5 rounded-full transition-all duration-300 ${
                     idx === currentIndex
                       ? 'w-6 bg-amber-400 shadow-sm shadow-amber-400'

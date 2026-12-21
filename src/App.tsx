@@ -1,37 +1,44 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, Suspense, lazy } from 'react';
 import { LanguageProvider } from './context/LanguageContext';
 import { ThemeProvider } from './context/ThemeContext';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { MobileStickyCTA } from './components/MobileStickyCTA';
-import { AmbientAudioPlayer } from './components/AmbientAudioPlayer';
-import { BookingModal } from './components/BookingModal';
-import { SearchModal } from './components/SearchModal';
-import { SupportChatWidget } from './components/SupportChatWidget';
 import { PageTransition } from './components/PageTransition';
-
 import { HomePage } from './pages/HomePage';
-import { PoojaListingPage } from './pages/PoojaListingPage';
-import { PoojaDetailPage } from './pages/PoojaDetailPage';
-import { TourListingPage } from './pages/TourListingPage';
-import { TourDetailPage } from './pages/TourDetailPage';
-import { DestinationListingPage } from './pages/DestinationListingPage';
-import { DestinationDetailPage } from './pages/DestinationDetailPage';
-import { BlogListingPage } from './pages/BlogListingPage';
-import { BlogDetailPage } from './pages/BlogDetailPage';
-import { AboutPage } from './pages/AboutPage';
-import { ContactPage } from './pages/ContactPage';
-import { AdminPage } from './pages/AdminPage';
-import { SavedItemsPage } from './pages/SavedItemsPage';
-import { HTMLSitemapPage } from './pages/HTMLSitemapPage';
-import { GalleryPage } from './pages/GalleryPage';
-import { FAQPage } from './pages/FAQPage';
-import { TestimonialsPage } from './pages/TestimonialsPage';
-import { LegalPolicyPage } from './pages/LegalPolicyPage';
-import { NotFoundPage } from './pages/NotFoundPage';
 import { StoreService } from './services/store';
 import { applyBrandColorPalette } from './utils/brandTheme';
 import { useApiSync } from './hooks/useApiSync';
+
+// Lazy-load secondary routes, admin workspace, and click/floating overlays to minimize initial mobile JS/TBT
+const PoojaListingPage = lazy(() => import('./pages/PoojaListingPage').then((m) => ({ default: m.PoojaListingPage })));
+const PoojaDetailPage = lazy(() => import('./pages/PoojaDetailPage').then((m) => ({ default: m.PoojaDetailPage })));
+const TourListingPage = lazy(() => import('./pages/TourListingPage').then((m) => ({ default: m.TourListingPage })));
+const TourDetailPage = lazy(() => import('./pages/TourDetailPage').then((m) => ({ default: m.TourDetailPage })));
+const DestinationListingPage = lazy(() => import('./pages/DestinationListingPage').then((m) => ({ default: m.DestinationListingPage })));
+const DestinationDetailPage = lazy(() => import('./pages/DestinationDetailPage').then((m) => ({ default: m.DestinationDetailPage })));
+const BlogListingPage = lazy(() => import('./pages/BlogListingPage').then((m) => ({ default: m.BlogListingPage })));
+const BlogDetailPage = lazy(() => import('./pages/BlogDetailPage').then((m) => ({ default: m.BlogDetailPage })));
+const AboutPage = lazy(() => import('./pages/AboutPage').then((m) => ({ default: m.AboutPage })));
+const ContactPage = lazy(() => import('./pages/ContactPage').then((m) => ({ default: m.ContactPage })));
+const AdminPage = lazy(() => import('./pages/AdminPage').then((m) => ({ default: m.AdminPage })));
+const SavedItemsPage = lazy(() => import('./pages/SavedItemsPage').then((m) => ({ default: m.SavedItemsPage })));
+const HTMLSitemapPage = lazy(() => import('./pages/HTMLSitemapPage').then((m) => ({ default: m.HTMLSitemapPage })));
+const GalleryPage = lazy(() => import('./pages/GalleryPage').then((m) => ({ default: m.GalleryPage })));
+const FAQPage = lazy(() => import('./pages/FAQPage').then((m) => ({ default: m.FAQPage })));
+const TestimonialsPage = lazy(() => import('./pages/TestimonialsPage').then((m) => ({ default: m.TestimonialsPage })));
+const LegalPolicyPage = lazy(() => import('./pages/LegalPolicyPage').then((m) => ({ default: m.LegalPolicyPage })));
+const NotFoundPage = lazy(() => import('./pages/NotFoundPage').then((m) => ({ default: m.NotFoundPage })));
+const BookingModal = lazy(() => import('./components/BookingModal').then((m) => ({ default: m.BookingModal })));
+const SearchModal = lazy(() => import('./components/SearchModal').then((m) => ({ default: m.SearchModal })));
+const SupportChatWidget = lazy(() => import('./components/SupportChatWidget').then((m) => ({ default: m.SupportChatWidget })));
+const AmbientAudioPlayer = lazy(() => import('./components/AmbientAudioPlayer').then((m) => ({ default: m.AmbientAudioPlayer })));
+
+const RouteFallback = () => (
+  <div className="min-h-[60vh] flex items-center justify-center">
+    <div className="w-8 h-8 rounded-full border-2 border-amber-700 border-t-transparent animate-spin" aria-label="Loading page" />
+  </div>
+);
 
 export default function App() {
   // Sync MySQL API data into localStorage on every page load
@@ -289,7 +296,9 @@ export default function App() {
         {isAdminRoute ? (
           // DEDICATED ADMIN WORKSPACE (No Public Header, Footer, Audio Player, or Chat Widget)
           <div className="min-h-screen bg-stone-100 dark:bg-stone-950 text-stone-900 dark:text-stone-100 font-sans selection:bg-amber-200 dark:selection:bg-amber-900/60 selection:text-stone-900 dark:selection:text-amber-100">
-            {renderCurrentView()}
+            <Suspense fallback={<RouteFallback />}>
+              {renderCurrentView()}
+            </Suspense>
           </div>
         ) : (
           // PUBLIC WEBSITE LAYOUT (Navbar + Main Content + Footer + Interactive Modals)
@@ -303,7 +312,9 @@ export default function App() {
             {/* Main Page Body */}
             <main className="flex-1 pb-16 lg:pb-0 overflow-x-hidden">
               <PageTransition routeKey={currentPath}>
-                {renderCurrentView()}
+                <Suspense fallback={<RouteFallback />}>
+                  {renderCurrentView()}
+                </Suspense>
               </PageTransition>
             </main>
 
@@ -314,23 +325,35 @@ export default function App() {
             <MobileStickyCTA onOpenBooking={() => handleOpenBooking('General')} />
 
             {/* Audio Atmosphere Player */}
-            <AmbientAudioPlayer />
+            <Suspense fallback={null}>
+              <AmbientAudioPlayer />
+            </Suspense>
 
-            {/* Modals */}
-            <BookingModal
-              isOpen={bookingModalOpen}
-              onClose={() => setBookingModalOpen(false)}
-              defaultServiceType={bookingDefaultType}
-              defaultServiceName={bookingDefaultName}
-            />
+            {/* Modals (mounted on demand) */}
+            {bookingModalOpen && (
+              <Suspense fallback={null}>
+                <BookingModal
+                  isOpen={bookingModalOpen}
+                  onClose={() => setBookingModalOpen(false)}
+                  defaultServiceType={bookingDefaultType}
+                  defaultServiceName={bookingDefaultName}
+                />
+              </Suspense>
+            )}
 
-            <SearchModal
-              isOpen={searchModalOpen}
-              onClose={() => setSearchModalOpen(false)}
-            />
+            {searchModalOpen && (
+              <Suspense fallback={null}>
+                <SearchModal
+                  isOpen={searchModalOpen}
+                  onClose={() => setSearchModalOpen(false)}
+                />
+              </Suspense>
+            )}
 
             {/* Floating Support Chat Widget */}
-            <SupportChatWidget onOpenBooking={handleOpenBooking} />
+            <Suspense fallback={null}>
+              <SupportChatWidget onOpenBooking={handleOpenBooking} />
+            </Suspense>
           </div>
         )}
       </LanguageProvider>

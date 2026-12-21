@@ -1,9 +1,9 @@
 import React from 'react';
-import { motion } from 'motion/react';
 import { Sparkles, MapPin, Clock, ArrowRight, ShieldCheck, Flame } from 'lucide-react';
 import { PoojaService } from '../types';
 import { useLanguage } from '../context/LanguageContext';
 import { FavoriteButton } from './FavoriteButton';
+import { FadeIn } from './FadeIn';
 
 interface PoojaCardProps {
   pooja: PoojaService;
@@ -22,23 +22,18 @@ export const PoojaCard: React.FC<PoojaCardProps> = ({ pooja, onBook, index = 0 }
   const poojaDuration = localize(pooja, 'duration', 'hindiDuration');
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 24, scale: 0.98 }}
-      whileInView={{ opacity: 1, y: 0, scale: 1 }}
-      viewport={{ once: true, margin: '-20px' }}
-      transition={{
-        duration: 0.45,
-        delay: Math.min((index % 6) * 0.07, 0.35),
-        ease: [0.22, 1, 0.36, 1],
-      }}
-      className="group bg-white dark:bg-[#1C1917] rounded-2xl border border-stone-200/80 dark:border-stone-800/80 shadow-sm hover:shadow-2xl hover:shadow-amber-900/15 hover:border-amber-500/80 dark:hover:border-amber-500/80 hover:-translate-y-2.5 transition-all duration-500 ease-out overflow-hidden flex flex-col h-full relative"
-    >
+    <FadeIn delay={Math.min((index % 6) * 70, 350)} duration={450} className="h-full">
+      <div
+        className="group bg-white dark:bg-[#1C1917] rounded-2xl border border-stone-200/80 dark:border-stone-800/80 shadow-sm hover:shadow-2xl hover:shadow-amber-900/15 hover:border-amber-500/80 dark:hover:border-amber-500/80 hover:-translate-y-2.5 transition-all duration-500 ease-out overflow-hidden flex flex-col h-full relative"
+      >
       
       {/* Image Thumbnail Header */}
       <div className="relative aspect-video w-full overflow-hidden bg-stone-100 dark:bg-stone-900">
         <img
           src={(pooja.featuredImage || '/assets/images/pooja_rudrabhishek_1786196070818.jpg').replace(/^\/(?:src|public)\/assets\//, '/assets/')}
           alt={pooja.name}
+          width={640}
+          height={360}
           loading="lazy"
           decoding="async"
           onError={(e) => {
@@ -126,6 +121,7 @@ export const PoojaCard: React.FC<PoojaCardProps> = ({ pooja, onBook, index = 0 }
         </div>
 
       </div>
-    </motion.div>
+      </div>
+    </FadeIn>
   );
 };

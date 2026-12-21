@@ -10,8 +10,9 @@
     <meta name="author" content="Aastha Sey Raasta Seva Foundation" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 
-    <!-- Google Search Console Ownership Verification -->
+    <!-- Google Search Console & Pinterest Domain Verification -->
     <meta name="google-site-verification" content="" />
+    <meta name="p:domain_verify" content="857edae8a2dc370d4e0d8766a41653b5"/>
 
     <!-- Geo Location Meta Tags for Google Local & GEO -->
     <meta name="geo.region" content="IN-MP" />
@@ -48,13 +49,15 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Aastha Sey Raasta" />
 
-    <!-- Preconnect fonts -->
+    <!-- Preconnect fonts (non-blocking stylesheet loading) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
     
-    <!-- Preload Critical LCP Hero Background Image -->
-    <link rel="preload" as="image" href="/assets/header_bg_spiritual_1786196057015-DsQGcj57.jpg" fetchpriority="high" />
+    <!-- Preload Critical LCP Hero Background Image (matches HeroBackgroundSlider Slide 0) -->
+    <link rel="preload" as="image" type="image/webp" href="/assets/images/header_bg_spiritual_1786196057015.webp" fetchpriority="high" />
 
     <!-- Critical Path CSS for immediate baseline rendering & CLS elimination -->
     <style>
@@ -102,13 +105,11 @@
           min-height: 70vh;
         }
       }
-      /* Smooth image decoding transitions */
-      img {
-        content-visibility: auto;
-      }
     </style>
-    <script type="module" crossorigin src="/assets/index-CyiAxHxN.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BWn4WV5F.css">
+    <script type="module" crossorigin src="/assets/index-B7_pOboD.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-icons-DobSMNEJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-react-DkaacIXA.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-B50_Dh50.css">
   </head>
   <body>
     <div id="root"></div>

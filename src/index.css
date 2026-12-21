@@ -151,3 +151,23 @@ html.dark ::-webkit-scrollbar-thumb:hover {
   animation-play-state: paused;
 }
 
+/* Lightweight GPU-composited Page & Content Transitions */
+@keyframes page-fade-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-page-enter {
+  animation: page-fade-enter 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-content-enter {
+  animation: page-fade-enter 0.22s ease-out both;
+}
+

@@ -72,6 +72,10 @@ const TourDiscoveryCard: React.FC<{ tour: Tour; index: number; onBook: (name: st
         <img
           src={(tour.featuredImage || '/assets/images/tour_ujjain_omkareshwar_1786196108956.jpg').replace(/^\/(?:src|public)\/assets\//, '/assets/')}
           alt={tourName}
+          width={640}
+          height={360}
+          loading="lazy"
+          decoding="async"
           onError={(e) => {
             const target = e.target as HTMLImageElement;
             if (!target.src.includes('tour_ujjain_omkareshwar')) {
