@@ -256,7 +256,7 @@ export class StoreService {
         if (Array.isArray(parsed) && parsed.length > 0) {
           const masterMap = new Map(initialPoojas.map((p) => [p.id, p]));
           const slugMap = new Map(initialPoojas.map((p) => [p.slug, p]));
-          
+
           list = parsed.map((item) => {
             const master = masterMap.get(item.id) || slugMap.get(item.slug);
             if (!master) return item;
@@ -514,8 +514,8 @@ export class StoreService {
           tour.name !== undefined && tour.name.trim() && tour.name.trim() !== 'New Spiritual Tour'
             ? tour.name.trim()
             : ((tour as any).title !== undefined && (tour as any).title.trim()
-                ? (tour as any).title.trim()
-                : existing.name);
+              ? (tour as any).title.trim()
+              : existing.name);
         const updatedSlug =
           tour.slug !== undefined && tour.slug.trim() && tour.slug.trim() !== 'new-spiritual-tour'
             ? tour.slug.trim().toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-|-$/g, '')
@@ -642,8 +642,8 @@ export class StoreService {
           dest.name !== undefined && dest.name.trim() && dest.name.trim() !== 'New Destination'
             ? dest.name.trim()
             : ((dest as any).title !== undefined && (dest as any).title.trim()
-                ? (dest as any).title.trim()
-                : existing.name);
+              ? (dest as any).title.trim()
+              : existing.name);
         const updatedSlug =
           dest.slug !== undefined && dest.slug.trim() && dest.slug.trim() !== 'new-destination'
             ? dest.slug.trim().toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-|-$/g, '')
@@ -1007,7 +1007,7 @@ export class StoreService {
       const current = list[idx].helpfulCount || 0;
       list[idx].helpfulCount = current + 1;
       setItem(KEYS.TESTIMONIALS, list);
-      fetch(`/api/testimonials/${id}/helpful`, { method: 'POST' }).catch(() => {});
+      fetch(`/api/testimonials/${id}/helpful`, { method: 'POST' }).catch(() => { });
       return list[idx].helpfulCount;
     }
     return 0;
@@ -1029,7 +1029,11 @@ export class StoreService {
       try {
         const parsed = JSON.parse(stored);
         if (Array.isArray(parsed)) {
-          return parsed
+          const existingIds = new Set(parsed.map((g: GalleryItem) => g.id));
+          const missing = initialGalleryItems.filter(
+            (ig) => !existingIds.has(ig.id) && !deletedIds.has(ig.id)
+          );
+          return [...parsed, ...missing]
             .filter((g: GalleryItem) => !deletedIds.has(g.id))
             .map((g: GalleryItem) => ({ ...g, image: normalizeImg(g.image) }))
             .sort((a: GalleryItem, b: GalleryItem) => (a.sortOrder ?? 0) - (b.sortOrder ?? 0));

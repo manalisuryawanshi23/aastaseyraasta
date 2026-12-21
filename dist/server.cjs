@@ -8492,6 +8492,126 @@ var initialGalleryItems = [
     sortOrder: 15,
     isPublished: true,
     createdAt: "2026-08-01T10:00:00Z"
+  },
+  {
+    id: "gal-16",
+    title: "Mahakaleshwar Temple Sunrise Darshan Group",
+    description: "Devotees blessed with peaceful morning Mahakaleshwar Jyotirlinga darshan in Ujjain.",
+    image: "/assets/images/client-mahakaleshwar-morning-darshan.webp",
+    altText: "Devotees at Shri Mahakaleshwar Temple shikhar sunrise darshan in Ujjain",
+    category: "Darshan",
+    location: "Ujjain",
+    sortOrder: 16,
+    isPublished: true,
+    createdAt: "2026-12-21T08:00:00Z"
+  },
+  {
+    id: "gal-17",
+    title: "Mahakal Lok Corridor Family Pilgrimage",
+    description: "Guided Ujjain yatra family group outside the carved Shri Mahakaleshwar Corridor.",
+    image: "/assets/images/client-mahakal-corridor-yatra-group.webp",
+    altText: "Family pilgrimage group at Mahakal Lok Corridor in Ujjain",
+    category: "Ujjain Yatra",
+    location: "Ujjain",
+    sortOrder: 17,
+    isPublished: true,
+    createdAt: "2026-12-21T08:00:00Z"
+  },
+  {
+    id: "gal-18",
+    title: "Kaal Bhairav Temple Yatra Devotee Group",
+    description: "Pilgrimage group visiting the historic Shri Kaal Bhairav Mandir in Ujjain.",
+    image: "/assets/images/client-kaal-bhairav-temple-group.webp",
+    altText: "Devotee group outside Shri Kaal Bhairav Temple Ujjain",
+    category: "Ujjain Yatra",
+    location: "Ujjain",
+    sortOrder: 18,
+    isPublished: true,
+    createdAt: "2026-12-21T08:00:00Z"
+  },
+  {
+    id: "gal-19",
+    title: "Senior Devotee Couple Temple Darshan",
+    description: "Happy senior devotee couple after evening darshan arranged by Aastha Sey Raasta Seva.",
+    image: "/assets/images/client-couple-temple-darshan-ujjain.webp",
+    altText: "Senior devotee couple during Ujjain temple darshan",
+    category: "Darshan",
+    location: "Ujjain",
+    sortOrder: 19,
+    isPublished: true,
+    createdAt: "2026-12-21T08:00:00Z"
+  },
+  {
+    id: "gal-20",
+    title: "Evening Darshan at Shri Kaal Bhairav Mandir",
+    description: "Illuminated evening view of Shri Kaal Bhairav Temple during devotee darshan.",
+    image: "/assets/images/client-kaal-bhairav-evening-darshan.webp",
+    altText: "Evening darshan outside Shri Kaal Bhairav Mandir Ujjain",
+    category: "Darshan",
+    location: "Ujjain",
+    sortOrder: 20,
+    isPublished: true,
+    createdAt: "2026-12-21T08:00:00Z"
+  },
+  {
+    id: "gal-21",
+    title: "Sanctum Pooja & Bhog Arpan with Acharya",
+    description: "Devotee performing authentic sindoor archana, diya aarti, and bhog arpan with Vedic Pandit Ji.",
+    image: "/assets/images/client-sanctum-pooja-pandit-ujjain.webp",
+    altText: "Devotee performing sanctum pooja with Ujjain Pandit Ji",
+    category: "Pooja",
+    location: "Ujjain",
+    sortOrder: 21,
+    isPublished: true,
+    createdAt: "2026-12-21T08:00:00Z"
+  },
+  {
+    id: "gal-22",
+    title: "Mangalnath Temple Mangal Shanti Group Visit",
+    description: "Pilgrims inside Shri Mangalnath Temple, the sacred birthplace of Mars in Ujjain.",
+    image: "/assets/images/client-mangalnath-temple-darshan-ujjain.webp",
+    altText: "Devotees at Mangalnath Temple Ujjain",
+    category: "Darshan",
+    location: "Ujjain",
+    sortOrder: 22,
+    isPublished: true,
+    createdAt: "2026-12-21T08:00:00Z"
+  },
+  {
+    id: "gal-23",
+    title: "Maa Gadkalika Mata Shaktipeeth Darshan",
+    description: "Devotee family group at the ancient Gadkalika Mata Mandir in Ujjain.",
+    image: "/assets/images/client-gadkalika-mata-temple-ujjain.webp",
+    altText: "Devotee group at Gadkalika Mata Temple Ujjain",
+    category: "Ujjain Yatra",
+    location: "Ujjain",
+    sortOrder: 23,
+    isPublished: true,
+    createdAt: "2026-12-21T08:00:00Z"
+  },
+  {
+    id: "gal-24",
+    title: "Shri Vighnahar Ganesh Mandir Darshan",
+    description: "Pilgrimage blessings at Shri Vighnahar Ganesh Temple during Ujjain temple circuit.",
+    image: "/assets/images/client-ganesh-mandir-darshan-ujjain.webp",
+    altText: "Devotees outside Vighnahar Ganesh Temple in Ujjain",
+    category: "Darshan",
+    location: "Ujjain",
+    sortOrder: 24,
+    isPublished: true,
+    createdAt: "2026-12-21T08:00:00Z"
+  },
+  {
+    id: "gal-25",
+    title: "Devotee Family After Sacred Tilak & Darshan",
+    description: "Smiling pilgrims with sacred tilak after assisted darshan in Ujjain.",
+    image: "/assets/images/client-devotees-tilak-darshan-ujjain.webp",
+    altText: "Devotee family with tilak after Ujjain temple darshan",
+    category: "Ujjain Yatra",
+    location: "Ujjain",
+    sortOrder: 25,
+    isPublished: true,
+    createdAt: "2026-12-21T08:00:00Z"
   }
 ];
 var initialDarshanItems = [
@@ -10276,6 +10396,33 @@ async function autoInitializeDatabase() {
           ]
         );
         result.seeded.gallery = (result.seeded.gallery || 0) + 1;
+      }
+    } else {
+      const galleryMigrationId = "seed_client_gallery_2026_12";
+      const galMigDone = await query("SELECT id FROM system_migrations WHERE id = ?", [galleryMigrationId]);
+      if (galMigDone.length === 0) {
+        for (const item of initialGalleryItems) {
+          const g = item;
+          if (!g.id?.startsWith("gal-") || Number(g.id.replace("gal-", "")) < 16) continue;
+          await execute(
+            `INSERT IGNORE INTO gallery_items (
+              id, title, description, image, alt_text, category, location, sort_order, is_published
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+            [
+              g.id,
+              g.title,
+              g.description || "",
+              g.image,
+              g.altText || g.title || "",
+              g.category || "Darshan",
+              g.location || "Ujjain",
+              g.sortOrder || 0,
+              g.isPublished !== false ? 1 : 0
+            ]
+          );
+          result.seeded.gallery = (result.seeded.gallery || 0) + 1;
+        }
+        await execute("INSERT INTO system_migrations (id) VALUES (?)", [galleryMigrationId]);
       }
     }
     const darshanCount = await query("SELECT COUNT(*) as count FROM darshan_items");

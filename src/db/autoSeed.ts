@@ -1035,6 +1035,34 @@ export async function autoInitializeDatabase() {
         );
         result.seeded.gallery = (result.seeded.gallery || 0) + 1;
       }
+    } else {
+      // One-time migration to append real client photos (gal-16+) onto existing DB installations
+      const galleryMigrationId = 'seed_client_gallery_2026_12';
+      const galMigDone = await query<any>('SELECT id FROM system_migrations WHERE id = ?', [galleryMigrationId]);
+      if (galMigDone.length === 0) {
+        for (const item of initialGalleryItems) {
+          const g = item as any;
+          if (!g.id?.startsWith('gal-') || Number(g.id.replace('gal-', '')) < 16) continue;
+          await execute(
+            `INSERT IGNORE INTO gallery_items (
+              id, title, description, image, alt_text, category, location, sort_order, is_published
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+            [
+              g.id,
+              g.title,
+              g.description || '',
+              g.image,
+              g.altText || g.title || '',
+              g.category || 'Darshan',
+              g.location || 'Ujjain',
+              g.sortOrder || 0,
+              g.isPublished !== false ? 1 : 0,
+            ]
+          );
+          result.seeded.gallery = (result.seeded.gallery || 0) + 1;
+        }
+        await execute('INSERT INTO system_migrations (id) VALUES (?)', [galleryMigrationId]);
+      }
     }
 
     // 8b. Safe Auto-Seeding: Dedicated Darshan Items
