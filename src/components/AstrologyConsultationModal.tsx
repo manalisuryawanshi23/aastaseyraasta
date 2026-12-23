@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { createPortal } from 'react-dom';
 import { useLanguage } from '../context/LanguageContext';
 import { StoreService } from '../services/store';
 import { PreferredCallbackTime } from '../types';
@@ -46,7 +47,7 @@ export const AstrologyConsultationModal: React.FC<AstrologyConsultationModalProp
   const [isSuccess, setIsSuccess] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
 
-  if (!isOpen) return null;
+  if (!isOpen || typeof document === 'undefined') return null;
 
   const validateForm = (): boolean => {
     if (!fullName.trim()) {
@@ -158,8 +159,8 @@ export const AstrologyConsultationModal: React.FC<AstrologyConsultationModalProp
     onClose();
   };
 
-  return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 md:p-6 bg-black/75 backdrop-blur-sm overflow-y-auto animate-fade-in">
+  return createPortal(
+    <div className="fixed inset-0 z-50 flex items-start sm:items-center justify-center p-3 sm:p-4 md:p-6 bg-black/75 backdrop-blur-sm overflow-y-auto animate-fade-in">
       <div
         className="relative w-full max-w-2xl bg-[#FFFDF8] dark:bg-[#1A1816] text-stone-900 dark:text-stone-100 rounded-3xl shadow-2xl border border-amber-200/80 dark:border-amber-900/40 overflow-hidden my-auto transition-all"
         onClick={(e) => e.stopPropagation()}
@@ -516,6 +517,7 @@ export const AstrologyConsultationModal: React.FC<AstrologyConsultationModalProp
           </div>
         )}
       </div>
-    </div>
+    </div>,
+    document.body
   );
 };
