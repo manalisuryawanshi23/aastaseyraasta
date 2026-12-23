@@ -2988,15 +2988,25 @@ Sitemap: ${baseUrl}/sitemap.xml
     // 1. Home
     if (cleanPath === '' || cleanPath === '/') {
       const faqSchema = buildFAQSchema(initialFAQs.slice(0, 8).map((f) => ({ question: f.question, answer: f.answer })));
+      const featuredPoojasHtml = initialPoojas
+        .filter((p) => p.isPublished && p.isFeatured)
+        .slice(0, 8)
+        .map((p) => `<li><a href="/pooja/${escapeHtml(p.slug)}">${escapeHtml(p.name)}</a></li>`)
+        .join('');
+      const featuredToursHtml = initialTours
+        .filter((t) => t.isPublished)
+        .slice(0, 6)
+        .map((t) => `<li><a href="/spiritual-tours/${escapeHtml(t.slug)}">${escapeHtml(t.name)}</a></li>`)
+        .join('');
       return {
-        title: 'Official Vedic Pooja Booking & Spiritual Tours in Ujjain | Aastha Sey Raasta',
-        description: 'Book authentic Vedic Poojas, Rudrabhishek, Bhat Pooja, Kaal Sarp Dosh Shanti & Baglamukhi Havan in Ujjain Mahakaleshwar & Omkareshwar. Certified Pandits, Live Video Pooja & Pilgrimage Packages.',
-        keywords: 'Ujjain Pooja Booking, Mahakaleshwar Rudrabhishek, Kaal Sarp Dosh Pooja Ujjain, Mangalnath Bhat Pooja, Baglamukhi Havan Nalkheda, 84 Mahadev Yatra, Char Dham Yatra, Aastha Sey Raasta Seva',
+        title: 'Ujjain Darshan, Pooja & Journeys | Aastha Sey Raasta Seva',
+        description: 'Book Ujjain Darshan, Vedic Pooja, Rudrabhishek, Bhat Pooja, Kaal Sarp Dosh Shanti & Omkareshwar tours with Aastha Sey Raasta Seva. Trusted Ujjain guidance.',
+        keywords: 'Ujjain Darshan, Ujjain Pooja Booking, Puja Services in Ujjain, Mahakaleshwar Rudrabhishek, Kaal Sarp Dosh Pooja Ujjain, Mangalnath Bhat Pooja, Baglamukhi Havan Nalkheda, Ujjain Spiritual Journeys, 84 Mahadev Yatra, Aastha Sey Raasta Seva',
         canonicalUrl: `${BASE}/`,
         ogImage: `${BASE}/assets/images/header_bg_spiritual_1786196057015.jpg`,
         isKnownRoute: true,
         jsonLdString: buildServerGraph([faqSchema]),
-        ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>Official Vedic Pooja Booking &amp; Spiritual Tours in Ujjain — Aastha Sey Raasta Seva</h1><p>Book authentic Vedic Poojas, Rudrabhishek, Mangalnath &amp; Angareshwar Bhat Pooja, Kaal Sarp Dosh Shanti, Baglamukhi Havan &amp; spiritual pilgrimage tours across Ujjain, Omkareshwar, and India.</p><nav><a href="/pooja-services">Pooja Services</a> | <a href="/spiritual-tours">Spiritual Tours</a> | <a href="/destinations">Destinations</a> | <a href="/faq">FAQ</a> | <a href="/site-map">Site Map</a> | <a href="/contact">Contact</a></nav></main>`,
+        ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><p>Begin Your Journey of Faith</p><h1>Ujjain Pooja, Darshan &amp; Spiritual Journeys — Aastha Sey Raasta Seva</h1><p>Book Ujjain Darshan, authentic Vedic Pooja, Mahakaleshwar Rudrabhishek, Mangalnath &amp; Angareshwar Bhat Pooja, Kaal Sarp Dosh Shanti, Baglamukhi Havan &amp; spiritual pilgrimage tours across Ujjain, Omkareshwar, and India.</p><section><h2>Popular Ujjain Pooja Services</h2><ul>${featuredPoojasHtml}</ul></section><section><h2>Spiritual Tours &amp; Darshan Packages</h2><ul>${featuredToursHtml}</ul></section><nav><a href="/pooja-services">Pooja Services</a> | <a href="/spiritual-tours">Spiritual Tours</a> | <a href="/destinations">Destinations</a> | <a href="/blog">Spiritual Blog</a> | <a href="/faq">FAQ</a> | <a href="/site-map">Site Map</a> | <a href="/contact">Contact</a></nav></main>`,
       };
     }
 
@@ -3437,6 +3447,7 @@ Sitemap: ${baseUrl}/sitemap.xml
     const distPath = path.join(process.cwd(), 'dist');
     const indexHtmlPath = path.join(distPath, 'index.html');
     app.use(express.static(distPath, {
+      index: false,
       maxAge: '30d',
       setHeaders: (res, filePath) => {
         if (filePath.endsWith('.html')) {

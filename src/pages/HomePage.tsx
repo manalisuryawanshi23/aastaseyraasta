@@ -330,10 +330,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking, onOpenSearch 
   return (
     <div className="space-y-16 pb-12">
       <SEOHead
-        title="Official Vedic Pooja Booking & Spiritual Tours in Ujjain"
+        title="Ujjain Darshan, Pooja & Journeys | Aastha Sey Raasta Seva"
+        description="Book Ujjain Darshan, Vedic Pooja, Rudrabhishek, Bhat Pooja, Kaal Sarp Dosh Shanti & Omkareshwar tours with Aastha Sey Raasta Seva. Trusted Ujjain guidance."
+        keywords="Ujjain Darshan, Ujjain Pooja Booking, Puja Services in Ujjain, Mahakaleshwar Rudrabhishek, Kaal Sarp Dosh Pooja Ujjain, Mangalnath Bhat Pooja, Baglamukhi Havan Nalkheda, Ujjain Spiritual Journeys, 84 Mahadev Yatra, Aastha Sey Raasta Seva"
         canonicalUrl="https://aasthasaysrasta.com/"
         ogImage="/assets/images/header_bg_spiritual_1786196057015.jpg"
-        ogImageAlt="Aastha Sey Raasta Seva - Official Pooja Services & Spiritual Tours Ujjain"
+        ogImageAlt="Aastha Sey Raasta Seva - Ujjain Darshan, Pooja & Spiritual Journeys"
         jsonLd={[faqSchema]}
       />
 
@@ -349,21 +351,21 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking, onOpenSearch 
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-[10px] sm:text-xs font-medium tracking-wide uppercase backdrop-blur-md shadow-lg max-w-xs sm:max-w-none text-center">
             <Flame className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-amber-400 text-amber-400 shrink-0" />
-            <span className="leading-snug">{t('hero.badge', 'YOUR TRUSTED PARTNER FOR POOJA, DARSHAN & SPIRITUAL JOURNEYS')}</span>
+            <span className="leading-snug">{t('hero.badge', 'BEGIN YOUR JOURNEY OF FAITH')}</span>
           </div>
 
           {/* Main Title */}
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif font-bold text-amber-50 tracking-tight leading-[1.15]">
             {language === 'hi' ? (
               <>
-                {t('hero.title', 'पवित्र उज्जैन में प्रामाणिक वैदिक पूजा एवं तीर्थ यात्राएं')} <br />
+                {t('hero.title', 'उज्जैन पूजा, दर्शन एवं आध्यात्मिक यात्राएं')} — <br />
                 <span className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-100 bg-clip-text text-transparent">
                   {settings.hindiBusinessName || settings.businessName}
                 </span>
               </>
             ) : (
               <>
-                Begin Your Journey of Faith with <br />
+                Ujjain Pooja, Darshan &amp; Spiritual Journeys — <br />
                 <span className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-100 bg-clip-text text-transparent">
                   Aastha Sey Raasta Seva
                 </span>

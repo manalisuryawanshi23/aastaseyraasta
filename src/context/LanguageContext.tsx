@@ -66,7 +66,7 @@ const translations: Record<Language, Record<string, string>> = {
     'action.saved': 'Saved',
 
     // Hero Section
-    'hero.badge': 'YOUR TRUSTED PARTNER FOR POOJA, DARSHAN & SPIRITUAL JOURNEYS',
+    'hero.badge': 'BEGIN YOUR JOURNEY OF FAITH',
     'hero.title_prefix': 'Begin Your Journey of Faith with',
     'hero.subtitle': 'From Vedic Poojas to Darshan and Spiritual Yatras, we help you plan every step of your journey.',
     'hero.personalized_note': '✨ Every Pooja can be personalized to your preferences and spiritual requirements. ✨',
@@ -277,7 +277,7 @@ const translations: Record<Language, Record<string, string>> = {
     'action.saved': 'सहेजा गया',
 
     // Hero Section
-    'hero.badge': 'उज्जैन एवं प्रमुख तीर्थों में अधिकृत आध्यात्मिक सेवा',
+    'hero.badge': 'अपनी आस्था की पावन यात्रा आरंभ करें',
     'hero.title_prefix': 'अपनी पावन आध्यात्मिक यात्रा आरंभ करें',
     'hero.subtitle': 'पवित्र उज्जैन में अनुभवी वैदिक ब्राह्मणों द्वारा प्रामाणिक रुद्राभिषेक, भात पूजा, महामृत्युंजय जाप एवं सुगम तीर्थ यात्राएं।',
     'hero.personalized_note': '✨ प्रत्येक पूजा आपकी प्राथमिकताओं और आध्यात्मिक आवश्यकताओं के अनुसार अनुकूलित की जा सकती है। ✨',
