@@ -346,27 +346,33 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking, onOpenSearch 
         <HeroBackgroundSlider />
 
         {/* Hero Content */}
-        <div className="relative z-10 max-w-5xl mx-auto px-4 text-center space-y-6 pt-8">
+        <div className="relative z-10 max-w-6xl mx-auto px-4 text-center space-y-5 sm:space-y-6 pt-8">
           
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-[10px] sm:text-xs font-medium tracking-wide uppercase backdrop-blur-md shadow-lg max-w-xs sm:max-w-none text-center">
+          <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-[10px] sm:text-xs font-semibold tracking-widest uppercase backdrop-blur-md shadow-lg max-w-xs sm:max-w-none text-center">
             <Flame className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-amber-400 text-amber-400 shrink-0" />
             <span className="leading-snug">{t('hero.badge', 'BEGIN YOUR JOURNEY OF FAITH')}</span>
           </div>
 
           {/* Main Title */}
-          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif font-bold text-amber-50 tracking-tight leading-[1.15]">
+          <h1 className="font-serif font-bold text-center max-w-5xl mx-auto">
             {language === 'hi' ? (
               <>
-                {t('hero.title', 'उज्जैन पूजा, दर्शन एवं आध्यात्मिक यात्राएं')} — <br />
-                <span className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-100 bg-clip-text text-transparent">
+                <span className="block text-[26px] sm:text-4xl lg:text-[42px] xl:text-[48px] text-amber-50 tracking-tight leading-[1.22] [text-wrap:balance] drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]">
+                  {t('hero.title', 'उज्जैन पूजा, दर्शन एवं आध्यात्मिक यात्राएं')}
+                </span>
+                <span className="sr-only"> — </span>
+                <span className="mt-2 sm:mt-2.5 block text-2xl sm:text-[34px] lg:text-[40px] xl:text-[44px] font-extrabold tracking-wide bg-gradient-to-r from-amber-200 via-amber-400 to-amber-100 bg-clip-text text-transparent leading-[1.2] drop-shadow-[0_2px_10px_rgba(0,0,0,0.6)]">
                   {settings.hindiBusinessName || settings.businessName}
                 </span>
               </>
             ) : (
               <>
-                Ujjain Pooja, Darshan &amp; Spiritual Journeys — <br />
-                <span className="bg-gradient-to-r from-amber-200 via-amber-400 to-amber-100 bg-clip-text text-transparent">
+                <span className="block text-[26px] sm:text-4xl lg:text-[42px] xl:text-[48px] text-amber-50 tracking-tight leading-[1.2] [text-wrap:balance] drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]">
+                  Ujjain Pooja, Darshan &amp; Spiritual Journeys
+                </span>
+                <span className="sr-only"> — </span>
+                <span className="mt-2 sm:mt-2.5 block text-2xl sm:text-[34px] lg:text-[40px] xl:text-[44px] font-extrabold tracking-wide bg-gradient-to-r from-amber-200 via-amber-400 to-amber-100 bg-clip-text text-transparent leading-[1.2] drop-shadow-[0_2px_10px_rgba(0,0,0,0.6)]">
                   Aastha Sey Raasta Seva
                 </span>
               </>
