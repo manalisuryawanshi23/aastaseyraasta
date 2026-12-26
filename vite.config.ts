@@ -41,7 +41,7 @@ export default defineConfig(() => {
             if (id.includes('src/data/contentCatalog') || id.includes('src\\data\\contentCatalog')) {
               return 'catalog-hi';
             }
-            if (id.includes('src/data/initialData') || id.includes('src\\data\\initialData')) {
+            if (id.includes('src/data/initial') || id.includes('src\\data\\initial')) {
               return 'catalog-data';
             }
           },

@@ -31,7 +31,7 @@ var import_fs2 = __toESM(require("fs"), 1);
 var import_multer = __toESM(require("multer"), 1);
 var import_crypto = __toESM(require("crypto"), 1);
 
-// src/data/initialData.ts
+// src/data/initialCoreAndPoojas1.ts
 var initialSiteSettings = {
   businessName: "Aastha Sey Raasta Seva",
   hindiBusinessName: "\u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E \u0938\u0947\u0935\u093E",
@@ -92,7 +92,7 @@ var initialSiteSettings = {
   isMaintenanceMode: false,
   maintenanceMessage: "We are currently performing scheduled maintenance to enhance your spiritual experience. We will be back online shortly. For urgent inquiries or pooja bookings, please contact us on WhatsApp."
 };
-var initialPoojas = [
+var initialPoojasPart1 = [
   {
     "id": "pooja-nakshatra-shanti-pooja-ujjain",
     "name": "Nakshatra Shanti Pooja in Ujjain",
@@ -2008,7 +2008,11 @@ Arranging a mahamrityunjaya jaap in ujjain through Aastha Sey Raasta Seva guaran
     isPublished: true,
     createdAt: "2026-08-01T10:00:00Z",
     updatedAt: "2026-08-16T10:00:00Z"
-  },
+  }
+];
+
+// src/data/initialPoojasPart2.ts
+var initialPoojasPart2 = [
   {
     id: "pooja-mritsanjeevani",
     name: "MritSanjeevani Jaap & Pooja in Ujjain",
@@ -3767,6 +3771,8 @@ Our local Ujjain coordinators arrange qualified Vedic Shraddha Brahmins, freshly
     updatedAt: "2026-12-26T08:00:00Z"
   }
 ];
+
+// src/data/initialToursData.ts
 var rawTours = [
   {
     "id": "tour-ujjain-local",
@@ -6620,6 +6626,8 @@ var initialTours = [...rawTours].sort((a, b) => {
   const valB = idxB === -1 ? 9999 : idxB;
   return valA - valB;
 });
+
+// src/data/initialGuidesAndBlogs.ts
 var initialDestinations = [
   {
     id: "dest-ujjain",
@@ -9253,6 +9261,12 @@ var initialDarshanItems = [
     isPublished: true,
     createdAt: "2026-08-01T04:00:00Z"
   }
+];
+
+// src/data/initialData.ts
+var initialPoojas = [
+  ...initialPoojasPart1,
+  ...initialPoojasPart2
 ];
 
 // scripts/generateSitemap.ts
