@@ -1085,7 +1085,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onOpenSearch }) =
                 href={buildWhatsAppUrl({ phone: settings.whatsappNumber })}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white font-semibold text-xs flex items-center justify-center gap-2 transition-colors min-h-[48px] shadow-sm shadow-emerald-950/40"
+                className="w-full py-3 px-4 rounded-xl bg-emerald-700 hover:bg-emerald-800 active:bg-emerald-900 text-white font-semibold text-xs flex items-center justify-center gap-2 transition-colors min-h-[48px] shadow-sm shadow-emerald-950/40"
                 aria-label="Chat directly on WhatsApp"
               >
                 <MessageSquare className="w-4 h-4 fill-current shrink-0" />

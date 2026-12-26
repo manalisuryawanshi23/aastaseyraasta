@@ -58,61 +58,60 @@ function dispatchSyncEvent() {
 export function useApiSync() {
   useEffect(() => {
     let cancelled = false;
+    const isAdminPath =
+      typeof window !== 'undefined' &&
+      (window.location.pathname.startsWith('/admin') || window.location.pathname.startsWith('/dashboard'));
+    const suffix = isAdminPath ? '?all=true' : '';
 
     async function syncAll() {
-      let anyUpdated = false;
+      const results = await Promise.all([
+        fetchAndCache(`/api/poojas${suffix}`, KEYS.POOJAS),
+        fetchAndCache(`/api/tours${suffix}`, KEYS.TOURS).then((ok) => {
+          if (ok) StoreService.getTours(false);
+          return ok;
+        }),
+        fetchAndCache(`/api/destinations${suffix}`, KEYS.DESTINATIONS),
+        fetchAndCache(`/api/blogs${suffix}`, KEYS.BLOGS),
+        fetchAndCache(`/api/faqs${suffix}`, KEYS.FAQS),
+        fetchAndCache('/api/settings', KEYS.SETTINGS),
+        fetchAndCache(`/api/gallery${suffix}`, KEYS.GALLERY),
+        fetchAndCache(`/api/darshan${suffix}`, KEYS.DARSHAN),
+        fetchAndCache(`/api/testimonials${suffix}`, KEYS.TESTIMONIALS),
+      ]);
 
-      // 1. Sync poojas (all rows including drafts)
-      const poojaOk = await fetchAndCache('/api/poojas?all=true', KEYS.POOJAS);
-      if (poojaOk) anyUpdated = true;
-
-      // 2. Sync tours (all rows including drafts)
-      const tourOk = await fetchAndCache('/api/tours?all=true', KEYS.TOURS);
-      if (tourOk) {
-        StoreService.getTours(false);
-        anyUpdated = true;
-      }
-
-      // 3. Sync destinations
-      const destOk = await fetchAndCache('/api/destinations?all=true', KEYS.DESTINATIONS);
-      if (destOk) anyUpdated = true;
-
-      // 4. Sync blogs
-      const blogOk = await fetchAndCache('/api/blogs?all=true', KEYS.BLOGS);
-      if (blogOk) anyUpdated = true;
-
-      // 5. Sync FAQs
-      const faqOk = await fetchAndCache('/api/faqs?all=true', KEYS.FAQS);
-      if (faqOk) anyUpdated = true;
-
-      // 6. Sync site settings
-      const settingsOk = await fetchAndCache('/api/settings', KEYS.SETTINGS);
-      if (settingsOk) anyUpdated = true;
-
-      // 7. Sync gallery
-      const galleryOk = await fetchAndCache('/api/gallery?all=true', KEYS.GALLERY);
-      if (galleryOk) anyUpdated = true;
-
-      // 7b. Sync dedicated darshan items
-      const darshanOk = await fetchAndCache('/api/darshan?all=true', KEYS.DARSHAN);
-      if (darshanOk) anyUpdated = true;
-
-      // 8. Sync testimonials
-      const testimonialsOk = await fetchAndCache('/api/testimonials?all=true', KEYS.TESTIMONIALS);
-      if (testimonialsOk) anyUpdated = true;
-
-      // Note: Devotee leads, staff users, and astrology consultations are private admin data
-      // and are only synced inside AdminPage when authenticated.
-
-      if (!cancelled && anyUpdated) {
+      if (!cancelled && results.some(Boolean)) {
         dispatchSyncEvent();
       }
     }
 
-    syncAll();
+    // Sync immediately inside admin workspace; defer on public routes so initial paint & LCP stay unblocked
+    if (isAdminPath) {
+      syncAll();
+      return () => {
+        cancelled = true;
+      };
+    }
+
+    let timeoutId: ReturnType<typeof setTimeout> | undefined;
+    let idleId: number | undefined;
+    const startDeferred = () => {
+      timeoutId = setTimeout(() => {
+        if (!cancelled) syncAll();
+      }, 1500);
+    };
+
+    if (typeof window !== 'undefined' && 'requestIdleCallback' in window) {
+      idleId = (window as any).requestIdleCallback(startDeferred, { timeout: 2000 });
+    } else {
+      startDeferred();
+    }
 
     return () => {
       cancelled = true;
+      if (timeoutId) clearTimeout(timeoutId);
+      if (idleId !== undefined && typeof window !== 'undefined' && 'cancelIdleCallback' in window) {
+        (window as any).cancelIdleCallback(idleId);
+      }
     };
   }, []);
 }

@@ -234,6 +234,8 @@ export const DarshanCarousel: React.FC = () => {
                   <img 
                     src={item.image || DEFAULT_DARSHAN_FALLBACK} 
                     alt={item.name} 
+                    width={220}
+                    height={144}
                     loading="lazy"
                     decoding="async"
                     onError={(e) => {

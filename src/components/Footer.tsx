@@ -155,7 +155,19 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-red-950 via-[#2A0E11] to-stone-950 flex items-center justify-center shadow-lg shadow-amber-950/50 border border-amber-500/40 overflow-hidden p-1">
-                <img src="/logo.png" alt="Aastha Sey Raasta Logo" className="w-full h-full object-contain filter drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]" />
+                <img
+                  src="/logo-nav.webp"
+                  alt="Aastha Sey Raasta Logo"
+                  width={40}
+                  height={40}
+                  loading="lazy"
+                  decoding="async"
+                  onError={(e) => {
+                    const img = e.currentTarget;
+                    if (!img.src.endsWith('/logo.png')) img.src = '/logo.png';
+                  }}
+                  className="w-full h-full object-contain filter drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]"
+                />
               </div>
               <div>
                 <div className="font-serif font-bold text-xl text-amber-100 tracking-tight">
@@ -193,7 +205,7 @@ export const Footer: React.FC = () => {
                 href={buildWhatsAppUrl({ phone: settings.whatsappNumber })}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-3 py-1.5 rounded-lg bg-emerald-600/90 hover:bg-emerald-600 text-white text-xs font-medium flex items-center gap-1.5 transition-colors shadow-xs"
+                className="px-3 py-1.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-medium flex items-center gap-1.5 transition-colors shadow-xs"
               >
                 <MessageSquare className="w-3.5 h-3.5 fill-current" />
                 <span>{language === 'hi' ? 'व्हाट्सएप' : 'WhatsApp'}</span>
@@ -234,10 +246,10 @@ export const Footer: React.FC = () => {
 
           {/* Col 2: Sacred Vedic Poojas */}
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3.5 font-serif flex items-center gap-1.5">
+            <div className="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3.5 font-serif flex items-center gap-1.5">
               <Flame className="w-3.5 h-3.5 text-amber-500" />
               <span>{language === 'hi' ? 'वैदिक पूजा अनुष्ठान' : 'Vedic Poojas'}</span>
-            </h4>
+            </div>
             <ul className="space-y-2 text-xs">
               {poojaLinks.map((link) => (
                 <li key={link.label}>
@@ -260,10 +272,10 @@ export const Footer: React.FC = () => {
 
           {/* Col 3: Spiritual Tours & Circuits */}
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3.5 font-serif flex items-center gap-1.5">
+            <div className="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3.5 font-serif flex items-center gap-1.5">
               <Compass className="w-3.5 h-3.5 text-amber-500" />
               <span>{language === 'hi' ? 'आध्यात्मिक यात्रा पैकेज' : 'Spiritual Tours'}</span>
-            </h4>
+            </div>
             <ul className="space-y-2 text-xs">
               {yatraLinks.map((link) => (
                 <li key={link.label}>
@@ -287,10 +299,10 @@ export const Footer: React.FC = () => {
           {/* Col 4: About, Blog & Contact Links */}
           <div className="space-y-6">
             <div>
-              <h4 className="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3.5 font-serif flex items-center gap-1.5">
+              <div className="text-xs font-bold uppercase tracking-wider text-amber-400 mb-3.5 font-serif flex items-center gap-1.5">
                 <Info className="w-3.5 h-3.5 text-amber-500" />
                 <span>{language === 'hi' ? 'परिचय एवं दर्शन मार्गदर्शिका' : 'About & Guidance'}</span>
-              </h4>
+              </div>
               <ul className="space-y-2 text-xs">
                 {aboutAndCompanyLinks.map((link) => (
                   <li key={link.label}>
@@ -307,23 +319,23 @@ export const Footer: React.FC = () => {
             </div>
 
             <div>
-              <h4 className="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2 font-serif flex items-center gap-1.5">
+              <div className="text-xs font-bold uppercase tracking-wider text-amber-400 mb-2 font-serif flex items-center gap-1.5">
                 <BookOpen className="w-3.5 h-3.5 text-amber-500" />
                 <span>{language === 'hi' ? 'आध्यात्मिक ब्लॉग' : 'Spiritual Blog'}</span>
-              </h4>
-              <ul className="space-y-1.5 text-xs">
+              </div>
+              <ul className="space-y-1 text-xs">
                 {blogAndGuideLinks.slice(0, 3).map((link) => (
                   <li key={link.label}>
                     <a
                       href={link.href}
-                      className="hover:text-amber-200 transition-colors block text-[11px] text-stone-400 hover:text-stone-200 truncate"
+                      className="hover:text-amber-200 transition-colors block py-1.5 text-[11px] text-stone-300 truncate"
                     >
                       • {link.label}
                     </a>
                   </li>
                 ))}
-                <li className="pt-0.5">
-                  <a href="/blog" className="text-[11px] font-semibold text-amber-400 hover:text-amber-300 underline underline-offset-2">
+                <li className="pt-1">
+                  <a href="/blog" className="inline-block py-1.5 text-[11px] font-semibold text-amber-400 hover:text-amber-300 underline underline-offset-2">
                     {language === 'hi' ? 'समस्त आध्यात्मिक लेख पढ़ें →' : 'Read Spiritual Articles →'}
                   </a>
                 </li>

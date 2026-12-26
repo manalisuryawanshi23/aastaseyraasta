@@ -275,7 +275,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({
 
         {/* Display Mode Switches */}
         <div className="flex items-center gap-2 shrink-0">
-          <span className="text-stone-400 text-xs font-medium hidden md:inline">
+          <span className="text-stone-600 dark:text-stone-300 text-xs font-medium hidden md:inline">
             {language === 'hi' ? 'दृश्य प्रकार:' : 'View Mode:'}
           </span>
           <div className="bg-stone-100 dark:bg-stone-800 p-1 rounded-xl flex items-center gap-1 border border-stone-200 dark:border-stone-700">
@@ -284,7 +284,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({
               className={`p-1.5 rounded-lg text-xs transition-colors flex items-center gap-1 ${
                 viewMode === 'carousel'
                   ? 'bg-white dark:bg-stone-900 text-amber-800 dark:text-amber-300 shadow-sm font-semibold'
-                  : 'text-stone-500 hover:text-stone-800 dark:hover:text-stone-200'
+                  : 'text-stone-700 dark:text-stone-300 hover:text-stone-900 dark:hover:text-white'
               }`}
               title={language === 'hi' ? 'कंडोला मोड' : 'Carousel Mode'}
             >
@@ -297,7 +297,7 @@ export const Testimonials: React.FC<TestimonialsProps> = ({
               className={`p-1.5 rounded-lg text-xs transition-colors flex items-center gap-1 ${
                 viewMode === 'grid'
                   ? 'bg-white dark:bg-stone-900 text-amber-800 dark:text-amber-300 shadow-sm font-semibold'
-                  : 'text-stone-500 hover:text-stone-800 dark:hover:text-stone-200'
+                  : 'text-stone-700 dark:text-stone-300 hover:text-stone-900 dark:hover:text-white'
               }`}
               title={language === 'hi' ? 'ग्रिड मोड' : 'Grid Mode'}
             >
@@ -733,6 +733,8 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
               <img
                 src={item.photo}
                 alt={item.name}
+                width={44}
+                height={44}
                 loading="lazy"
                 decoding="async"
                 referrerPolicy="no-referrer"
@@ -824,6 +826,8 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
             <img
               src={item.reviewImage}
               alt="Devotee Temple Visit"
+              width={400}
+              height={128}
               loading="lazy"
               decoding="async"
               referrerPolicy="no-referrer"
@@ -848,7 +852,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
           <span>{language === 'hi' ? 'सहायक लगा' : 'Helpful'} ({item.helpfulCount || 12})</span>
         </button>
 
-        <span className="text-[10px] text-stone-400">
+        <span className="text-[10px] text-stone-600 dark:text-stone-400">
           {language === 'hi' ? 'उज्जैन सत्यापित' : 'Ujjain Verified'}
         </span>
       </div>

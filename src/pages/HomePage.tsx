@@ -764,7 +764,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking, onOpenSearch 
                     href={buildWhatsAppUrl({ phone: settings.whatsappNumber })}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full sm:w-auto py-2.5 px-6 rounded-xl bg-emerald-600 text-white font-medium text-xs hover:bg-emerald-700 transition-colors flex items-center justify-center gap-2"
+                    className="w-full sm:w-auto py-2.5 px-6 rounded-xl bg-emerald-700 text-white font-medium text-xs hover:bg-emerald-800 transition-colors flex items-center justify-center gap-2"
                   >
                     <MessageSquare className="w-3.5 h-3.5 fill-current" />
                     <span>{language === 'hi' ? 'व्हाट्सएप पर जुड़ें' : 'WHATSAPP US'}</span>
@@ -952,7 +952,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking, onOpenSearch 
                       <img
                         src={(item.image || '/assets/images/hero_mahakaleshwar_ujjain_1786193880733.jpg').replace(/^\/(?:src|public)\/assets\//, '/assets/')}
                         alt={item.altText}
+                        width={400}
+                        height={300}
                         loading="lazy"
+                        decoding="async"
                         onError={(e) => {
                           const target = e.target as HTMLImageElement;
                           if (!target.src.includes('hero_mahakaleshwar')) {
@@ -1009,7 +1012,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking, onOpenSearch 
 
           {/* Dynamic dot-indicator ● ● ● ● ○ ○ */}
           {filteredGalleryItems.length > 0 && (
-            <div className="flex justify-center items-center gap-2 mt-4">
+            <div className="flex justify-center items-center gap-1 mt-4">
               {filteredGalleryItems.map((_, i) => (
                 <button
                   key={i}
@@ -1020,13 +1023,17 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking, onOpenSearch 
                       scrollRef.current.scrollTo({ left: i * cardWidth, behavior: 'smooth' });
                     }
                   }}
-                  className={`w-2 h-2 rounded-full transition-all duration-300 ${
-                    i === activeIndex
-                      ? 'bg-rose-700 dark:bg-rose-500 scale-110'
-                      : 'bg-stone-350 dark:bg-stone-700 hover:bg-stone-400'
-                  }`}
+                  className="p-2 flex items-center justify-center rounded-full"
                   aria-label={`Go to slide ${i + 1}`}
-                />
+                >
+                  <span
+                    className={`w-2 h-2 rounded-full transition-all duration-300 block ${
+                      i === activeIndex
+                        ? 'bg-rose-700 dark:bg-rose-500 scale-110'
+                        : 'bg-stone-350 dark:bg-stone-700 hover:bg-stone-400'
+                    }`}
+                  />
+                </button>
               ))}
             </div>
           )}
@@ -1198,7 +1205,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenBooking, onOpenSearch 
                   href={buildWhatsAppUrl({ phone: settings.whatsappNumber })}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full sm:w-auto py-3.5 px-8 rounded-xl bg-emerald-600 text-white font-medium text-sm hover:bg-emerald-700 transition-colors flex items-center justify-center gap-2"
+                  className="w-full sm:w-auto py-3.5 px-8 rounded-xl bg-emerald-700 text-white font-medium text-sm hover:bg-emerald-800 transition-colors flex items-center justify-center gap-2"
                 >
                   <MessageSquare className="w-4 h-4 fill-current" />
                   <span>{t('action.whatsapp', 'Connect on WhatsApp')}</span>

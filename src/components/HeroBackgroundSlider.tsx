@@ -178,7 +178,7 @@ export const HeroBackgroundSlider: React.FC<HeroBackgroundSliderProps> = ({
             </div>
 
             {/* Dots */}
-            <div className="hidden md:flex items-center gap-1">
+            <div className="hidden md:flex items-center gap-0.5">
               {slides.map((_, idx) => (
                 <button
                   key={idx}
@@ -186,13 +186,17 @@ export const HeroBackgroundSlider: React.FC<HeroBackgroundSliderProps> = ({
                     markSlideLoaded(idx);
                     setCurrentIndex(idx);
                   }}
-                  className={`h-1.5 rounded-full transition-all duration-300 ${
-                    idx === currentIndex
-                      ? 'w-6 bg-amber-400 shadow-sm shadow-amber-400'
-                      : 'w-1.5 bg-white/30 hover:bg-white/60'
-                  }`}
+                  className="p-2 flex items-center justify-center rounded-full focus:outline-none"
                   aria-label={`Go to slide ${idx + 1}`}
-                />
+                >
+                  <span
+                    className={`h-1.5 rounded-full transition-all duration-300 block ${
+                      idx === currentIndex
+                        ? 'w-6 bg-amber-400 shadow-sm shadow-amber-400'
+                        : 'w-1.5 bg-white/40 hover:bg-white/70'
+                    }`}
+                  />
+                </button>
               ))}
             </div>
 

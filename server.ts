@@ -289,11 +289,11 @@ async function startServer() {
 
   // Static Asset Serving — supports both /assets/images (uploaded), /assets/audio, and /src/assets/images (bundled source)
   const staticCacheOptions = {
-    maxAge: '30d',
+    maxAge: '180d',
     etag: true,
     lastModified: true,
     setHeaders: (res: any) => {
-      res.setHeader('Cache-Control', 'public, max-age=2592000, stale-while-revalidate=86400');
+      res.setHeader('Cache-Control', 'public, max-age=15552000, stale-while-revalidate=86400');
     }
   };
   // ↓ Serve uploads from uploadDir (persistent path or local fallback)

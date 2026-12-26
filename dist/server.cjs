@@ -11548,11 +11548,11 @@ async function startServer() {
     next();
   });
   const staticCacheOptions = {
-    maxAge: "30d",
+    maxAge: "180d",
     etag: true,
     lastModified: true,
     setHeaders: (res) => {
-      res.setHeader("Cache-Control", "public, max-age=2592000, stale-while-revalidate=86400");
+      res.setHeader("Cache-Control", "public, max-age=15552000, stale-while-revalidate=86400");
     }
   };
   app.use("/assets/images", import_express.default.static(uploadDir, staticCacheOptions));

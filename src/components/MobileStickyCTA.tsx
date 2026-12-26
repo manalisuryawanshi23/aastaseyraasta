@@ -32,7 +32,7 @@ export const MobileStickyCTA: React.FC<MobileStickyCTAProps> = ({ onOpenBooking 
           })}
           target="_blank"
           rel="noopener noreferrer"
-          className="py-2.5 px-3 rounded-xl bg-emerald-600 text-white font-medium text-xs flex items-center justify-center gap-1.5 hover:bg-emerald-700 transition-colors shadow-sm"
+          className="py-2.5 px-3 rounded-xl bg-emerald-700 text-white font-medium text-xs flex items-center justify-center gap-1.5 hover:bg-emerald-800 transition-colors shadow-sm"
         >
           <MessageSquare className="w-3.5 h-3.5 fill-current" />
           <span>WhatsApp</span>
