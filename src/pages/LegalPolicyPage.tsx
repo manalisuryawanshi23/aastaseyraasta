@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { StoreService } from '../services/store';
 import { SEOHead } from '../components/SEOHead';
 import { Breadcrumbs } from '../components/Breadcrumbs';
+import { buildStaticPageSchema, buildBreadcrumbSchema, buildHowItWorksSchema } from '../utils/seoSchemas';
 import { useLanguage } from '../context/LanguageContext';
 import {
   ShieldCheck,
@@ -113,6 +114,19 @@ export const LegalPolicyPage: React.FC<LegalPolicyPageProps> = ({ defaultTab = '
         description={meta.description}
         canonicalUrl={meta.canonical}
         ogImage="/assets/images/header_bg_spiritual_1786196057015.jpg"
+        jsonLd={[
+          buildStaticPageSchema({
+            type: 'WebPage',
+            name: meta.title,
+            path: new URL(meta.canonical).pathname,
+            description: meta.description,
+          }),
+          buildBreadcrumbSchema([
+            { name: 'Home', url: '/' },
+            { name: meta.breadcrumb, url: new URL(meta.canonical).pathname },
+          ]),
+          ...(activeTab === 'how-it-works' ? [buildHowItWorksSchema()] : []),
+        ]}
       />
 
       <Breadcrumbs items={[{ label: meta.breadcrumb }]} />

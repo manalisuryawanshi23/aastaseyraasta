@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { StoreService } from '../services/store';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { SEOHead } from '../components/SEOHead';
+import { buildStaticPageSchema, buildBreadcrumbSchema } from '../utils/seoSchemas';
 import { Phone, Mail, MapPin, MessageSquare, Send, CheckCircle2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { buildWhatsAppUrl, formatWhatsAppDisplay } from '../utils/whatsapp';
@@ -38,11 +39,23 @@ export const ContactPage: React.FC = () => {
     <div className="max-w-7xl mx-auto px-4 py-8 space-y-10">
       <SEOHead
         title="Contact Ujjain Seva Kendra & Pandit Helpline"
-        description={`Reach out to ${settings.businessName} at Mahakal Marg Ujjain for pooja reservations, gotra sankalp, and yatra guidance.`}
+        description={`Reach out to ${settings.businessName} at 78 Manipark Way, Ujjain (+91 9111099799 / WhatsApp +91 9516355155) for pooja bookings and yatra guidance.`}
         keywords="Contact Ujjain Pandits, Mahakaleshwar Pooja Enquiry, Seva Kendra Ujjain Phone Number"
         canonicalUrl="https://aasthasaysrasta.com/contact"
         ogImage="/assets/images/header_bg_spiritual_1786196057015.jpg"
         ogImageAlt={`Contact ${settings.businessName} Seva Kendra Ujjain`}
+        jsonLd={[
+          buildStaticPageSchema({
+            type: 'ContactPage',
+            name: 'Contact Aastha Sey Raasta Seva Ujjain',
+            path: '/contact',
+            description: 'Reach Aastha Sey Raasta Seva at 78 Manipark Way, Ujjain (+91 9111099799 / WhatsApp +91 9516355155).',
+          }),
+          buildBreadcrumbSchema([
+            { name: 'Home', url: '/' },
+            { name: 'Contact Us', url: '/contact' },
+          ]),
+        ]}
       />
 
       <Breadcrumbs items={[{ label: t('nav.contact', 'Contact Us') }]} />
@@ -61,7 +74,7 @@ export const ContactPage: React.FC = () => {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-        
+
         {/* Contact Info Cards */}
         <div className="space-y-6">
           <div className="bg-white dark:bg-[#1C1917] p-6 rounded-2xl border border-[#121212]/10 dark:border-stone-800 shadow-sm space-y-4">

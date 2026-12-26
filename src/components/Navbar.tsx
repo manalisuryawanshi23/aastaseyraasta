@@ -207,7 +207,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onOpenSearch }) =
           <div className="flex items-center gap-1.5 sm:gap-3 min-w-0 overflow-hidden">
             <span className="flex items-center gap-1 text-amber-300 font-medium shrink-0">
               <Flame className="w-3.5 h-3.5 text-amber-400 fill-amber-400 shrink-0" />
-              <span className="hidden xs:inline truncate max-w-[120px] sm:max-w-none">{t('nav.tagline_location', 'Mahakal Marg, Ujjain')}</span>
+              <span className="hidden xs:inline truncate max-w-[140px] sm:max-w-none">{t('nav.tagline_location', '78 Manipark Way, Ujjain')}</span>
             </span>
             <span className="hidden lg:inline text-amber-400/40">•</span>
             <span className="hidden lg:inline text-amber-200/80 font-serif italic truncate">
@@ -734,7 +734,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking, onOpenSearch }) =
                     {language === 'hi' ? settings.hindiBusinessName : settings.businessName}
                   </div>
                   <div className="text-[10px] text-amber-400/80 font-medium">
-                    {t('nav.tagline_location', 'Mahakal Marg, Ujjain')}
+                    {t('nav.tagline_location', '78 Manipark Way, Ujjain')}
                   </div>
                 </div>
               </div>

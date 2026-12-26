@@ -35,7 +35,14 @@ interface SitemapUrl {
   priority: string;
 }
 
-export function generateSitemapXml(customBaseUrl?: string): string {
+export interface SitemapOverrides {
+  poojas?: typeof initialPoojas;
+  tours?: typeof initialTours;
+  destinations?: typeof initialDestinations;
+  blogs?: typeof initialBlogPosts;
+}
+
+export function generateSitemapXml(customBaseUrl?: string, overrides?: SitemapOverrides): string {
   let effectiveBaseUrl = (customBaseUrl || process.env.APP_URL || 'https://aasthasaysrasta.com').replace(/\/$/, '');
   if (!effectiveBaseUrl.includes('localhost')) {
     effectiveBaseUrl = 'https://aasthasaysrasta.com';
@@ -43,34 +50,44 @@ export function generateSitemapXml(customBaseUrl?: string): string {
   const BASE_URL = effectiveBaseUrl;
   const TODAY = new Date().toISOString().split('T')[0];
 
-  const urls: SitemapUrl[] = [
+  const poojasSource = overrides?.poojas && overrides.poojas.length > 0 ? overrides.poojas : initialPoojas;
+  const toursSource = overrides?.tours && overrides.tours.length > 0 ? overrides.tours : initialTours;
+  const destinationsSource = overrides?.destinations && overrides.destinations.length > 0 ? overrides.destinations : initialDestinations;
+  const blogsSource = overrides?.blogs && overrides.blogs.length > 0 ? overrides.blogs : initialBlogPosts;
+
+  const baseEntries: Array<{
+    path: string;
+    lastmod: string;
+    changefreq: SitemapUrl['changefreq'];
+    priority: string;
+  }> = [
     // Core Primary Routes
-    { loc: `${BASE_URL}/`, lastmod: TODAY, changefreq: 'daily', priority: '1.0' },
-    { loc: `${BASE_URL}/pooja-services`, lastmod: TODAY, changefreq: 'daily', priority: '0.9' },
-    { loc: `${BASE_URL}/spiritual-tours`, lastmod: TODAY, changefreq: 'daily', priority: '0.9' },
-    { loc: `${BASE_URL}/destinations`, lastmod: TODAY, changefreq: 'weekly', priority: '0.8' },
-    { loc: `${BASE_URL}/blog`, lastmod: TODAY, changefreq: 'daily', priority: '0.8' },
-    { loc: `${BASE_URL}/site-map`, lastmod: TODAY, changefreq: 'weekly', priority: '0.8' },
+    { path: '/', lastmod: TODAY, changefreq: 'daily', priority: '1.0' },
+    { path: '/pooja-services', lastmod: TODAY, changefreq: 'daily', priority: '0.9' },
+    { path: '/spiritual-tours', lastmod: TODAY, changefreq: 'daily', priority: '0.9' },
+    { path: '/destinations', lastmod: TODAY, changefreq: 'weekly', priority: '0.8' },
+    { path: '/blog', lastmod: TODAY, changefreq: 'daily', priority: '0.8' },
+    { path: '/site-map', lastmod: TODAY, changefreq: 'weekly', priority: '0.8' },
 
     // Static Informational Routes
-    { loc: `${BASE_URL}/about-us`, lastmod: TODAY, changefreq: 'monthly', priority: '0.7' },
-    { loc: `${BASE_URL}/how-it-works`, lastmod: TODAY, changefreq: 'monthly', priority: '0.7' },
-    { loc: `${BASE_URL}/testimonials`, lastmod: TODAY, changefreq: 'weekly', priority: '0.7' },
-    { loc: `${BASE_URL}/gallery`, lastmod: TODAY, changefreq: 'weekly', priority: '0.7' },
-    { loc: `${BASE_URL}/faq`, lastmod: TODAY, changefreq: 'weekly', priority: '0.7' },
-    { loc: `${BASE_URL}/contact`, lastmod: TODAY, changefreq: 'monthly', priority: '0.7' },
-    { loc: `${BASE_URL}/privacy-policy`, lastmod: TODAY, changefreq: 'yearly', priority: '0.4' },
-    { loc: `${BASE_URL}/terms-and-conditions`, lastmod: TODAY, changefreq: 'yearly', priority: '0.4' },
-    { loc: `${BASE_URL}/disclaimer`, lastmod: TODAY, changefreq: 'yearly', priority: '0.4' },
-    { loc: `${BASE_URL}/refund-cancellation-policy`, lastmod: TODAY, changefreq: 'yearly', priority: '0.4' },
+    { path: '/about-us', lastmod: TODAY, changefreq: 'monthly', priority: '0.7' },
+    { path: '/how-it-works', lastmod: TODAY, changefreq: 'monthly', priority: '0.7' },
+    { path: '/testimonials', lastmod: TODAY, changefreq: 'weekly', priority: '0.7' },
+    { path: '/gallery', lastmod: TODAY, changefreq: 'weekly', priority: '0.7' },
+    { path: '/faq', lastmod: TODAY, changefreq: 'weekly', priority: '0.7' },
+    { path: '/contact', lastmod: TODAY, changefreq: 'monthly', priority: '0.7' },
+    { path: '/privacy-policy', lastmod: TODAY, changefreq: 'yearly', priority: '0.4' },
+    { path: '/terms-and-conditions', lastmod: TODAY, changefreq: 'yearly', priority: '0.4' },
+    { path: '/disclaimer', lastmod: TODAY, changefreq: 'yearly', priority: '0.4' },
+    { path: '/refund-cancellation-policy', lastmod: TODAY, changefreq: 'yearly', priority: '0.4' },
   ];
 
   // Dynamically add all published Pooja Services
-  initialPoojas.forEach((p) => {
+  poojasSource.forEach((p) => {
     if (p.isPublished) {
-      urls.push({
-        loc: `${BASE_URL}/pooja/${p.slug}`,
-        lastmod: p.updatedAt ? p.updatedAt.split('T')[0] : TODAY,
+      baseEntries.push({
+        path: `/pooja/${p.slug}`,
+        lastmod: p.updatedAt ? String(p.updatedAt).split('T')[0] : TODAY,
         changefreq: 'weekly',
         priority: '0.9',
       });
@@ -78,11 +95,11 @@ export function generateSitemapXml(customBaseUrl?: string): string {
   });
 
   // Dynamically add all published Spiritual Tours
-  initialTours.forEach((t) => {
+  toursSource.forEach((t) => {
     if (t.isPublished) {
-      urls.push({
-        loc: `${BASE_URL}/spiritual-tours/${t.slug}`,
-        lastmod: t.updatedAt ? t.updatedAt.split('T')[0] : TODAY,
+      baseEntries.push({
+        path: `/spiritual-tours/${t.slug}`,
+        lastmod: t.updatedAt ? String(t.updatedAt).split('T')[0] : TODAY,
         changefreq: 'weekly',
         priority: '0.9',
       });
@@ -90,11 +107,11 @@ export function generateSitemapXml(customBaseUrl?: string): string {
   });
 
   // Dynamically add all published Destinations
-  initialDestinations.forEach((d) => {
+  destinationsSource.forEach((d) => {
     if (d.isPublished) {
-      urls.push({
-        loc: `${BASE_URL}/destinations/${d.slug}`,
-        lastmod: d.updatedAt ? d.updatedAt.split('T')[0] : TODAY,
+      baseEntries.push({
+        path: `/destinations/${d.slug}`,
+        lastmod: d.updatedAt ? String(d.updatedAt).split('T')[0] : TODAY,
         changefreq: 'monthly',
         priority: '0.8',
       });
@@ -102,16 +119,37 @@ export function generateSitemapXml(customBaseUrl?: string): string {
   });
 
   // Dynamically add all published Blog Posts
-  initialBlogPosts.forEach((b) => {
+  blogsSource.forEach((b) => {
     if (b.isPublished) {
-      urls.push({
-        loc: `${BASE_URL}/blog/${b.slug}`,
-        lastmod: b.updatedAt ? b.updatedAt.split('T')[0] : TODAY,
+      baseEntries.push({
+        path: `/blog/${b.slug}`,
+        lastmod: b.updatedAt ? String(b.updatedAt).split('T')[0] : TODAY,
         changefreq: 'weekly',
         priority: '0.8',
       });
     }
   });
+
+  // Dedupe paths and include reciprocal Hindi (/hi) URLs for primary, pooja, tour, destination, blog & trust pages
+  const seen = new Set<string>();
+  const urls: SitemapUrl[] = [];
+  for (const entry of baseEntries) {
+    if (seen.has(entry.path)) continue;
+    seen.add(entry.path);
+    urls.push({
+      loc: `${BASE_URL}${entry.path}`,
+      lastmod: entry.lastmod,
+      changefreq: entry.changefreq,
+      priority: entry.priority,
+    });
+    const hiPath = entry.path === '/' ? '/hi' : `/hi${entry.path}`;
+    urls.push({
+      loc: `${BASE_URL}${hiPath}`,
+      lastmod: entry.lastmod,
+      changefreq: entry.changefreq,
+      priority: entry.priority === '1.0' ? '0.9' : entry.priority,
+    });
+  }
 
   // Build Google Search Console compliant XML document
   let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;

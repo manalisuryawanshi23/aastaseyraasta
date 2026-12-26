@@ -21,7 +21,7 @@ const translations: Record<Language, Record<string, string>> = {
   en: {
     // Top Bar & Navbar
     'topbar.helpline': '24/7 Spiritual Enquiries & Pandit Booking:',
-    'topbar.address': 'Mahakal Marg, Near Mahakaleshwar Temple, Ujjain',
+    'topbar.address': '78 Manipark Way, Ujjain, Madhya Pradesh - 456001',
     'nav.home': 'Home',
     'nav.pooja': 'Pooja Services',
     'nav.tours': 'Spiritual Tours',
@@ -31,7 +31,7 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.contact': 'Contact',
     'nav.book': 'Book / Enquire',
     'nav.search': 'Search',
-    'nav.tagline_location': 'Mahakal Marg, Ujjain',
+    'nav.tagline_location': '78 Manipark Way, Ujjain',
     'nav.admin': 'Admin CMS',
     'nav.saved': 'Saved Items',
     'nav.switch_lang': 'हिन्दी',
@@ -225,14 +225,14 @@ const translations: Record<Language, Record<string, string>> = {
     'footer.yatra_circuits': 'Sacred Yatra Circuits',
     'footer.destinations': 'Holy Pilgrimage Hubs',
     'footer.contact_info': 'Official Contact & Seva Kendra',
-    'footer.address_label': 'Mahakal Marg, Near Mahakaleshwar Mandir, Ujjain, Madhya Pradesh - 456001',
+    'footer.address_label': '78 Manipark Way, Ujjain, Madhya Pradesh - 456001',
     'footer.copyright': 'All Rights Reserved. Blessed with devotion in Sacred Avantika Puri, Ujjain.',
     'footer.disclaimer': 'Authentic Vedic Seva Kendra • Certified Brahmins • Transparent Dakshina & Pricing.',
   },
   hi: {
     // Top Bar & Navbar
     'topbar.helpline': '24/7 आध्यात्मिक मार्गदर्शन एवं पंडित बुकिंग:',
-    'topbar.address': 'महाकाल मार्ग, महाकालेश्वर मंदिर के समीप, उज्जैन',
+    'topbar.address': '78 मणिपार्क वे, उज्जैन, मध्य प्रदेश - 456001',
     'nav.home': 'मुख्य पृष्ठ',
     'nav.pooja': 'पूजा सेवाएं',
     'nav.tours': 'आध्यात्मिक यात्राएं',
@@ -242,7 +242,7 @@ const translations: Record<Language, Record<string, string>> = {
     'nav.contact': 'संपर्क करें',
     'nav.book': 'पूजा / यात्रा बुक करें',
     'nav.search': 'खोजें',
-    'nav.tagline_location': 'महाकाल मार्ग, उज्जैन',
+    'nav.tagline_location': '78 मणिपार्क वे, उज्जैन',
     'nav.admin': 'प्रबंधक क्षेत्र',
     'nav.saved': 'सहेजे गए',
     'nav.switch_lang': 'English',
@@ -447,6 +447,8 @@ const LanguageContext = createContext<LanguageContextType | undefined>(undefined
 export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }) => {
   const [language, setLanguageState] = useState<Language>(() => {
     if (typeof window !== 'undefined') {
+      const p = window.location.pathname;
+      if (p === '/hi' || p.startsWith('/hi/')) return 'hi';
       const saved = localStorage.getItem('aastha_lang');
       if (saved === 'hi' || saved === 'en') return saved;
     }
@@ -458,6 +460,22 @@ export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }
     if (typeof window !== 'undefined') {
       localStorage.setItem('aastha_lang', lang);
       document.documentElement.lang = lang;
+
+      const curPath = window.location.pathname || '/';
+      const isUtility = curPath.startsWith('/admin') || curPath.startsWith('/dashboard');
+      if (!isUtility) {
+        const cleanCur = curPath.length > 1 && curPath.endsWith('/') ? curPath.slice(0, -1) : curPath;
+        const isCurrentlyHi = cleanCur === '/hi' || cleanCur.startsWith('/hi/');
+        if (lang === 'hi' && !isCurrentlyHi) {
+          const nextPath = cleanCur === '/' ? '/hi' : `/hi${cleanCur}`;
+          window.history.pushState({}, '', nextPath + window.location.search);
+          window.dispatchEvent(new CustomEvent('aastha:locationchange'));
+        } else if (lang === 'en' && isCurrentlyHi) {
+          const stripped = cleanCur.replace(/^\/hi(?=\/|$)/, '') || '/';
+          window.history.pushState({}, '', stripped + window.location.search);
+          window.dispatchEvent(new CustomEvent('aastha:locationchange'));
+        }
+      }
     }
   };
 
@@ -469,6 +487,20 @@ export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }
     if (typeof window !== 'undefined') {
       document.documentElement.lang = language;
     }
+  }, [language]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const syncFromPath = () => {
+      const p = window.location.pathname;
+      if (p === '/hi' || p.startsWith('/hi/')) {
+        setLanguageState('hi');
+      } else if (language === 'hi' && localStorage.getItem('aastha_lang') !== 'hi') {
+        setLanguageState('en');
+      }
+    };
+    window.addEventListener('popstate', syncFromPath);
+    return () => window.removeEventListener('popstate', syncFromPath);
   }, [language]);
 
   const t = (key: string, defaultText?: string): string => {

@@ -88,4 +88,76 @@ export const DESTINATION_FAQS: Record<string, { question: string; answer: string
       answer: 'Khajrana Ganesh Temple in Indore is the most revered Ganesh shrine in the city, known for granting wishes especially for business success, education, and new beginnings. The temple was historically protected by Ahilya Bai Holkar.',
     },
   ],
+  'mahakaleshwar-temple-ujjain': [
+    {
+      question: 'What are the darshan and Bhasma Aarti timings at Mahakaleshwar Temple Ujjain?',
+      answer: 'Shri Mahakaleshwar Jyotirlinga opens at 4:00 AM daily for the two-hour Bhasma Aarti and remains open for general darshan and Shighra Darshan until 10:30 PM Shayan Aarti, with brief pauses during Bhog and Sandhya Aarti.',
+    },
+    {
+      question: 'How is Bhasma Aarti booked at Mahakaleshwar Temple?',
+      answer: 'Bhasma Aarti passes are issued directly through the official Shri Mahakaleshwar Temple Management Committee portal (shrimahakaleshwar.com) 30 days in advance or via the official offline token counter. Aastha Sey Raasta Seva assists pilgrims with early-morning hotel transfers and Vedic Sankalp rituals.',
+    },
+    {
+      question: 'What is the dress code for Mahakaleshwar Temple Garbhagriha and Bhasma Aarti?',
+      answer: 'For Bhasma Aarti and Garbhagriha entry, traditional attire is required: an unstitched dhoti and sola (angavastram) for men and a saree for women. Modest traditional Indian clothing is recommended for general and Shighra Darshan.',
+    },
+    {
+      question: 'Can Rudrabhishek Pooja be arranged at Mahakaleshwar Kshetra in Ujjain?',
+      answer: 'Yes. Verified Vedic Brahmins perform authentic Rudrabhishek, Laghu Rudra, and Mahamrityunjaya Jaap at authorized Shiva sanctums in Mahakaleshwar Kshetra and along Ramghat on the Kshipra River with Gotra Sankalp.',
+    },
+  ],
+  'kal-bhairav-temple-ujjain': [
+    {
+      question: 'What are the opening timings of Kal Bhairav Temple in Ujjain?',
+      answer: 'Kal Bhairav Temple in Ujjain is typically open daily from 5:00 AM to 9:00 PM, with extra pilgrim queues on Ashtami, Sundays, and Tuesdays.',
+    },
+    {
+      question: 'Why is liquor (Madira) offered as prasad at Kal Bhairav Temple Ujjain?',
+      answer: 'Kal Bhairav Ujjain follows an ancient Vamachara/Tantrik tradition where consecrated madira (from authorized stalls outside the temple) is offered symbolically in a saucer to the deity, while sweets, flowers, and coconut prasad are also widely offered.',
+    },
+    {
+      question: 'Which traditional poojas are associated with Kal Bhairav Temple Ujjain?',
+      answer: 'Devotees commonly visit Kal Bhairav Temple during Ujjain Darshan for Kaal Bhairav Ashtakam prayers, Mirchi Havan at nearby Vikrant Bhairav, and protection from fear and obstacles.',
+    },
+    {
+      question: 'How far is Kal Bhairav Temple from Mahakaleshwar Jyotirlinga?',
+      answer: 'Kal Bhairav Temple sits near the Kshipra River in Bhairavgarh, about 5 km (15-20 minutes by cab or auto) north of Shri Mahakaleshwar Temple.',
+    },
+  ],
+  'mangalnath-temple-ujjain': [
+    {
+      question: 'Why is Mangalnath Temple in Ujjain famous for Mangal Dosh Bhat Pooja?',
+      answer: 'According to the Matsya Purana and Skanda Purana, Ujjain is revered as Mangal Janmasthali (the cosmic birthplace of planet Mars) situated near the Tropic of Cancer. Offering cool cooked white rice (Bhat) over the Shivling is traditionally performed here to pacify fiery Mars afflictions.',
+    },
+    {
+      question: 'What are the best days and timings for Bhat Pooja at Mangalnath Temple?',
+      answer: 'Tuesdays (Mangalwar), Bhauma Pradosh, and Angarki Chaturthi are considered especially auspicious. Morning sankalp slots generally run between 7:00 AM and 12:30 PM.',
+    },
+    {
+      question: 'Can Bhat Pooja at Mangalnath be performed online if the devotee cannot travel?',
+      answer: 'Yes. Through Aastha Sey Raasta Seva, devotees who cannot visit Ujjain in person can participate via live video Gotra Sankalp while qualified Vedic Pandits conduct the full ritual and dispatch Prasad.',
+    },
+    {
+      question: 'How far is Mangalnath Temple from Mahakaleshwar Temple?',
+      answer: 'Mangalnath Temple overlooks the Kshipra River roughly 5 km north of Mahakaleshwar Temple, taking 15-20 minutes by private cab.',
+    },
+  ],
+  'angareshwar-temple-ujjain': [
+    {
+      question: 'What is the difference between Angareshwar Mahadev and Mangalnath Temple in Ujjain?',
+      answer: 'Both Kshipra riverbank shrines are devoted to planet Mars (Mangal Dev). Mangalnath stands on the historic Tropic of Cancer hillock and is famed for classical Manglik Bhat Pooja, whereas Angareshwar Mahadev sits quietly on the Kshipra bank and is widely visited for both Mangal Bhat Pooja and Angarak Dosh (Mars-Rahu) pacification.',
+    },
+    {
+      question: 'When should devotees perform Angarak Dosh or Bhat Pooja at Angareshwar Temple?',
+      answer: 'Tuesdays, auspicious Mars Nakshatras, and morning hours from 7:00 AM to 12:00 PM are traditionally preferred for calm riverbank Bhat Pooja and Angarak Shanti.',
+    },
+    {
+      question: 'What dress code and preparation are recommended for Angareshwar Temple rituals?',
+      answer: 'Devotees are advised to bathe early, wear clean traditional attire (red, yellow, or white), avoid black outfits during Mars rituals, and observe light satvik food before morning Sankalp.',
+    },
+    {
+      question: 'How to reach Angareshwar Mahadev Temple in Ujjain?',
+      answer: 'Angareshwar Temple is located near Siddhvat/Mangalnath road along the Kshipra River, approximately 6 km from Ujjain Junction railway station.',
+    },
+  ],
 };

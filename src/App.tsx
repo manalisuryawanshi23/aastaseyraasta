@@ -68,6 +68,7 @@ export default function App() {
     };
 
     window.addEventListener('popstate', handleLocationChange);
+    window.addEventListener('aastha:locationchange', handleLocationChange);
 
     // Intercept client-side link clicks for smooth routing
     const handleLinkClick = (e: MouseEvent) => {
@@ -79,10 +80,20 @@ export default function App() {
         !target.getAttribute('target')
       ) {
         const url = new URL(target.href);
-        if (url.pathname !== currentPath) {
+        let nextPathname = url.pathname;
+        const isHiRoute = currentPath === '/hi' || currentPath.startsWith('/hi/');
+        const skipHiPrefix =
+          nextPathname.startsWith('/hi') ||
+          nextPathname.startsWith('/admin') ||
+          nextPathname.startsWith('/dashboard') ||
+          nextPathname.startsWith('/assets');
+        if (isHiRoute && !skipHiPrefix && !target.hasAttribute('data-no-hi-prefix')) {
+          nextPathname = nextPathname === '/' ? '/hi' : `/hi${nextPathname}`;
+        }
+        if (nextPathname !== currentPath) {
           e.preventDefault();
-          window.history.pushState({}, '', url.pathname);
-          setCurrentPath(url.pathname);
+          window.history.pushState({}, '', nextPathname + url.search);
+          setCurrentPath(nextPathname);
           window.scrollTo(0, 0);
         }
       }
@@ -92,6 +103,7 @@ export default function App() {
 
     return () => {
       window.removeEventListener('popstate', handleLocationChange);
+      window.removeEventListener('aastha:locationchange', handleLocationChange);
       document.removeEventListener('click', handleLinkClick);
     };
   }, [currentPath]);
@@ -105,10 +117,11 @@ export default function App() {
 
   // Simple URL Route matching with canonical routing & 404 safety
   const renderCurrentView = () => {
-    // Strip trailing slash for consistency (e.g. /about-us/ -> /about-us)
-    const path = currentPath.length > 1 && currentPath.endsWith('/')
+    // Strip trailing slash and optional /hi language prefix
+    const rawPath = currentPath.length > 1 && currentPath.endsWith('/')
       ? currentPath.slice(0, -1)
       : currentPath;
+    const path = rawPath === '/hi' ? '/' : rawPath.startsWith('/hi/') ? rawPath.slice(3) : rawPath;
 
     if (path === '/' || path === '') {
       return (

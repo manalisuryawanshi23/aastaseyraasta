@@ -14,9 +14,36 @@ export default defineConfig(() => {
     build: {
       rollupOptions: {
         output: {
-          manualChunks: {
-            'vendor-react': ['react', 'react-dom'],
-            'vendor-icons': ['lucide-react'],
+          manualChunks(id) {
+            if (id.includes('node_modules')) {
+              if (
+                id.includes('react-dom') ||
+                id.includes('/react/') ||
+                id.includes('\\react\\') ||
+                id.includes('scheduler')
+              ) {
+                return 'vendor-react';
+              }
+              if (id.includes('lucide-react')) {
+                return 'vendor-icons';
+              }
+              if (id.includes('recharts') || id.includes('d3-')) {
+                return 'vendor-charts';
+              }
+              if (id.includes('motion') || id.includes('framer-motion')) {
+                return 'vendor-motion';
+              }
+              if (id.includes('@google/genai')) {
+                return 'vendor-genai';
+              }
+              return;
+            }
+            if (id.includes('src/data/contentCatalog') || id.includes('src\\data\\contentCatalog')) {
+              return 'catalog-hi';
+            }
+            if (id.includes('src/data/initialData') || id.includes('src\\data\\initialData')) {
+              return 'catalog-data';
+            }
           },
         },
       },

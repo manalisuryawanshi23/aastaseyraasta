@@ -60,7 +60,7 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({ onOpenBookin
               : 'Read real feedback from devotees across India and abroad who completed Vedic poojas, gotra sankalp rituals, and spiritual pilgrimages under our certified Gurukul Brahmins.'}
           </p>
 
-          {/* Quick Rating Summary */}
+          {/* Quick Rating Summary — only show numeric rating when >= 3 verified reviews exist */}
           <div className="flex flex-wrap items-center gap-4 pt-2">
             <div className="flex items-center gap-1.5 bg-black/40 px-3.5 py-1.5 rounded-xl border border-amber-500/30">
               <div className="flex text-amber-400">
@@ -68,7 +68,13 @@ export const TestimonialsPage: React.FC<TestimonialsPageProps> = ({ onOpenBookin
                   <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
                 ))}
               </div>
-              <span className="text-xs font-bold text-amber-200">4.9 / 5.0 Rating</span>
+              <span className="text-xs font-bold text-amber-200">
+                {testimonials.length >= 3
+                  ? `${(testimonials.reduce((sum, item) => sum + (Number(item.rating) || 5), 0) / testimonials.length).toFixed(1)} / 5.0 (${testimonials.length} Verified Reviews)`
+                  : language === 'hi'
+                  ? 'सत्यापित यजमान प्रतिक्रिया'
+                  : 'Verified Devotee Feedback'}
+              </span>
             </div>
             <div className="flex items-center gap-1.5 text-xs text-stone-300">
               <ShieldCheck className="w-4 h-4 text-emerald-400" />

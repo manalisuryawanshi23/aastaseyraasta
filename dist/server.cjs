@@ -591,6 +591,8 @@ var initialPoojas = [
       "rudrabhishek in ujjain",
       "ujjain rudrabhishek pooja",
       "rudrabhishek pooja booking ujjain",
+      "rudrabhishek puja ujjain",
+      "mahakal rudrabhishek puja price ujjain",
       "rudrabhishek pooja price in ujjain",
       "rudrabhishek at shiva temples ujjain",
       "rudrabhishek seva ujjain",
@@ -814,6 +816,8 @@ Organizing a Navgraha Shanti Pooja in Ujjain connects pilgrims with the sacred h
       "angareshwar temple ujjain bhat pooja",
       "mangal dosh bhat pooja angareshwar",
       "bhat pooja booking angareshwar ujjain",
+      "bhaat puja angareshwar ujjain",
+      "angareshwar mahadev puja cost",
       "angareshwar mahadev ujjain pooja",
       "mangal shanti bhat pooja ujjain"
     ],
@@ -923,6 +927,8 @@ Arranging a Bhat Pooja at Angareshwar Temple through Aastha Sey Raasta Seva ensu
       "mangalnath temple ujjain bhat pooja",
       "mangalnath bhat pooja price",
       "manglik dosh bhat pooja mangalnath",
+      "bhaat puja mangalnath ujjain",
+      "mangal dosh bhaat puja",
       "bhat pooja online booking ujjain",
       "mangalnath pooja booking"
     ],
@@ -1034,6 +1040,8 @@ Organizing a Bhat Pooja at Mangalnath Temple through Aastha Sey Raasta Seva offe
       "angarak dosh pooja booking ujjain",
       "mangal rahu conjunction pooja ujjain",
       "angarak dosh shanti puja price",
+      "angarak dosh puja ujjain",
+      "mangal rahu angarak yog puja",
       "angarak dosh online booking"
     ],
     searchIntent: "Transactional & Informational (Devotees seeking Vedic pacification for Angarak Dosh in Ujjain)",
@@ -1245,6 +1253,8 @@ Arranging a grahan dosh pooja in ujjain connects pilgrims with experienced and V
     focusKeyword: "kaal sarp dosh pooja in ujjain",
     secondaryKeywords: [
       "kaal sarp dosh shanti pooja ujjain",
+      "kalsarp dosh puja ujjain",
+      "kal sarp puja cost ujjain",
       "kaal sarp pooja price in ujjain",
       "kaal sarp pooja booking ujjain",
       "ujjain kaal sarp dosh nivaran",
@@ -1355,6 +1365,8 @@ Organizing a kaal sarp dosh pooja in ujjain connects pilgrims with experienced, 
     secondaryKeywords: [
       "pind daan in ujjain siddhvat",
       "pitru shanti pooja booking ujjain",
+      "pitra dosh puja ujjain",
+      "pitrudosh shanti puja siddhvat",
       "til tarpan pooja ujjain ramghat",
       "shraddha tarpan pooja ujjain",
       "pitru dosh shanti pooja ujjain"
@@ -1903,6 +1915,8 @@ Arrangement requirements and ritual scales can be tailored to individual devotee
     focusKeyword: "mahamrityunjaya jaap in ujjain",
     secondaryKeywords: [
       "mahamrityunjaya pooja in ujjain",
+      "mahamrityunjaya mantra jaap puja ujjain",
+      "maha mrityunjay jap cost ujjain",
       "mahamrityunjaya jaap price ujjain",
       "mahamrityunjaya jaap booking ujjain",
       "mahamrityunjaya havan ujjain",
@@ -3572,6 +3586,7 @@ Arranging a nagbali pooja in ujjain through Aastha Sey Raasta Seva guarantees co
     focusKeyword: "narayan bali pooja in ujjain",
     secondaryKeywords: [
       "narayan bali vidhi ujjain",
+      "narayan bali pitra puja ujjain",
       "narayan bali pooja cost ujjain",
       "pitru dosh narayan bali ujjain",
       "narayan bali moksha siddhvat ujjain"
@@ -3639,6 +3654,117 @@ Arranging a narayan bali pooja in ujjain through Aastha Sey Raasta Seva guarante
     isPublished: true,
     createdAt: "2026-08-01T10:00:00Z",
     updatedAt: "2026-08-16T10:00:00Z"
+  },
+  {
+    id: "pooja-pind-daan-tarpan",
+    name: "Pind Daan & Til Tarpan Pooja in Ujjain",
+    hindiName: "\u092A\u093F\u0902\u0921 \u0926\u093E\u0928 \u090F\u0935\u0902 \u0924\u093F\u0932 \u0924\u0930\u094D\u092A\u0923 \u092A\u0942\u091C\u093E \u2014 \u0938\u093F\u0926\u094D\u0927\u0935\u091F / \u0930\u093E\u092E\u0918\u093E\u091F, \u0909\u091C\u094D\u091C\u0948\u0928",
+    slug: "pind-daan-tarpan-siddhvat-ujjain",
+    urlSlug: "/pooja/pind-daan-tarpan-siddhvat-ujjain",
+    canonicalUrl: "https://aasthasaysrasta.com/pooja/pind-daan-tarpan-siddhvat-ujjain",
+    categoryId: "cat-pitru",
+    categoryName: "Pitru Rituals",
+    hindiCategoryName: "\u092A\u093F\u0924\u0943 \u0915\u0930\u094D\u092E \u090F\u0935\u0902 \u0936\u094D\u0930\u093E\u0926\u094D\u0927 \u092A\u0942\u091C\u093E",
+    pageType: "Pitru Rituals",
+    primaryKeyword: "pind daan in ujjain siddhvat",
+    focusKeyword: "pind daan in ujjain siddhvat",
+    secondaryKeywords: [
+      "pind daan puja ujjain",
+      "til tarpan ramghat ujjain",
+      "pitra tarpan ujjain siddhvat",
+      "shraddha pind daan ujjain",
+      "tripindi shraddha ujjain"
+    ],
+    searchIntent: "Transactional & Informational (Devotees seeking Pind Daan & Til Tarpan at Siddhvat and Ramghat in Ujjain)",
+    seoTitle: "Pind Daan & Tarpan at Siddhvat Ujjain | Aastha Sey Raasta Seva",
+    metaDescription: "Book authentic Pind Daan and Til Tarpan in Ujjain at Siddhvat & Ramghat. Vedic Shraddha Pandits, full Pind samagri & Gotra Sankalp for ancestral peace.",
+    h1: "Pind Daan & Til Tarpan in Ujjain \u2014 Siddhvat & Ramghat",
+    quickAnswer: "Pind Daan and Til Tarpan in Ujjain at Siddhvat and Ramghat are sacred ancestral rituals performed along the Kshipra River to honor departed forefathers, offer gratitude across generations, and seek peaceful liberation for ancestral souls. Arranged by Aastha Sey Raasta Seva with experienced Shraddha Pandits and complete samagri.",
+    shortDescription: "Perform scripturally revered Pind Daan, Til Tarpan, and Shraddha offerings at Siddhvat and Ramghat on the sacred banks of River Kshipra in Ujjain.",
+    hindiShortDescription: "\u0909\u091C\u094D\u091C\u0948\u0928 \u0915\u0947 \u092A\u093E\u0935\u0928 \u0938\u093F\u0926\u094D\u0927\u0935\u091F \u090F\u0935\u0902 \u0930\u093E\u092E\u0918\u093E\u091F \u092A\u0930 \u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0924\u091F \u092A\u0930 \u0935\u0948\u0926\u093F\u0915 \u0936\u094D\u0930\u093E\u0926\u094D\u0927 \u0906\u091A\u093E\u0930\u094D\u092F\u094B\u0902 \u0926\u094D\u0935\u093E\u0930\u093E \u092A\u094D\u0930\u093E\u092E\u093E\u0923\u093F\u0915 \u092A\u093F\u0902\u0921 \u0926\u093E\u0928, \u0924\u093F\u0932 \u0924\u0930\u094D\u092A\u0923 \u090F\u0935\u0902 \u092A\u093F\u0924\u0943 \u092A\u0942\u091C\u0928\u0964",
+    description: `Along the tranquil banks of the Kshipra River in Ujjain stands **Siddhvat**, the immortal banyan tree revered in Puranic tradition alongside Gaya and Prayagraj as one of the foremost pilgrimage sites for ancestral shraddha (*Pitru Karya*). Performing **Pind Daan and Til Tarpan in Ujjain** enables families to pay heartfelt tribute to departed elders on both maternal and paternal lineages.
+
+## Why Perform Pind Daan at Siddhvat & Ramghat, Ujjain?
+In Sanatana Dharma, offering cooked rice spheres (*Pind*), black sesame seeds (*Til*), barley (*Jau*), Kusha grass, and Kshipra jal with Vedic Pitru Sukta chants is traditionally believed to satisfy departed ancestors and foster peace and harmony across generations.
+
+## How Aastha Sey Raasta Seva Coordinates Your Seva
+Our local Ujjain coordinators arrange qualified Vedic Shraddha Brahmins, freshly prepared Pind samagri, Kusha, sesame, copper Kalash, and calm riverbank seating at Siddhvat or Ramghat, both in-person and via remote Video Sankalp.`,
+    hindiDescription: `\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u092A\u093E\u0935\u0928 \u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0928\u0926\u0940 \u0915\u0947 \u0924\u091F \u092A\u0930 \u0938\u094D\u0925\u093F\u0924 **\u0938\u093F\u0926\u094D\u0927\u0935\u091F** \u0935\u091F\u0935\u0943\u0915\u094D\u0937 \u0915\u094B \u0917\u092F\u093E \u090F\u0935\u0902 \u092A\u094D\u0930\u092F\u093E\u0917\u0930\u093E\u091C \u0915\u0947 \u0938\u092E\u093E\u0928 \u092A\u093F\u0924\u0943 \u0924\u0930\u094D\u092A\u0923 \u090F\u0935\u0902 \u092A\u093F\u0902\u0921 \u0926\u093E\u0928 \u0915\u0947 \u0932\u093F\u090F \u092A\u0930\u092E \u092A\u0935\u093F\u0924\u094D\u0930 \u0924\u0940\u0930\u094D\u0925 \u092E\u093E\u0928\u093E \u0917\u092F\u093E \u0939\u0948\u0964 \u092F\u0939\u093E\u0901 \u0935\u093F\u0927\u093F\u092A\u0942\u0930\u094D\u0935\u0915 **\u092A\u093F\u0902\u0921 \u0926\u093E\u0928 \u090F\u0935\u0902 \u0924\u093F\u0932 \u0924\u0930\u094D\u092A\u0923** \u0915\u0930\u0928\u0947 \u0938\u0947 \u092A\u093F\u0924\u0930\u094B\u0902 \u0915\u0940 \u0906\u0924\u094D\u092E\u093E \u0915\u094B \u0936\u093E\u0902\u0924\u093F \u092A\u094D\u0930\u093E\u092A\u094D\u0924 \u0939\u094B\u0924\u0940 \u0939\u0948 \u0914\u0930 \u092A\u0930\u093F\u0935\u093E\u0930 \u092E\u0947\u0902 \u0938\u0941\u0916-\u0938\u094C\u092D\u093E\u0917\u094D\u092F \u090F\u0935\u0902 \u0938\u0926\u094D\u092D\u093E\u0935 \u0915\u093E \u0906\u0936\u0940\u0930\u094D\u0935\u093E\u0926 \u092E\u093F\u0932\u0924\u093E \u0939\u0948\u0964`,
+    templeName: "Siddhvat & Kshipra Ramghat, Ujjain",
+    hindiTempleName: "\u0938\u093F\u0926\u094D\u0927\u0935\u091F \u090F\u0935\u0902 \u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0930\u093E\u092E\u0918\u093E\u091F, \u0909\u091C\u094D\u091C\u0948\u0928",
+    location: "Siddhvat / Ramghat, Ujjain",
+    hindiLocation: "\u0938\u093F\u0926\u094D\u0927\u0935\u091F / \u0930\u093E\u092E\u0918\u093E\u091F, \u0909\u091C\u094D\u091C\u0948\u0928",
+    city: "Ujjain",
+    hindiCity: "\u0909\u091C\u094D\u091C\u0948\u0928",
+    state: "Madhya Pradesh",
+    hindiState: "\u092E\u0927\u094D\u092F \u092A\u094D\u0930\u0926\u0947\u0936",
+    country: "India",
+    whatWeOffer: [
+      "Traditional Pind preparation with cooked rice, black sesame (Til), barley & Kusha grass",
+      "Experienced Vedic Shraddha Pandits at Siddhvat or Ramghat",
+      "Personalized Family Lineage, Gothra & Tarpan Sankalp",
+      "Brahman Dan / Gau-Gras coordination on request"
+    ],
+    hindiWhatWeOffer: [
+      "\u091A\u093E\u0935\u0932 \u092A\u093F\u0902\u0921, \u0915\u093E\u0932\u0947 \u0924\u093F\u0932, \u091C\u094C \u090F\u0935\u0902 \u0915\u0941\u0936\u093E \u0938\u0939\u093F\u0924 \u0938\u0902\u092A\u0942\u0930\u094D\u0923 \u0936\u094D\u0930\u093E\u0926\u094D\u0927 \u0938\u093E\u092E\u0917\u094D\u0930\u0940",
+      "\u0938\u093F\u0926\u094D\u0927\u0935\u091F \u092F\u093E \u0930\u093E\u092E\u0918\u093E\u091F \u092A\u0930 \u0905\u0928\u0941\u092D\u0935\u0940 \u0935\u0948\u0926\u093F\u0915 \u0936\u094D\u0930\u093E\u0926\u094D\u0927 \u0906\u091A\u093E\u0930\u094D\u092F",
+      "\u092E\u093E\u0924\u0943-\u092A\u093F\u0924\u0943 \u0935\u0902\u0936 \u0917\u094B\u0924\u094D\u0930 \u0938\u0902\u0915\u0932\u094D\u092A \u090F\u0935\u0902 \u0924\u093F\u0932 \u0924\u0930\u094D\u092A\u0923 \u0935\u093F\u0927\u093F",
+      "\u092C\u094D\u0930\u093E\u0939\u094D\u092E\u0923 \u0926\u093E\u0928 \u090F\u0935\u0902 \u0917\u094C-\u0917\u094D\u0930\u093E\u0938 \u0938\u0947\u0935\u093E \u0938\u092E\u0928\u094D\u0935\u092F"
+    ],
+    benefits: [
+      "Ancestral Gratitude & Peace: Traditionally honors departed ancestors across generations for peaceful spiritual progress.",
+      "Household Harmony: Devotees traditionally pray for resolution of Pitru Dosh hurdles and peaceful family relationships.",
+      "Dharmic Continuity: Connects families with time-honored Kshipra riverbank Shraddha traditions in Ujjain."
+    ],
+    hindiBenefits: [
+      "[\u0906\u0927\u094D\u092F\u093E\u0924\u094D\u092E\u093F\u0915] \u0926\u093F\u0935\u0902\u0917\u0924 \u092A\u093F\u0924\u0930\u094B\u0902 \u0915\u0947 \u092A\u094D\u0930\u0924\u093F \u0915\u0943\u0924\u091C\u094D\u091E\u0924\u093E \u090F\u0935\u0902 \u0906\u0924\u094D\u092E\u093E \u0915\u0940 \u0936\u093E\u0902\u0924\u093F \u0939\u0947\u0924\u0941 \u092A\u094D\u0930\u093E\u0930\u094D\u0925\u0928\u093E",
+      "[\u092A\u093E\u0930\u093F\u0935\u093E\u0930\u093F\u0915] \u092A\u093F\u0924\u0943 \u0926\u094B\u0937 \u0936\u093E\u0902\u0924\u093F \u090F\u0935\u0902 \u092A\u0930\u093F\u0935\u093E\u0930 \u092E\u0947\u0902 \u0938\u094C\u0939\u093E\u0930\u094D\u0926 \u0915\u0940 \u092A\u0930\u0902\u092A\u0930\u093E\u0917\u0924 \u0915\u093E\u092E\u0928\u093E",
+      "[\u0924\u0940\u0930\u094D\u0925] \u092A\u093E\u0935\u0928 \u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0924\u091F \u0935 \u0938\u093F\u0926\u094D\u0927\u0935\u091F \u092A\u0930 \u0936\u093E\u0938\u094D\u0924\u094D\u0930\u094B\u0915\u094D\u0924 \u0936\u094D\u0930\u093E\u0926\u094D\u0927 \u0935\u093F\u0927\u093F \u0938\u0902\u092A\u0928\u094D\u0928 \u0939\u094B\u0928\u093E"
+    ],
+    whoCanConsider: [
+      "Families observing Pitru Paksha, Amavasya, Barsi (death anniversary), or Mahalaya rites in Ujjain.",
+      "Devotees seeking Pind Daan or Til Tarpan without needing complex multi-city travel.",
+      "Individuals looking to honor maternal and paternal ancestors respectfully with complete Pandits and samagri."
+    ],
+    procedureSteps: [
+      "Snan & Sankalp: Take holy Kshipra purification and declare participant Name, Gotra, and ancestral lineage before the Acharya.",
+      "Ganesh & Vishnu Smaran: Invoke Lord Ganesha and Lord Vishnu (Sriman Narayana) for an unobstructed Shraddha ceremony.",
+      "Til Tarpan & Pitru Sukta: Pour sacred water, black sesame, and barley oblations through Kusha grass reciting Vedic Pitru mantras.",
+      "Pind Daan & Arpan: Offer consecrated Pind spheres to maternal and paternal ancestors followed by Deep-Dhoop worship.",
+      "Visarjan, Gau-Gras & Blessings: Conclude with respectful Kshipra Pind Visarjan, Gau-Gras / Brahman Dakshina, and family prayers."
+    ],
+    hindiProcedureSteps: [
+      "\u0938\u094D\u0928\u093E\u0928 \u090F\u0935\u0902 \u0917\u094B\u0924\u094D\u0930 \u0938\u0902\u0915\u0932\u094D\u092A: \u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0906\u091A\u092E\u0928 \u0915\u0930 \u092F\u091C\u092E\u093E\u0928 \u0928\u093E\u092E, \u0917\u094B\u0924\u094D\u0930 \u090F\u0935\u0902 \u092A\u093F\u0924\u0943 \u0935\u0902\u0936 \u0915\u093E \u0938\u0902\u0915\u0932\u094D\u092A\u0964",
+      "\u0917\u0923\u0947\u0936 \u090F\u0935\u0902 \u0935\u093F\u0937\u094D\u0923\u0941 \u0938\u094D\u092E\u0930\u0923: \u0928\u093F\u0930\u094D\u0935\u093F\u0918\u094D\u0928 \u0936\u094D\u0930\u093E\u0926\u094D\u0927 \u0939\u0947\u0924\u0941 \u0936\u094D\u0930\u0940 \u0917\u0923\u0947\u0936 \u0935 \u0936\u094D\u0930\u0940\u092E\u0928 \u0928\u093E\u0930\u093E\u092F\u0923 \u0915\u093E \u0906\u0939\u094D\u0935\u093E\u0928\u0964",
+      "\u0924\u093F\u0932 \u0924\u0930\u094D\u092A\u0923 \u090F\u0935\u0902 \u092A\u093F\u0924\u0943 \u0938\u0942\u0915\u094D\u0924: \u0915\u0941\u0936\u093E, \u0915\u093E\u0932\u0947 \u0924\u093F\u0932 \u0935 \u091C\u094C \u0915\u0947 \u0938\u093E\u0925 \u0935\u0948\u0926\u093F\u0915 \u0924\u0930\u094D\u092A\u0923 \u0905\u0930\u094D\u092A\u0923\u0964",
+      "\u092A\u093F\u0902\u0921 \u0926\u093E\u0928 \u090F\u0935\u0902 \u0905\u0930\u094D\u091A\u0928: \u092E\u093E\u0924\u0943-\u092A\u093F\u0924\u0943 \u092A\u0915\u094D\u0937 \u0915\u0947 \u0928\u093F\u092E\u093F\u0924\u094D\u0924 \u092A\u093F\u0902\u0921 \u0928\u093F\u0930\u094D\u092E\u093E\u0923, \u092A\u0942\u091C\u0928 \u090F\u0935\u0902 \u0905\u0930\u094D\u092A\u0923\u0964",
+      "\u0935\u093F\u0938\u0930\u094D\u091C\u0928 \u090F\u0935\u0902 \u092C\u094D\u0930\u093E\u0939\u094D\u092E\u0923 \u0926\u0915\u094D\u0937\u093F\u0923\u093E: \u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0924\u091F \u092A\u0930 \u092A\u093F\u0902\u0921 \u0935\u093F\u0938\u0930\u094D\u091C\u0928, \u0917\u094C-\u0917\u094D\u0930\u093E\u0938 \u090F\u0935\u0902 \u0906\u0936\u0940\u0930\u094D\u0935\u093E\u0926\u0964"
+    ],
+    preparation: [
+      "Observe light satvik vegetarian food prior to the ceremony; keep names of ancestors handy.",
+      "Wear clean, simple white or light-colored traditional attire.",
+      "Reach Siddhvat or Ramghat morning venue 15 minutes before the scheduled Muhurat."
+    ],
+    faqs: [
+      { question: "Why is Siddhvat in Ujjain famous for Pind Daan and Tarpan?", answer: "Siddhvat along the Kshipra River is scripturally venerated as one of the sacred immortal banyan trees (Akshayavat) in India alongside Gaya and Prayagraj for performing ancestral Pind Daan and Tarpan." },
+      { question: "What is the difference between Pind Daan and Narayan Bali in Ujjain?", answer: "Pind Daan and Til Tarpan are regular Shraddha offerings for remembering and nourishing ancestors (especially on Pitru Paksha, Amavasya, or anniversaries), whereas Narayan Bali is a specialized Garuda Purana rite traditionally advised for untimely or unnatural deaths." },
+      { question: "How long does Pind Daan & Til Tarpan take at Ramghat or Siddhvat?", answer: "A complete Pind Daan and Til Tarpan ritual typically takes 1.5 to 2.5 hours depending on family sankalp and additional offerings." },
+      { question: "Can Pind Daan in Ujjain be arranged on Amavasya or Pitru Paksha?", answer: "Yes, Aastha Sey Raasta Seva arranges Pind Daan and Tarpan year-round, with special morning slot coordination on Amavasya, Ekadashi, and throughout Pitru Paksha." }
+    ],
+    internalLinks: [
+      { anchor: "Narayan Bali Pooja in Ujjain", link: "/pooja/pitru-dosh-shanti-narayan-bali-ujjain" },
+      { anchor: "Pitru Shanti Pooja in Ujjain", link: "/pooja/pitru-shanti-pooja-ujjain" },
+      { anchor: "Ujjain Temple & Travel Guide", link: "/destinations/ujjain" },
+      { anchor: "Narayan Bali & Siddhvat Guide", link: "/blog/narayan-bali-pitru-dosh-pooja-ujjain-guide" }
+    ],
+    duration: "1.5 to 2.5 Hours",
+    hindiDuration: "1.5 \u0938\u0947 2.5 \u0918\u0902\u091F\u0947",
+    priceType: "Custom / On Request",
+    featuredImage: "/assets/images/pooja_pitru_ramghat_1786196153062.jpg",
+    isFeatured: true,
+    isPublished: true,
+    createdAt: "2026-12-26T08:00:00Z",
+    updatedAt: "2026-12-26T08:00:00Z"
   }
 ];
 var rawTours = [
@@ -5261,8 +5387,8 @@ var rawTours = [
       "lord curzon trail Uttarakhand",
       "kuari pass winter trek"
     ],
-    "seoTitle": "Kuari Pass Trek Package | Lord Curzon's Trail",
-    "metaDescription": "Plan your 5-day Kuari Pass Trek. beginner-friendly trail starting from Joshimath. Includes standard tents, guides, forest permits, and vegetarian meals.",
+    "seoTitle": "Kuari Pass Trek Package | Joshimath",
+    "metaDescription": "Plan your 5-day Kuari Pass Trek, beginner-friendly trail starting from Joshimath. Includes tents, guides, forest permits, and vegetarian meals.",
     "canonicalUrl": "https://aasthasaysrasta.com/spiritual-tours/joshimath-kuari-pass-trek",
     "ogTitle": "Kuari Pass Trek | Uttarakhand Himalayas",
     "ogDescription": "5-Day trekking circuit to Kuari Pass with panoramic Nanda Devi views.",
@@ -6409,7 +6535,7 @@ var rawTours = [
       "varanasi sarnath ayodhya pilgrimage"
     ],
     "seoTitle": "Varanasi Prayagraj Ayodhya Tour Package | 4 Days Yatra",
-    "metaDescription": "Plan a 4 Days / 3 Nights Varanasi to Varanasi spiritual yatra covering Sarnath, Prayagraj and Ayodhya with Aastha Sey Raasta Seva. Enquire for package details and current price.",
+    "metaDescription": "Book a 4 Days / 3 Nights Varanasi to Varanasi yatra covering Sarnath, Prayagraj & Ayodhya with Aastha Sey Raasta Seva. Enquire for package & cab details.",
     "canonicalUrl": "https://aasthasaysrasta.com/spiritual-tours/varanasi-prayagraj-ayodhya-tour-package",
     "ogTitle": "Varanasi, Sarnath, Prayagraj & Ayodhya \u2014 4 Days / 3 Nights Yatra",
     "ogDescription": "Experience a spiritually rich journey from Kashi and Sarnath to sacred Prayagraj and Ayodhya, returning to Varanasi with comfortable transport and yatra coordination.",
@@ -6675,6 +6801,137 @@ We make your arrival and transit through Indore absolutely stress-free:
     focusKeyword: "Indore Travel Guide",
     createdAt: "2026-08-01T10:00:00Z",
     updatedAt: "2026-08-01T10:00:00Z"
+  },
+  {
+    id: "dest-mahakaleshwar-temple",
+    name: "Shri Mahakaleshwar Temple, Ujjain",
+    hindiName: "\u0936\u094D\u0930\u0940 \u092E\u0939\u093E\u0915\u093E\u0932\u0947\u0936\u094D\u0935\u0930 \u091C\u094D\u092F\u094B\u0924\u093F\u0930\u094D\u0932\u093F\u0902\u0917 \u092E\u0902\u0926\u093F\u0930, \u0909\u091C\u094D\u091C\u0948\u0928",
+    slug: "mahakaleshwar-temple-ujjain",
+    shortDescription: "South-facing Dakshinamurti Jyotirlinga in Ujjain, famous for daily 4:00 AM Bhasma Aarti and the 900m Mahakal Lok Corridor.",
+    hindiShortDescription: "\u092C\u093E\u0930\u0939 \u091C\u094D\u092F\u094B\u0924\u093F\u0930\u094D\u0932\u093F\u0902\u0917\u094B\u0902 \u092E\u0947\u0902 \u092A\u094D\u0930\u092E\u0941\u0916 \u0926\u0915\u094D\u0937\u093F\u0923\u092E\u0941\u0916\u0940 \u0936\u094D\u0930\u0940 \u092E\u0939\u093E\u0915\u093E\u0932\u0947\u0936\u094D\u0935\u0930 \u092E\u0902\u0926\u093F\u0930, \u0909\u091C\u094D\u091C\u0948\u0928 \u2014 \u092A\u094D\u0930\u093E\u0924\u0903 4 \u092C\u091C\u0947 \u0915\u0940 \u092D\u0938\u094D\u092E \u0906\u0930\u0924\u0940 \u0935 \u092E\u0939\u093E\u0915\u093E\u0932 \u0932\u094B\u0915 \u0915\u0949\u0930\u093F\u0921\u094B\u0930 \u0939\u0947\u0924\u0941 \u0935\u093F\u0936\u094D\u0935\u092A\u094D\u0930\u0938\u093F\u0926\u094D\u0927\u0964",
+    description: `Shri Mahakaleshwar Jyotirlinga in Ujjain is the only south-facing (*Dakshinamurti*) Jyotirlinga among the twelve sacred Jyotirlingas in India. Situated near Rudra Sagar Lake and connected by the grand Mahakal Lok Corridor, the temple attracts devotees year-round for Bhasma Aarti, Shighra Darshan, and Shiva worship.
+
+## Darshan & Daily Aarti Timings
+- **Bhasma Aarti:** 4:00 AM \u2013 6:00 AM (Requires prior official pass)
+- **Morning / General Darshan:** ~6:30 AM \u2013 10:30 PM (pauses briefly during Bhog & Sandhya Aarti)
+- **Shayan Aarti:** ~10:30 PM \u2013 11:00 PM
+
+## Rules & Dress Code
+Men wear an unstitched Dhoti and Sola and women wear a Saree inside Garbhagriha/Bhasma Aarti zones. Store mobile phones, smartwatches, and leather items in official temple lockers prior to entering the queue.`,
+    hindiDescription: `\u0909\u091C\u094D\u091C\u0948\u0928 \u0938\u094D\u0925\u093F\u0924 **\u0936\u094D\u0930\u0940 \u092E\u0939\u093E\u0915\u093E\u0932\u0947\u0936\u094D\u0935\u0930 \u091C\u094D\u092F\u094B\u0924\u093F\u0930\u094D\u0932\u093F\u0902\u0917** \u0926\u094D\u0935\u093E\u0926\u0936 \u091C\u094D\u092F\u094B\u0924\u093F\u0930\u094D\u0932\u093F\u0902\u0917\u094B\u0902 \u092E\u0947\u0902 \u090F\u0915\u092E\u093E\u0924\u094D\u0930 \u0926\u0915\u094D\u0937\u093F\u0923\u092E\u0941\u0916\u0940 \u091C\u094D\u092F\u094B\u0924\u093F\u0930\u094D\u0932\u093F\u0902\u0917 \u0939\u0948\u0902\u0964 \u092A\u094D\u0930\u0924\u093F\u0926\u093F\u0928 \u092A\u094D\u0930\u093E\u0924\u0903 4 \u092C\u091C\u0947 \u0939\u094B\u0928\u0947 \u0935\u093E\u0932\u0940 \u0926\u093F\u0935\u094D\u092F \u092D\u0938\u094D\u092E \u0906\u0930\u0924\u0940 \u0914\u0930 \u0936\u094D\u0930\u0940 \u092E\u0939\u093E\u0915\u093E\u0932 \u0932\u094B\u0915 \u0915\u0949\u0930\u093F\u0921\u094B\u0930 \u0926\u0930\u094D\u0936\u0928 \u0915\u0947 \u0932\u093F\u090F \u0926\u0947\u0936-\u0935\u093F\u0926\u0947\u0936 \u0938\u0947 \u0936\u094D\u0930\u0926\u094D\u0927\u093E\u0932\u0941 \u092F\u0939\u093E\u0901 \u0906\u0924\u0947 \u0939\u0948\u0902\u0964
+
+## \u0926\u0948\u0928\u093F\u0915 \u0926\u0930\u094D\u0936\u0928 \u090F\u0935\u0902 \u0906\u0930\u0924\u0940 \u0938\u092E\u092F
+- **\u092D\u0938\u094D\u092E \u0906\u0930\u0924\u0940:** \u092A\u094D\u0930\u093E\u0924\u0903 4:00 \u0938\u0947 6:00 \u092C\u091C\u0947 (\u092A\u0942\u0930\u094D\u0935 \u0906\u0927\u093F\u0915\u093E\u0930\u093F\u0915 \u092A\u093E\u0938 \u0906\u0935\u0936\u094D\u092F\u0915)
+- **\u0938\u093E\u092E\u093E\u0928\u094D\u092F \u0935 \u0936\u0940\u0918\u094D\u0930 \u0926\u0930\u094D\u0936\u0928:** \u092A\u094D\u0930\u093E\u0924\u0903 6:30 \u0938\u0947 \u0930\u093E\u0924\u094D\u0930\u093F 10:30 \u092C\u091C\u0947 \u0924\u0915
+- **\u0936\u092F\u0928 \u0906\u0930\u0924\u0940:** \u0930\u093E\u0924\u094D\u0930\u093F 10:30 \u0938\u0947 11:00 \u092C\u091C\u0947`,
+    heroImage: "/assets/images/header_bg_spiritual_1786196057015.jpg",
+    placesToVisit: ["Shri Mahakaleshwar Garbhagriha Darshan", "Mahakal Lok Corridor", "Rudra Sagar & Harsiddhi Marg", "Bade Ganesh Mandir"],
+    hindiPlacesToVisit: ["\u0936\u094D\u0930\u0940 \u092E\u0939\u093E\u0915\u093E\u0932\u0947\u0936\u094D\u0935\u0930 \u0917\u0930\u094D\u092D\u0917\u0943\u0939 \u0926\u0930\u094D\u0936\u0928", "\u0936\u094D\u0930\u0940 \u092E\u0939\u093E\u0915\u093E\u0932 \u0932\u094B\u0915 \u0915\u0949\u0930\u093F\u0921\u094B\u0930", "\u0930\u0941\u0926\u094D\u0930 \u0938\u093E\u0917\u0930 \u090F\u0935\u0902 \u0939\u0930\u0938\u093F\u0926\u094D\u0927\u093F \u092E\u093E\u0930\u094D\u0917", "\u092C\u0921\u093C\u0947 \u0917\u0923\u0947\u0936 \u092E\u0902\u0926\u093F\u0930"],
+    temples: ["Mahakaleshwar Jyotirlinga", "Bade Ganesh Temple", "Harsiddhi Shaktipeeth"],
+    travelInformation: "Located 2 km from Ujjain Junction Railway Station (UDN) and 55 km from Devi Ahilya Bai Holkar Airport, Indore (1 to 1.5 hours by cab).",
+    hindiTravelInformation: "\u0909\u091C\u094D\u091C\u0948\u0928 \u091C\u0902\u0915\u094D\u0936\u0928 \u0930\u0947\u0932\u0935\u0947 \u0938\u094D\u091F\u0947\u0936\u0928 \u0938\u0947 \u092E\u093E\u0924\u094D\u0930 2 \u0915\u093F\u092E\u0940 \u0914\u0930 \u0907\u0902\u0926\u094C\u0930 \u090F\u092F\u0930\u092A\u094B\u0930\u094D\u091F \u0938\u0947 55 \u0915\u093F\u092E\u0940 (\u0932\u0917\u092D\u0917 1-1.5 \u0918\u0902\u091F\u0947 \u0915\u0940 \u0926\u0942\u0930\u0940) \u092A\u0930 \u0938\u094D\u0925\u093F\u0924\u0964",
+    isFeatured: true,
+    isPublished: true,
+    seoTitle: "Mahakaleshwar Temple Ujjain Guide | Timings",
+    metaDescription: "Complete guide to Shri Mahakaleshwar Jyotirlinga Temple Ujjain: Bhasma Aarti timings, dress code, Shighra Darshan, Mahakal Lok entry, and distance from Indore.",
+    focusKeyword: "Mahakaleshwar Temple Ujjain Guide",
+    createdAt: "2026-12-26T08:00:00Z",
+    updatedAt: "2026-12-26T08:00:00Z"
+  },
+  {
+    id: "dest-kal-bhairav-temple",
+    name: "Kal Bhairav Temple, Ujjain",
+    hindiName: "\u0915\u093E\u0932 \u092D\u0948\u0930\u0935 \u092E\u0902\u0926\u093F\u0930, \u0909\u091C\u094D\u091C\u0948\u0928",
+    slug: "kal-bhairav-temple-ujjain",
+    shortDescription: "Ancient guardian shrine of Ujjain along the Kshipra River, renowned as one of the Ashta Bhairavas with historic Tantrik rituals.",
+    hindiShortDescription: "\u0905\u0935\u0902\u0924\u093F\u0915\u093E \u0928\u0917\u0930\u0940 \u0915\u0947 \u0915\u094D\u0937\u0947\u0924\u094D\u0930\u092A\u093E\u0932 \u0915\u094B\u0924\u0935\u093E\u0932 \u0936\u094D\u0930\u0940 \u0915\u093E\u0932 \u092D\u0948\u0930\u0935 \u092E\u0902\u0926\u093F\u0930 \u2014 \u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0924\u091F \u092A\u0930 \u0938\u094D\u0925\u093F\u0924 \u092A\u094D\u0930\u093E\u091A\u0940\u0928 \u0924\u093E\u0902\u0924\u094D\u0930\u093F\u0915 \u0935 \u0906\u0927\u094D\u092F\u093E\u0924\u094D\u092E\u093F\u0915 \u092A\u0930\u0902\u092A\u0930\u093E \u0915\u093E \u092A\u094D\u0930\u092E\u0941\u0916 \u0915\u0947\u0902\u0926\u094D\u0930\u0964",
+    description: `Shri Kal Bhairav Temple stands on the northern bank of the Kshipra River in Ujjain's Bhairavgarh area and is revered as the Kshetrapal (guardian deity) of Avantika Kshetra. Mentioned in the Avanti Khanda of the Skanda Purana, the shrine is deeply associated with King Bhadrasen and centuries-old Kapalika & Tantrik worship.
+
+## Darshan Timings & Visitor Notes
+- **Opening Hours:** Typically 5:00 AM \u2013 9:00 PM daily
+- **Unique Custom:** Devotees bring flowers, coconuts, sweets, and in traditional observance sanctified madira offered at authorized stalls outside.
+- **Nearby Shrines:** Gadkalika Shaktipeeth, Siddhvat, and Vikrant Bhairav.`,
+    hindiDescription: `\u0909\u091C\u094D\u091C\u0948\u0928 \u0915\u0947 \u092D\u0948\u0930\u0935\u0917\u0922\u093C \u0915\u094D\u0937\u0947\u0924\u094D\u0930 \u092E\u0947\u0902 \u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0924\u091F \u092A\u0930 \u0938\u094D\u0925\u093F\u0924 **\u0936\u094D\u0930\u0940 \u0915\u093E\u0932 \u092D\u0948\u0930\u0935 \u092E\u0902\u0926\u093F\u0930** \u0915\u094B \u0909\u091C\u094D\u091C\u0948\u0928 \u0928\u0917\u0930\u0940 \u0915\u093E \u0915\u094B\u0924\u0935\u093E\u0932 \u090F\u0935\u0902 \u0915\u094D\u0937\u0947\u0924\u094D\u0930\u092A\u093E\u0932 \u092E\u093E\u0928\u093E \u091C\u093E\u0924\u093E \u0939\u0948\u0964 \u0938\u094D\u0915\u0902\u0926 \u092A\u0941\u0930\u093E\u0923 \u0915\u0947 \u0905\u0935\u0902\u0924\u0940 \u0916\u0902\u0921 \u092E\u0947\u0902 \u0907\u0938 \u092E\u0902\u0926\u093F\u0930 \u0915\u0940 \u092A\u094D\u0930\u093E\u091A\u0940\u0928 \u092E\u0939\u093F\u092E\u093E \u0935\u0930\u094D\u0923\u093F\u0924 \u0939\u0948\u0964
+
+## \u0926\u0930\u094D\u0936\u0928 \u0938\u092E\u092F \u090F\u0935\u0902 \u092A\u0930\u0902\u092A\u0930\u093E
+- **\u092E\u0902\u0926\u093F\u0930 \u0938\u092E\u092F:** \u092A\u094D\u0930\u0924\u093F\u0926\u093F\u0928 \u092A\u094D\u0930\u093E\u0924\u0903 5:00 \u0938\u0947 \u0930\u093E\u0924\u094D\u0930\u093F 9:00 \u092C\u091C\u0947 \u0924\u0915
+- **\u0928\u093F\u0915\u091F\u0935\u0930\u094D\u0924\u0940 \u0938\u094D\u0925\u0932:** \u0917\u0922\u093C\u0915\u093E\u0932\u093F\u0915\u093E \u092E\u093E\u0924\u093E \u092E\u0902\u0926\u093F\u0930, \u0938\u093F\u0926\u094D\u0927\u0935\u091F \u090F\u0935\u0902 \u0935\u093F\u0915\u094D\u0930\u093E\u0902\u0924 \u092D\u0948\u0930\u0935\u0964`,
+    heroImage: "/assets/images/tour_ujjain_omkareshwar_1786196108956.jpg",
+    placesToVisit: ["Shri Kal Bhairav Sanctum", "Kshipra River Bank Bhairavgarh", "Gadkalika Mata Temple", "Vikrant Bhairav"],
+    hindiPlacesToVisit: ["\u0936\u094D\u0930\u0940 \u0915\u093E\u0932 \u092D\u0948\u0930\u0935 \u0917\u0930\u094D\u092D\u0917\u0943\u0939", "\u092D\u0948\u0930\u0935\u0917\u0922\u093C \u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0924\u091F", "\u0917\u0922\u093C\u0915\u093E\u0932\u093F\u0915\u093E \u092E\u093E\u0924\u093E \u092E\u0902\u0926\u093F\u0930", "\u0935\u093F\u0915\u094D\u0930\u093E\u0902\u0924 \u092D\u0948\u0930\u0935"],
+    temples: ["Kal Bhairav Temple", "Vikrant Bhairav", "Gadkalika Shaktipeeth"],
+    travelInformation: "Roughly 5 km north of Shri Mahakaleshwar Temple (15-20 minutes by cab or auto-rickshaw via Bhairavgarh Road).",
+    hindiTravelInformation: "\u0936\u094D\u0930\u0940 \u092E\u0939\u093E\u0915\u093E\u0932\u0947\u0936\u094D\u0935\u0930 \u092E\u0902\u0926\u093F\u0930 \u0938\u0947 \u0932\u0917\u092D\u0917 5 \u0915\u093F\u092E\u0940 \u0909\u0924\u094D\u0924\u0930 \u092E\u0947\u0902 \u092D\u0948\u0930\u0935\u0917\u0922\u093C \u092E\u093E\u0930\u094D\u0917 \u092A\u0930 \u0938\u094D\u0925\u093F\u0924 (15-20 \u092E\u093F\u0928\u091F \u0921\u094D\u0930\u093E\u0907\u0935)\u0964",
+    isFeatured: true,
+    isPublished: true,
+    seoTitle: "Kal Bhairav Temple Ujjain Guide | Timings",
+    metaDescription: "Plan your visit to Kal Bhairav Temple Ujjain: daily darshan timings, Kshetrapal history, prasad customs, nearby shrines, and Ujjain darshan route.",
+    focusKeyword: "Kal Bhairav Temple Ujjain Guide",
+    createdAt: "2026-12-26T08:00:00Z",
+    updatedAt: "2026-12-26T08:00:00Z"
+  },
+  {
+    id: "dest-mangalnath-temple",
+    name: "Mangalnath Temple, Ujjain",
+    hindiName: "\u092E\u0902\u0917\u0932\u0928\u093E\u0925 \u092E\u0902\u0926\u093F\u0930, \u0909\u091C\u094D\u091C\u0948\u0928 (\u092E\u0902\u0917\u0932 \u091C\u0928\u094D\u092E\u092D\u0942\u092E\u093F)",
+    slug: "mangalnath-temple-ujjain",
+    shortDescription: "Traditional birthplace of planet Mars (Mangal Dev) aligned with the Tropic of Cancer, famous across India for Manglik Dosh Bhat Pooja.",
+    hindiShortDescription: "\u0915\u0930\u094D\u0915 \u0930\u0947\u0916\u093E \u0915\u0947 \u0928\u093F\u0915\u091F \u0938\u094D\u0925\u093F\u0924 \u0917\u094D\u0930\u0939\u0930\u093E\u091C \u092E\u0902\u0917\u0932 \u0915\u0940 \u091C\u0928\u094D\u092E\u092D\u0942\u092E\u093F \u0936\u094D\u0930\u0940 \u092E\u0902\u0917\u0932\u0928\u093E\u0925 \u092E\u0902\u0926\u093F\u0930 \u2014 \u092E\u093E\u0902\u0917\u0932\u093F\u0915 \u0926\u094B\u0937 \u090F\u0935\u0902 \u092E\u0902\u0917\u0932 \u0936\u093E\u0902\u0924\u093F \u092D\u093E\u0924 \u092A\u0942\u091C\u093E \u0915\u093E \u0935\u093F\u0936\u094D\u0935\u092A\u094D\u0930\u0938\u093F\u0926\u094D\u0927 \u0924\u0940\u0930\u094D\u0925\u0964",
+    description: `Perched on a peaceful hillock overlooking the Kshipra River, **Shri Mangalnath Temple** in Ujjain is celebrated in the *Matsya Purana* and *Skanda Purana* as the cosmic birthplace of planet Mars (Mangal Dev). Historically aligned with the Tropic of Cancer (*Kark Rekha*), it serves as India's foremost sanctum for Mars pacification and **Bhat Pooja**.
+
+## Pooja & Darshan Timings
+- **Darshan Hours:** 6:00 AM \u2013 8:00 PM
+- **Bhat Pooja Hours:** Morning slots typically run from 7:00 AM to 1:00 PM (especially Tuesdays & Angarki Chaturthi).
+- **What Devotees Perform:** Traditional Manglik Dosh Bhat Pooja, Mangal Shanti, and Navgraha prayers.`,
+    hindiDescription: `\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0928\u0926\u0940 \u0915\u0947 \u0924\u091F \u092A\u0930 \u0938\u094D\u0925\u093F\u0924 **\u0936\u094D\u0930\u0940 \u092E\u0902\u0917\u0932\u0928\u093E\u0925 \u092E\u0902\u0926\u093F\u0930** \u0915\u094B \u092E\u0924\u094D\u0938\u094D\u092F \u092A\u0941\u0930\u093E\u0923 \u0935 \u0938\u094D\u0915\u0902\u0926 \u092A\u0941\u0930\u093E\u0923 \u092E\u0947\u0902 \u092E\u0902\u0917\u0932 \u0917\u094D\u0930\u0939 (\u0905\u0902\u0917\u093E\u0930\u0915 \u0926\u0947\u0935) \u0915\u0940 \u091C\u0928\u094D\u092E\u092D\u0942\u092E\u093F \u092E\u093E\u0928\u093E \u0917\u092F\u093E \u0939\u0948\u0964 \u092F\u0939\u093E\u0901 \u092E\u093E\u0902\u0917\u0932\u093F\u0915 \u0926\u094B\u0937 \u0936\u093E\u0902\u0924\u093F \u0939\u0947\u0924\u0941 \u092A\u094D\u0930\u0938\u093F\u0926\u094D\u0927 **\u092D\u093E\u0924 \u092A\u0942\u091C\u093E** \u0935\u093F\u0927\u093F\u092A\u0942\u0930\u094D\u0935\u0915 \u0915\u0940 \u091C\u093E\u0924\u0940 \u0939\u0948\u0964
+
+## \u0926\u0930\u094D\u0936\u0928 \u090F\u0935\u0902 \u092A\u0942\u091C\u093E \u0938\u092E\u092F
+- **\u0926\u0930\u094D\u0936\u0928 \u0938\u092E\u092F:** \u092A\u094D\u0930\u093E\u0924\u0903 6:00 \u0938\u0947 \u0930\u093E\u0924\u094D\u0930\u093F 8:00 \u092C\u091C\u0947 \u0924\u0915
+- **\u092D\u093E\u0924 \u092A\u0942\u091C\u093E \u0938\u092E\u092F:** \u092A\u094D\u0930\u093E\u0924\u0903 7:00 \u0938\u0947 \u0926\u094B\u092A\u0939\u0930 1:00 \u092C\u091C\u0947 (\u0935\u093F\u0936\u0947\u0937\u0924\u0903 \u092E\u0902\u0917\u0932\u0935\u093E\u0930 \u0935 \u0905\u0902\u0917\u093E\u0930\u0915\u0940 \u091A\u0924\u0941\u0930\u094D\u0925\u0940)\u0964`,
+    heroImage: "/assets/images/pooja_bhat_mangalnath_1786196085583.jpg",
+    placesToVisit: ["Shri Mangalnath Sanctum", "Tropic of Cancer Sacred Point", "Kshipra Viewpoint", "Sandipani Ashram nearby"],
+    hindiPlacesToVisit: ["\u0936\u094D\u0930\u0940 \u092E\u0902\u0917\u0932\u0928\u093E\u0925 \u0917\u0930\u094D\u092D\u0917\u0943\u0939", "\u0915\u0930\u094D\u0915 \u0930\u0947\u0916\u093E \u092A\u0935\u093F\u0924\u094D\u0930 \u0938\u094D\u0925\u0932", "\u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0928\u0926\u0940 \u0924\u091F", "\u0938\u093E\u0902\u0926\u0940\u092A\u0928\u093F \u0906\u0936\u094D\u0930\u092E (\u0928\u093F\u0915\u091F\u0935\u0930\u094D\u0924\u0940)"],
+    temples: ["Mangalnath Temple", "Angareshwar Mahadev", "Sandipani Ashram"],
+    travelInformation: "Located ~5 km north of Mahakaleshwar Temple and ~6 km from Ujjain Junction along Mangalnath Road.",
+    hindiTravelInformation: "\u092E\u0939\u093E\u0915\u093E\u0932\u0947\u0936\u094D\u0935\u0930 \u092E\u0902\u0926\u093F\u0930 \u0938\u0947 \u0932\u0917\u092D\u0917 5 \u0915\u093F\u092E\u0940 \u090F\u0935\u0902 \u0909\u091C\u094D\u091C\u0948\u0928 \u0930\u0947\u0932\u0935\u0947 \u0938\u094D\u091F\u0947\u0936\u0928 \u0938\u0947 6 \u0915\u093F\u092E\u0940 \u0926\u0942\u0930\u0940 \u092A\u0930 \u0938\u094D\u0925\u093F\u0924\u0964",
+    isFeatured: true,
+    isPublished: true,
+    seoTitle: "Mangalnath Temple Ujjain Guide | Bhat Pooja",
+    metaDescription: "Complete guide to Mangalnath Temple Ujjain: cosmic birthplace of Mars, Bhat Pooja timings for Manglik Dosh, Tuesdays guidelines, and distance from Mahakal.",
+    focusKeyword: "Mangalnath Temple Ujjain Guide",
+    createdAt: "2026-12-26T08:00:00Z",
+    updatedAt: "2026-12-26T08:00:00Z"
+  },
+  {
+    id: "dest-angareshwar-temple",
+    name: "Angareshwar Mahadev Temple, Ujjain",
+    hindiName: "\u0936\u094D\u0930\u0940 \u0905\u0902\u0917\u093E\u0930\u0947\u0936\u094D\u0935\u0930 \u092E\u0939\u093E\u0926\u0947\u0935 \u092E\u0902\u0926\u093F\u0930, \u0909\u091C\u094D\u091C\u0948\u0928",
+    slug: "angareshwar-temple-ujjain",
+    shortDescription: "Tranquil Kshipra riverbank shrine in Ujjain associated with planet Mars, widely chosen for Bhat Pooja and Angarak Dosh pacification.",
+    hindiShortDescription: "\u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0928\u0926\u0940 \u0915\u0947 \u0936\u093E\u0902\u0924 \u0924\u091F \u092A\u0930 \u0938\u094D\u0925\u093F\u0924 \u0936\u094D\u0930\u0940 \u0905\u0902\u0917\u093E\u0930\u0947\u0936\u094D\u0935\u0930 \u092E\u0939\u093E\u0926\u0947\u0935 \u092E\u0902\u0926\u093F\u0930 \u2014 \u092E\u0902\u0917\u0932 \u092D\u093E\u0924 \u092A\u0942\u091C\u093E \u090F\u0935\u0902 \u0905\u0902\u0917\u093E\u0930\u0915 \u0926\u094B\u0937 (\u092E\u0902\u0917\u0932-\u0930\u093E\u0939\u0941) \u0936\u093E\u0902\u0924\u093F \u0939\u0947\u0924\u0941 \u092A\u094D\u0930\u092E\u0941\u0916 \u092A\u093E\u0935\u0928 \u0924\u0940\u0930\u094D\u0925\u0964",
+    description: `Situated peacefully beside the Kshipra River near Siddhvat and Mangalnath, **Shri Angareshwar Mahadev Temple** honors Lord Shiva in His Mars-pacifying aspect (*Angarak Ishwar*). Devotees frequently visit Angareshwar Mahadev alongside Mangalnath for tranquil morning **Bhat Pooja** and **Angarak Dosh (Mars + Rahu) Shanti**.
+
+## Darshan & Ritual Highlights
+- **Best Timing:** Early mornings (7:00 AM \u2013 12:00 PM), Tuesdays, and Bhauma Pradosh
+- **Associated Rituals:** Cooked rice *Bhat Pooja*, curd cooling *Abhishek*, and Vedic *Angarak Shanti* mantras.
+- **Nearby Sacred Sites:** Siddhvat Ghat, Mangalnath Temple, and Ramghat.`,
+    hindiDescription: `\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u0938\u093F\u0926\u094D\u0927\u0935\u091F \u0935 \u092E\u0902\u0917\u0932\u0928\u093E\u0925 \u0915\u0947 \u0938\u092E\u0940\u092A \u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0928\u0926\u0940 \u0915\u0947 \u0924\u091F \u092A\u0930 \u0938\u094D\u0925\u093F\u0924 **\u0936\u094D\u0930\u0940 \u0905\u0902\u0917\u093E\u0930\u0947\u0936\u094D\u0935\u0930 \u092E\u0939\u093E\u0926\u0947\u0935 \u092E\u0902\u0926\u093F\u0930** \u092E\u0902\u0917\u0932 \u0917\u094D\u0930\u0939 \u090F\u0935\u0902 \u0905\u0902\u0917\u093E\u0930\u0915 \u0926\u094B\u0937 (\u092E\u0902\u0917\u0932-\u0930\u093E\u0939\u0941 \u092F\u0941\u0924\u093F) \u0936\u093E\u0902\u0924\u093F \u0915\u0947 \u0932\u093F\u090F \u092A\u0930\u092E \u092A\u093E\u0935\u0928 \u0938\u094D\u0925\u0932 \u0939\u0948\u0964 \u0936\u093E\u0902\u0924 \u0935\u093E\u0924\u093E\u0935\u0930\u0923 \u092E\u0947\u0902 \u092F\u0939\u093E\u0901 \u092D\u093E\u0924 \u092A\u0942\u091C\u093E \u090F\u0935\u0902 \u0935\u0948\u0926\u093F\u0915 \u092E\u0902\u0924\u094D\u0930 \u091C\u092A \u0938\u0902\u092A\u0928\u094D\u0928 \u0939\u094B\u0924\u0947 \u0939\u0948\u0902\u0964
+
+## \u092A\u0942\u091C\u093E \u0935 \u0926\u0930\u094D\u0936\u0928 \u0935\u093F\u0935\u0930\u0923
+- **\u0909\u092A\u092F\u0941\u0915\u094D\u0924 \u0938\u092E\u092F:** \u092A\u094D\u0930\u093E\u0924\u0903 7:00 \u0938\u0947 \u0926\u094B\u092A\u0939\u0930 12:00 \u092C\u091C\u0947, \u092E\u0902\u0917\u0932\u0935\u093E\u0930 \u0935 \u092A\u094D\u0930\u0926\u094B\u0937\u0964`,
+    heroImage: "/assets/images/pooja_bhat_mangalnath_1786196085583.jpg",
+    placesToVisit: ["Shri Angareshwar Mahadev Sanctum", "Kshipra Riverbank Ghat", "Siddhvat (Nearby)", "Mangalnath (Nearby)"],
+    hindiPlacesToVisit: ["\u0936\u094D\u0930\u0940 \u0905\u0902\u0917\u093E\u0930\u0947\u0936\u094D\u0935\u0930 \u092E\u0939\u093E\u0926\u0947\u0935 \u092E\u0902\u0926\u093F\u0930", "\u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0928\u0926\u0940 \u092A\u093E\u0935\u0928 \u0918\u093E\u091F", "\u0938\u093F\u0926\u094D\u0927\u0935\u091F \u0924\u0940\u0930\u094D\u0925", "\u092E\u0902\u0917\u0932\u0928\u093E\u0925 \u092E\u0902\u0926\u093F\u0930"],
+    temples: ["Angareshwar Mahadev Temple", "Mangalnath Temple", "Siddhvat"],
+    travelInformation: "Approximately 6 km from Ujjain Junction Railway Station near Mangalnath-Siddhvat Road, easily accessible by cab.",
+    hindiTravelInformation: "\u0909\u091C\u094D\u091C\u0948\u0928 \u0930\u0947\u0932\u0935\u0947 \u0938\u094D\u091F\u0947\u0936\u0928 \u0938\u0947 \u0932\u0917\u092D\u0917 6 \u0915\u093F\u092E\u0940 \u0915\u0940 \u0926\u0942\u0930\u0940 \u092A\u0930 \u092E\u0902\u0917\u0932\u0928\u093E\u0925-\u0938\u093F\u0926\u094D\u0927\u0935\u091F \u092E\u093E\u0930\u094D\u0917 \u092A\u0930 \u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0924\u091F \u0915\u0947 \u092A\u093E\u0938 \u0938\u094D\u0925\u093F\u0924\u0964",
+    isFeatured: true,
+    isPublished: true,
+    seoTitle: "Angareshwar Temple Ujjain Guide | Timings",
+    metaDescription: "Explore Angareshwar Mahadev Temple Ujjain: Kshipra riverbank location, Bhat Pooja & Angarak Dosh timings, dress guidance, and comparison with Mangalnath.",
+    focusKeyword: "Angareshwar Temple Ujjain Guide",
+    createdAt: "2026-12-26T08:00:00Z",
+    updatedAt: "2026-12-26T08:00:00Z"
   }
 ];
 var initialBlogPosts = [
@@ -6889,8 +7146,8 @@ Complement your spiritual journey with [Kaal Sarp Dosh Shanti](/pooja/kaal-sarp-
     "readingTime": "6 min read",
     "isFeatured": true,
     "isPublished": true,
-    "seoTitle": "Bhat Pooja Mangalnath Ujjain: Ultimate Mangal Dosh Remedy Guide",
-    "metaDescription": "Discover why Bhat Pooja at Mangalnath and Angareshwar Ujjain cures Mangal Dosh. Vedic rice offering vidhi, astrological significance, dakshina guidance, and best timings.",
+    "seoTitle": "Bhat Pooja Mangalnath Ujjain: Mangal Dosh Guide",
+    "metaDescription": "Why Bhat Pooja at Mangalnath & Angareshwar Ujjain pacifies Mangal Dosh: boiled rice vidhi, Puranic significance, dakshina guidance, and best timings.",
     "quickAnswer": "Bhat Pooja at Mangalnath and Angareshwar temples in Ujjain is the foremost Vedic remedy for severe Manglik Dosh (Angarak Yoga). According to the Matsya Purana and Skanda Purana, Ujjain is the planetary birthplace of Mars (Mangal Dev). Covering the Shiva Lingam with cooling cooked white rice (Bhat) mixed with curd absorbs excess planetary heat, neutralizing marital delays, anger issues, and financial volatility. The pooja takes 2 to 3 hours. Dakshina and samagri offerings vary based on Gotra sankalp and number of priests; devotees can [inquire directly on WhatsApp or Contact](/contact) for personalized consultation.",
     "keyTakeaways": [
       'Ujjain is venerated in the Puranas as "Mangal Janmasthali"\u2014the geographical and cosmic birth center of planet Mars.',
@@ -8203,8 +8460,8 @@ If your family is looking for genuine, confidential, and scripturally accurate *
     "hindiReadingTime": "8 \u092E\u093F\u0928\u091F \u092A\u0920\u0928",
     "isFeatured": true,
     "isPublished": true,
-    "seoTitle": "Ujjain Mahakaleshwar Darshan Guide: Timings, Mahakal Lok & 1-Day Plan",
-    "metaDescription": "Simple Ujjain Mahakaleshwar Darshan Guide for families: Mahakal Lok Ujjain timings and ticket, Mahakaleshwar VIP darshan booking, Indore distance, and places to visit in Ujjain in 1 day.",
+    "seoTitle": "Mahakaleshwar Darshan Guide: Timings & Mahakal Lok",
+    "metaDescription": "Simple Ujjain Mahakaleshwar Darshan Guide: Mahakal Lok timings & free entry, VIP darshan booking, Indore distance, and a 1-day family temple itinerary.",
     "canonicalUrl": "https://aasthasaysrasta.com/blog/ujjain-mahakaleshwar-darshan-mahakal-lok-travel-guide",
     "quickAnswer": "According to this Ujjain Mahakaleshwar Darshan Guide, Shri Mahakaleshwar Temple opens at 4:00 AM for Bhasma Aarti and stays open until 10:30 PM Shayan Aarti. Mahakal Lok Ujjain opens from 6:00 AM to 10:00 PM with free walking entry. If you have one full day, start early at Mahakaleshwar Jyotirlinga, visit Harsiddhi Mata, Chintaman Ganesh, Kaal Bhairav, and Mangalnath Temple, and end your evening with Ramghat Kshipra Aarti and the illuminated Mahakal Lok corridor.",
     "keyTakeaways": [
@@ -8359,8 +8616,8 @@ If your family is looking for genuine, confidential, and scripturally accurate *
     "hindiReadingTime": "9 \u092E\u093F\u0928\u091F \u092A\u0920\u0928",
     "isFeatured": true,
     "isPublished": true,
-    "seoTitle": "Char Dham Yatra Complete Guide: Registration, Route & Helicopter Tips",
-    "metaDescription": "Easy Char Dham Yatra Complete Guide for families & seniors: Char Dham Yatra registration online, Haridwar to Badrinath route map, Kedarnath helicopter booking guide, and packing tips.",
+    "seoTitle": "Char Dham Yatra Guide: Registration & Route Tips",
+    "metaDescription": "Char Dham Yatra Complete Guide for families: free online registration, Haridwar to Badrinath route order, Kedarnath helicopter tips, and packing list.",
     "canonicalUrl": "https://aasthasaysrasta.com/blog/char-dham-yatra-complete-registration-route-guide",
     "quickAnswer": "Under this Char Dham Yatra Complete Guide, the sacred Uttarakhand circuit always moves west to east from Haridwar or Rishikesh: Yamunotri first, followed by Gangotri, Kedarnath, and finally Badrinath. Temple doors generally remain open from Akshaya Tritiya (April-May) until Diwali/Bhai Dooj (October-November). Free online registration through the Uttarakhand Tourism portal is mandatory for every pilgrim, and the full round trip takes 9 to 11 days.",
     "keyTakeaways": [
@@ -9013,73 +9270,96 @@ var TODAY = (/* @__PURE__ */ new Date()).toISOString().split("T")[0];
 function escapeXml(str) {
   return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
 }
-function generateSitemapXml(customBaseUrl) {
+function generateSitemapXml(customBaseUrl, overrides) {
   let effectiveBaseUrl = (customBaseUrl || process.env.APP_URL || "https://aasthasaysrasta.com").replace(/\/$/, "");
   if (!effectiveBaseUrl.includes("localhost")) {
     effectiveBaseUrl = "https://aasthasaysrasta.com";
   }
   const BASE_URL2 = effectiveBaseUrl;
   const TODAY2 = (/* @__PURE__ */ new Date()).toISOString().split("T")[0];
-  const urls = [
+  const poojasSource = overrides?.poojas && overrides.poojas.length > 0 ? overrides.poojas : initialPoojas;
+  const toursSource = overrides?.tours && overrides.tours.length > 0 ? overrides.tours : initialTours;
+  const destinationsSource = overrides?.destinations && overrides.destinations.length > 0 ? overrides.destinations : initialDestinations;
+  const blogsSource = overrides?.blogs && overrides.blogs.length > 0 ? overrides.blogs : initialBlogPosts;
+  const baseEntries = [
     // Core Primary Routes
-    { loc: `${BASE_URL2}/`, lastmod: TODAY2, changefreq: "daily", priority: "1.0" },
-    { loc: `${BASE_URL2}/pooja-services`, lastmod: TODAY2, changefreq: "daily", priority: "0.9" },
-    { loc: `${BASE_URL2}/spiritual-tours`, lastmod: TODAY2, changefreq: "daily", priority: "0.9" },
-    { loc: `${BASE_URL2}/destinations`, lastmod: TODAY2, changefreq: "weekly", priority: "0.8" },
-    { loc: `${BASE_URL2}/blog`, lastmod: TODAY2, changefreq: "daily", priority: "0.8" },
-    { loc: `${BASE_URL2}/site-map`, lastmod: TODAY2, changefreq: "weekly", priority: "0.8" },
+    { path: "/", lastmod: TODAY2, changefreq: "daily", priority: "1.0" },
+    { path: "/pooja-services", lastmod: TODAY2, changefreq: "daily", priority: "0.9" },
+    { path: "/spiritual-tours", lastmod: TODAY2, changefreq: "daily", priority: "0.9" },
+    { path: "/destinations", lastmod: TODAY2, changefreq: "weekly", priority: "0.8" },
+    { path: "/blog", lastmod: TODAY2, changefreq: "daily", priority: "0.8" },
+    { path: "/site-map", lastmod: TODAY2, changefreq: "weekly", priority: "0.8" },
     // Static Informational Routes
-    { loc: `${BASE_URL2}/about-us`, lastmod: TODAY2, changefreq: "monthly", priority: "0.7" },
-    { loc: `${BASE_URL2}/how-it-works`, lastmod: TODAY2, changefreq: "monthly", priority: "0.7" },
-    { loc: `${BASE_URL2}/testimonials`, lastmod: TODAY2, changefreq: "weekly", priority: "0.7" },
-    { loc: `${BASE_URL2}/gallery`, lastmod: TODAY2, changefreq: "weekly", priority: "0.7" },
-    { loc: `${BASE_URL2}/faq`, lastmod: TODAY2, changefreq: "weekly", priority: "0.7" },
-    { loc: `${BASE_URL2}/contact`, lastmod: TODAY2, changefreq: "monthly", priority: "0.7" },
-    { loc: `${BASE_URL2}/privacy-policy`, lastmod: TODAY2, changefreq: "yearly", priority: "0.4" },
-    { loc: `${BASE_URL2}/terms-and-conditions`, lastmod: TODAY2, changefreq: "yearly", priority: "0.4" },
-    { loc: `${BASE_URL2}/disclaimer`, lastmod: TODAY2, changefreq: "yearly", priority: "0.4" },
-    { loc: `${BASE_URL2}/refund-cancellation-policy`, lastmod: TODAY2, changefreq: "yearly", priority: "0.4" }
+    { path: "/about-us", lastmod: TODAY2, changefreq: "monthly", priority: "0.7" },
+    { path: "/how-it-works", lastmod: TODAY2, changefreq: "monthly", priority: "0.7" },
+    { path: "/testimonials", lastmod: TODAY2, changefreq: "weekly", priority: "0.7" },
+    { path: "/gallery", lastmod: TODAY2, changefreq: "weekly", priority: "0.7" },
+    { path: "/faq", lastmod: TODAY2, changefreq: "weekly", priority: "0.7" },
+    { path: "/contact", lastmod: TODAY2, changefreq: "monthly", priority: "0.7" },
+    { path: "/privacy-policy", lastmod: TODAY2, changefreq: "yearly", priority: "0.4" },
+    { path: "/terms-and-conditions", lastmod: TODAY2, changefreq: "yearly", priority: "0.4" },
+    { path: "/disclaimer", lastmod: TODAY2, changefreq: "yearly", priority: "0.4" },
+    { path: "/refund-cancellation-policy", lastmod: TODAY2, changefreq: "yearly", priority: "0.4" }
   ];
-  initialPoojas.forEach((p) => {
+  poojasSource.forEach((p) => {
     if (p.isPublished) {
-      urls.push({
-        loc: `${BASE_URL2}/pooja/${p.slug}`,
-        lastmod: p.updatedAt ? p.updatedAt.split("T")[0] : TODAY2,
+      baseEntries.push({
+        path: `/pooja/${p.slug}`,
+        lastmod: p.updatedAt ? String(p.updatedAt).split("T")[0] : TODAY2,
         changefreq: "weekly",
         priority: "0.9"
       });
     }
   });
-  initialTours.forEach((t) => {
+  toursSource.forEach((t) => {
     if (t.isPublished) {
-      urls.push({
-        loc: `${BASE_URL2}/spiritual-tours/${t.slug}`,
-        lastmod: t.updatedAt ? t.updatedAt.split("T")[0] : TODAY2,
+      baseEntries.push({
+        path: `/spiritual-tours/${t.slug}`,
+        lastmod: t.updatedAt ? String(t.updatedAt).split("T")[0] : TODAY2,
         changefreq: "weekly",
         priority: "0.9"
       });
     }
   });
-  initialDestinations.forEach((d) => {
+  destinationsSource.forEach((d) => {
     if (d.isPublished) {
-      urls.push({
-        loc: `${BASE_URL2}/destinations/${d.slug}`,
-        lastmod: d.updatedAt ? d.updatedAt.split("T")[0] : TODAY2,
+      baseEntries.push({
+        path: `/destinations/${d.slug}`,
+        lastmod: d.updatedAt ? String(d.updatedAt).split("T")[0] : TODAY2,
         changefreq: "monthly",
         priority: "0.8"
       });
     }
   });
-  initialBlogPosts.forEach((b) => {
+  blogsSource.forEach((b) => {
     if (b.isPublished) {
-      urls.push({
-        loc: `${BASE_URL2}/blog/${b.slug}`,
-        lastmod: b.updatedAt ? b.updatedAt.split("T")[0] : TODAY2,
+      baseEntries.push({
+        path: `/blog/${b.slug}`,
+        lastmod: b.updatedAt ? String(b.updatedAt).split("T")[0] : TODAY2,
         changefreq: "weekly",
         priority: "0.8"
       });
     }
   });
+  const seen = /* @__PURE__ */ new Set();
+  const urls = [];
+  for (const entry of baseEntries) {
+    if (seen.has(entry.path)) continue;
+    seen.add(entry.path);
+    urls.push({
+      loc: `${BASE_URL2}${entry.path}`,
+      lastmod: entry.lastmod,
+      changefreq: entry.changefreq,
+      priority: entry.priority
+    });
+    const hiPath = entry.path === "/" ? "/hi" : `/hi${entry.path}`;
+    urls.push({
+      loc: `${BASE_URL2}${hiPath}`,
+      lastmod: entry.lastmod,
+      changefreq: entry.changefreq,
+      priority: entry.priority === "1.0" ? "0.9" : entry.priority
+    });
+  }
   let xml = `<?xml version="1.0" encoding="UTF-8"?>
 `;
   xml += `<urlset
@@ -9179,6 +9459,7 @@ function buildLocalBusinessSchema(customSettings) {
       `${baseUrl}/assets/images/pooja_rudrabhishek_1786196070818.jpg`
     ],
     description: "Certified Gurukul Brahmins & Vedic Acharyas in Ujjain providing authentic Mahakaleshwar Rudrabhishek, Mangalnath Bhat Pooja, Kaal Sarp Dosh Shanti, Pitru Dosh Narayan Bali, Baglamukhi Havan at Nalkheda, and spiritual pilgrimage yatra packages across Madhya Pradesh.",
+    disambiguatingDescription: "Official spiritual seva platform of Aastha Sey Raasta Seva (https://aasthasaysrasta.com/) headquartered at 78 Manipark Way, Ujjain, MP - 456001. Independent coordination service, not affiliated with government temple committees or unrelated third-party domains.",
     telephone: phone,
     email,
     priceRange: "\u20B9500 - \u20B951000",
@@ -9316,9 +9597,10 @@ function buildPoojaServiceSchema(pooja, customSettings) {
   const pageUrl = `${baseUrl}/pooja/${pooja.slug}`;
   const phone = customSettings?.phone1 || "+91 9111099799";
   const addressStr = customSettings?.address || "78 Manipark Way";
-  const defaultPrice = pooja.price || 3500;
-  const minPrice = pooja.packages?.length ? Math.min(...pooja.packages.map((p) => p.price)) : defaultPrice;
-  const maxPrice = pooja.packages?.length ? Math.max(...pooja.packages.map((p) => p.price)) : defaultPrice * 3;
+  const validPackages = (pooja.packages || []).filter((p) => Number(p.price) > 0);
+  const explicitPrice = Number(pooja.price) > 0 ? Number(pooja.price) : 0;
+  const minPrice = validPackages.length ? Math.min(...validPackages.map((p) => Number(p.price))) : explicitPrice;
+  const maxPrice = validPackages.length ? Math.max(...validPackages.map((p) => Number(p.price))) : explicitPrice;
   const image = pooja.featuredImage ? pooja.featuredImage.startsWith("http") ? pooja.featuredImage : `${baseUrl}${pooja.featuredImage}` : LOGO_URL;
   const temple = pooja.templeName || "Sacred Temples & Teerth Kshetra, Ujjain";
   const cityName = pooja.city || "Ujjain";
@@ -9358,34 +9640,95 @@ function buildPoojaServiceSchema(pooja, customSettings) {
       name: `${temple}, ${cityName}, Madhya Pradesh, India`
     },
     termsOfService: `${baseUrl}/terms-and-conditions`,
-    offers: {
-      "@type": "AggregateOffer",
-      priceCurrency: "INR",
-      lowPrice: minPrice,
-      highPrice: maxPrice,
-      offerCount: pooja.packages?.length || 1,
-      availability: "https://schema.org/InStock",
-      seller: {
-        "@type": "Organization",
-        name: "Aastha Sey Raasta Seva",
-        url: baseUrl
+    ...minPrice > 0 ? {
+      offers: {
+        "@type": "AggregateOffer",
+        priceCurrency: "INR",
+        lowPrice: minPrice,
+        highPrice: maxPrice > 0 ? maxPrice : minPrice,
+        offerCount: validPackages.length || 1,
+        availability: "https://schema.org/InStock",
+        seller: {
+          "@type": "Organization",
+          name: "Aastha Sey Raasta Seva",
+          url: baseUrl
+        }
       }
-    }
+    } : {}
   };
   return schema;
+}
+function parseDurationToIso8601(duration) {
+  if (!duration) return void 0;
+  const lower = duration.toLowerCase();
+  const dayMatch = lower.match(/(\d+(?:\.\d+)?)\s*(?:days?|दिन)/);
+  if (dayMatch) return `P${Math.max(1, Math.round(Number(dayMatch[1])))}D`;
+  const hrMatch = lower.match(/(\d+(?:\.\d+)?)(?:\s*(?:to|-|–)\s*(\d+(?:\.\d+)?))?\s*(?:hours?|hrs?|hr|घंटे|घंटा)/);
+  if (hrMatch) {
+    const val = Number(hrMatch[2] || hrMatch[1]);
+    return `PT${Math.max(1, Math.round(val))}H`;
+  }
+  const minMatch = lower.match(/(\d+)(?:\s*(?:to|-|–)\s*(\d+))?\s*(?:minutes?|mins?|min|मिनट)/);
+  if (minMatch) {
+    const val = Number(minMatch[2] || minMatch[1]);
+    return `PT${Math.max(15, Math.round(val))}M`;
+  }
+  return void 0;
+}
+function getPoojaProcedureSteps(pooja) {
+  if (Array.isArray(pooja.procedureSteps) && pooja.procedureSteps.length > 0) {
+    return pooja.procedureSteps;
+  }
+  if (pooja.ritualDetails && pooja.ritualDetails.trim().length > 20) {
+    const numbered = pooja.ritualDetails.split(/\n+|\.\s+/).map((s) => s.replace(/^\d+[\.\)]\s*/, "").trim()).filter((s) => s.length >= 18);
+    if (numbered.length >= 3) {
+      return numbered.slice(0, 6).map(
+        (step, i) => step.includes(":") ? step : `Step ${i + 1}: ${step.endsWith(".") ? step : `${step}.`}`
+      );
+    }
+  }
+  const venue = pooja.templeName || `sacred Vedic sanctums in ${pooja.city || "Ujjain"}`;
+  const isPitru = /pitru|pind|narayan|tarpan/i.test(`${pooja.name} ${pooja.slug || ""} ${pooja.categoryName || ""}`);
+  if (isPitru) {
+    return [
+      `Purification & Gotra Sankalp: Devotees perform holy Achaman at ${venue} and take formal Sankalp with family name, Gotra, and ancestral lineage.`,
+      "Ganesh & Vishnu Aavahan: Vedic Pandits invoke Lord Ganesha and Sriman Narayana for an unobstructed ancestral rite.",
+      "Pind Daan & Til Tarpan: Sacred rice balls (Pind), black sesame (Til), barley, and Kusha grass are offered with Vedic Pitru Sukta recitations.",
+      "Shraddha Havan & Pind Visarjan: Consecrated offerings and Kshipra river Pind Visarjan are completed per Garuda Purana tradition.",
+      "Brahman Dan & Prasad: Final prayers, dakshina, and blessings for ancestral peace (Moksha) and household harmony."
+    ];
+  }
+  const isJaapOrHavan = /jaap|havan|path|yagya/i.test(`${pooja.name} ${pooja.slug || ""} ${pooja.categoryName || ""}`);
+  if (isJaapOrHavan) {
+    return [
+      `Sankalp & Swasti Vachan: Devotees take Gotra and Nakshatra Sankalp at ${venue} (in-person or via live video call).`,
+      "Ganesh Pujan & Kalash Sthapana: Preliminary Vedic prayers to Lord Ganesha, Navgraha mandal, and sacred Kalash.",
+      `Vedic Mantra Jaap for ${pooja.name}: Learned Brahmins recite the prescribed mantra count using Rudraksha/Haldi malas with proper Vedic Svara.`,
+      "Purnahuti & Shanti Havan: Concluding fire offering with sacred herbs, cow ghee, and Vedic ahutis.",
+      "Aarti & Prasad Dispatch: Final Kapoor Aarti and distribution or home courier of sanctified Prasad."
+    ];
+  }
+  return [
+    `Purification & Gotra Sankalp: Begin at ${venue} with holy Achaman and personalized Name-Gotra Sankalp (in-person or remote video call).`,
+    "Ganesh Pujan & Kalash Sthapana: Formal invocation of Lord Ganesha, Kuldevta, and Navgraha deities for spiritual harmony.",
+    `Main ${pooja.name} Vidhi: Vedic Pandits perform prescribed Abhishek, Samagri \u0905\u0930\u094D\u092A\u0923, and Shri Rudram / Dosh Shanti mantra chanting.`,
+    "Havan & Purnahuti: Offering of sacred herbs and ghee ahutis (as applicable to the ritual vidhi) followed by Vedic Aarti.",
+    "Blessings & Prasad: Devotees receive sanctified Prasad, Raksha Sutra, and completion confirmation."
+  ];
 }
 function buildHowToSchema(pooja) {
   const baseUrl = getBaseUrl();
   const pageUrl = `${baseUrl}/pooja/${pooja.slug}`;
-  const steps = pooja.procedureSteps || [];
+  const steps = getPoojaProcedureSteps(pooja);
   if (steps.length === 0) return null;
+  const isoDuration = parseDurationToIso8601(pooja.duration);
   return {
     "@context": "https://schema.org",
     "@type": "HowTo",
     "@id": `${pageUrl}/#howto`,
     name: `Vedic Vidhi & Steps for ${pooja.name}`,
     description: `Complete step-by-step Vedic ritual process for ${pooja.name} conducted at ${pooja.templeName || "sacred Vedic sanctums"} in ${pooja.city || "Ujjain"}.`,
-    totalTime: pooja.duration ? `PT3H` : "PT3H",
+    ...isoDuration ? { totalTime: isoDuration } : {},
     image: pooja.featuredImage ? pooja.featuredImage.startsWith("http") ? pooja.featuredImage : `${baseUrl}${pooja.featuredImage}` : LOGO_URL,
     step: steps.map((s, idx) => {
       const colonIdx = s.indexOf(":");
@@ -9404,9 +9747,10 @@ function buildHowToSchema(pooja) {
 function buildTourSchema(tour) {
   const baseUrl = getBaseUrl();
   const pageUrl = `${baseUrl}/spiritual-tours/${tour.slug}`;
-  const defaultPrice = tour.price || 2500;
-  const minPrice = tour.packages?.length ? Math.min(...tour.packages.map((p) => p.price)) : defaultPrice;
-  const maxPrice = tour.packages?.length ? Math.max(...tour.packages.map((p) => p.price)) : defaultPrice * 3;
+  const validPackages = (tour.packages || []).filter((p) => Number(p.price) > 0);
+  const explicitPrice = Number(tour.price) > 0 ? Number(tour.price) : 0;
+  const minPrice = validPackages.length ? Math.min(...validPackages.map((p) => Number(p.price))) : explicitPrice;
+  const maxPrice = validPackages.length ? Math.max(...validPackages.map((p) => Number(p.price))) : explicitPrice;
   const image = tour.featuredImage ? tour.featuredImage.startsWith("http") ? tour.featuredImage : `${baseUrl}${tour.featuredImage}` : LOGO_URL;
   return {
     "@context": "https://schema.org",
@@ -9427,19 +9771,21 @@ function buildTourSchema(tour) {
         description: it.description
       }))
     } : void 0,
-    offers: {
-      "@type": "AggregateOffer",
-      priceCurrency: "INR",
-      lowPrice: minPrice,
-      highPrice: maxPrice,
-      offerCount: tour.packages?.length || 1,
-      availability: "https://schema.org/InStock",
-      seller: {
-        "@type": "Organization",
-        name: "Aastha Sey Raasta Seva",
-        url: baseUrl
+    ...minPrice > 0 ? {
+      offers: {
+        "@type": "AggregateOffer",
+        priceCurrency: "INR",
+        lowPrice: minPrice,
+        highPrice: maxPrice > 0 ? maxPrice : minPrice,
+        offerCount: validPackages.length || 1,
+        availability: "https://schema.org/InStock",
+        seller: {
+          "@type": "Organization",
+          name: "Aastha Sey Raasta Seva",
+          url: baseUrl
+        }
       }
-    },
+    } : {},
     provider: {
       "@type": "TravelAgency",
       name: "Aastha Sey Raasta Seva",
@@ -9497,6 +9843,254 @@ function buildBlogSchema(post) {
     }
   };
 }
+function buildDestinationSchema(dest) {
+  const baseUrl = getBaseUrl();
+  const pageUrl = `${baseUrl}/destinations/${dest.slug}`;
+  const imageUrl = dest.heroImage ? dest.heroImage.startsWith("http") ? dest.heroImage : `${baseUrl}${dest.heroImage}` : LOGO_URL;
+  return {
+    "@context": "https://schema.org",
+    "@type": "TouristAttraction",
+    "@id": `${pageUrl}/#place`,
+    name: `${dest.name} Temple & Pilgrimage Guide`,
+    url: pageUrl,
+    image: imageUrl,
+    description: dest.shortDescription || dest.description,
+    touristType: ["Pilgrimage", "Spiritual Traveler", "Cultural Heritage"],
+    isAccessibleForFree: true,
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: dest.name,
+      addressRegion: dest.state || "Madhya Pradesh",
+      addressCountry: "IN"
+    },
+    ...dest.placesToVisit && dest.placesToVisit.length > 0 ? {
+      containsPlace: dest.placesToVisit.slice(0, 8).map((place) => ({
+        "@type": "LandmarksOrHistoricalBuildings",
+        name: place
+      }))
+    } : {}
+  };
+}
+function buildStaticPageSchema(opts) {
+  const baseUrl = getBaseUrl();
+  const url = `${baseUrl}${opts.path.startsWith("/") ? opts.path : `/${opts.path}`}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": opts.type,
+    "@id": `${url}/#webpage`,
+    url,
+    name: opts.name,
+    description: opts.description,
+    about: { "@id": `${baseUrl}/#organization` }
+  };
+}
+function buildHowItWorksSchema() {
+  const baseUrl = getBaseUrl();
+  const url = `${baseUrl}/how-it-works`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "@id": `${url}/#howto`,
+    name: "How to Book Vedic Poojas & Spiritual Tours in Ujjain",
+    description: "Step-by-step guide to booking authentic Vedic Poojas, Gotra Sankalp, and pilgrimage tour arrangements with Aastha Sey Raasta Seva.",
+    step: [
+      {
+        "@type": "HowToStep",
+        position: 1,
+        name: "Share Enquiry or Birth Details",
+        text: "Select your Pooja or Spiritual Yatra and submit preferred dates or optional birth details for Muhurat consultation."
+      },
+      {
+        "@type": "HowToStep",
+        position: 2,
+        name: "Receive Muhurat & Arrangement Confirmation",
+        text: "Our Ujjain coordinators confirm temple/ghat location, auspicious muhurat, samagri checklist, and transparent arrangement details."
+      },
+      {
+        "@type": "HowToStep",
+        position: 3,
+        name: "Provide Family Gotra Sankalp Details",
+        text: "Share participant full names and family Gotra for personalized Vedic Sankalp."
+      },
+      {
+        "@type": "HowToStep",
+        position: 4,
+        name: "Attend In-Person or via Live Video Call",
+        text: "Participate directly at Ujjain sacred shrines/Ramghat or join remotely via Live HD Video Sankalp."
+      },
+      {
+        "@type": "HowToStep",
+        position: 5,
+        name: "Receive Sanctified Prasad",
+        text: "Collect blessed Prasad in person or receive sealed Bhasma, Raksha Sutra, and Prasad via home courier."
+      }
+    ]
+  };
+}
+
+// src/data/destinationFAQs.ts
+var DESTINATION_FAQS = {
+  ujjain: [
+    {
+      question: "What is the best time to visit Ujjain?",
+      answer: "Ujjain can be visited year-round. The best time is October\u2013March (winter months) for comfortable temple darshan. Shravan month (July\u2013August) and Mahashivaratri draw millions of pilgrims for special Bhasma Aarti and rituals."
+    },
+    {
+      question: "How do I book Bhasma Aarti at Mahakaleshwar Temple?",
+      answer: "Bhasma Aarti at Mahakaleshwar is held daily at 4:00 AM. Booking opens online at the temple portal. Aastha Sey Raasta assists pilgrims with Bhasma Aarti registration, VIP Darshan queue management, and early morning transfers."
+    },
+    {
+      question: "What is Mangalnath Bhat Pooja and why is it done in Ujjain?",
+      answer: "Mangalnath Temple in Ujjain is believed to be the birthplace of Mangal (Mars planet). Bhat Pooja at Mangalnath is performed to pacify Mangal Dosha in horoscopes, especially before marriage. Qualified Brahmins conduct the ritual with Angarak Dosh Shanti Vidhi."
+    },
+    {
+      question: "How far is Ujjain from Indore Airport?",
+      answer: "Ujjain is approximately 55 km from Devi Ahilya Bai Holkar Airport, Indore (IXI). The journey takes about 1\u20131.5 hours by road. Aastha Sey Raasta provides private AC cab transfers from Indore Airport to Ujjain."
+    },
+    {
+      question: "What are the 84 Mahadev temples in Ujjain?",
+      answer: "The 84 Mahadev temples are a sacred circuit of Shiva shrines spread across Ujjain. A dedicated 84 Mahadev Yatra covers all 84 ancient shrines and is considered spiritually equivalent to visiting all 12 Jyotirlingas. The complete circuit is best done over 4\u20135 days with a knowledgeable guide."
+    },
+    {
+      question: "How can Aastha Sey Raasta help plan my Ujjain pilgrimage?",
+      answer: "Aastha Sey Raasta arranges complete Ujjain pilgrimage services: Bhasma Aarti ticket assistance, gotra-based sankalp pooja bookings, Mangalnath Bhat Pooja, Ramghat Pitru Puja, private AC vehicle transfers from Indore/Ratlam/Bhopal, and AC hotel stays near the Mahakaleshwar corridor."
+    }
+  ],
+  omkareshwar: [
+    {
+      question: "Where is Omkareshwar Jyotirlinga located?",
+      answer: "Omkareshwar Jyotirlinga is located on Mandhata Island, naturally shaped like the Hindu symbol OM, in the Narmada River near Khandwa, Madhya Pradesh. It is approximately 77 km from Indore and 133 km from Ujjain."
+    },
+    {
+      question: "What is the difference between Omkareshwar and Mamleshwar?",
+      answer: "Omkareshwar and Mamleshwar are twin Jyotirlingas at the same sacred site. Omkareshwar shrine is on the OM-shaped Mandhata Island accessible by boat or bridge, while Mamleshwar is on the south bank of the Narmada River. Both are mandatory stops for a complete Jyotirlinga pilgrimage."
+    },
+    {
+      question: "How do pilgrims reach Omkareshwar from Indore?",
+      answer: "Omkareshwar is 77 km from Indore, about 1.5\u20132 hours by road via NH47. From Ujjain, it is approximately 133 km (2\u20132.5 hours). Aastha Sey Raasta provides private AC cab services for Indore\u2013Omkareshwar\u2013Ujjain combinations."
+    },
+    {
+      question: "Is Narmada Parikrama included in the Omkareshwar visit?",
+      answer: "Mandhata Island has a 7 km Parikrama route along the Narmada River shore. Most devotees complete the Parikrama barefoot, visiting 68 sacred tirthas on the island. Aastha Sey Raasta can guide the Parikrama route timing."
+    },
+    {
+      question: "What are the aarti timings at Omkareshwar?",
+      answer: "Morning aarti at Omkareshwar Jyotirlinga begins around 5:30 AM. Evening Sandhya Aarti takes place at sunset (around 7:00\u20137:30 PM). The Narmada Aarti on the ghats is a divine experience especially during Shravan and festive seasons."
+    }
+  ],
+  "baglamukhi-nalkheda": [
+    {
+      question: "What is Baglamukhi Mata Nalkheda famous for?",
+      answer: "Maa Baglamukhi Siddh Peeth at Nalkheda is one of the most powerful Shaktipeeths in India, dedicated to the 8th of the 10 Mahavidyas (Baglamukhi, the Stambhana Devi). The temple is famed for Shatru Nashak, Stambhana, and victory in legal and competitive matters."
+    },
+    {
+      question: "What is the significance of the Yellow color at Baglamukhi Temple?",
+      answer: "Yellow (Peela) is the sacred color of Maa Baglamukhi. Devotees wear yellow clothing and offer yellow flowers, turmeric, and yellow laddoos. The havan uses turmeric, mustard, and ghee. The entire temple complex and priests dress in yellow, representing power and victory."
+    },
+    {
+      question: "How far is Nalkheda from Indore and Ujjain?",
+      answer: "Nalkheda is approximately 155 km from Indore (about 3 hours by road) and 100 km from Ujjain (about 2 hours). Aastha Sey Raasta arranges Indore\u2013Nalkheda\u2013Ujjain circuit packages with private AC transport."
+    },
+    {
+      question: "What poojas can be done at Baglamukhi Temple Nalkheda?",
+      answer: "Special poojas at Baglamukhi Nalkheda include: Baglamukhi Havan (11,000 or 1,25,000 ahutis), Shatru Badha Shanti Pooja, Baglamukhi Jaap (108 or 1,008 malas), Stambhana Vidhi, and Sarva Siddhi Havan."
+    },
+    {
+      question: "Is Baglamukhi Nalkheda open daily?",
+      answer: "Yes, Baglamukhi Temple at Nalkheda is open daily from 5:00 AM to 9:00 PM. Special Navratri poojas, Baglamukhi Jayanti, and festive seasons attract huge crowds. Prior booking through Aastha Sey Raasta is recommended for special havan arrangements."
+    }
+  ],
+  indore: [
+    {
+      question: "What are the main spiritual attractions in Indore?",
+      answer: "Indore is a significant transit and pilgrimage city with Khajrana Ganesh Temple (famous wish-fulfilment Ganesh), Pitra Parvat (72-ft Hanuman idol), Lal Bagh Palace, Annapurna Temple, and the ancient Kanch Mandir. It is the gateway to Ujjain, Omkareshwar, and Baglamukhi Nalkheda."
+    },
+    {
+      question: "How far is Indore from Ujjain?",
+      answer: "Indore is 55 km from Ujjain, approximately 1\u20131.5 hours by road via NH52. Aastha Sey Raasta provides private AC cab services between Indore Airport/Railway Station and Ujjain."
+    },
+    {
+      question: "Is Indore a good base for Ujjain and Omkareshwar pilgrimage?",
+      answer: "Yes, Indore is the ideal transit base for a combined Ujjain\u2013Omkareshwar\u2013Baglamukhi Nalkheda pilgrimage. Devi Ahilya Bai Holkar Airport (Indore) is the nearest major airport. Aastha Sey Raasta arranges complete multi-day pilgrimage circuits originating from Indore."
+    },
+    {
+      question: "What is the best temple to visit in Indore for Ganesh darshan?",
+      answer: "Khajrana Ganesh Temple in Indore is the most revered Ganesh shrine in the city, known for granting wishes especially for business success, education, and new beginnings. The temple was historically protected by Ahilya Bai Holkar."
+    }
+  ],
+  "mahakaleshwar-temple-ujjain": [
+    {
+      question: "What are the darshan and Bhasma Aarti timings at Mahakaleshwar Temple Ujjain?",
+      answer: "Shri Mahakaleshwar Jyotirlinga opens at 4:00 AM daily for the two-hour Bhasma Aarti and remains open for general darshan and Shighra Darshan until 10:30 PM Shayan Aarti, with brief pauses during Bhog and Sandhya Aarti."
+    },
+    {
+      question: "How is Bhasma Aarti booked at Mahakaleshwar Temple?",
+      answer: "Bhasma Aarti passes are issued directly through the official Shri Mahakaleshwar Temple Management Committee portal (shrimahakaleshwar.com) 30 days in advance or via the official offline token counter. Aastha Sey Raasta Seva assists pilgrims with early-morning hotel transfers and Vedic Sankalp rituals."
+    },
+    {
+      question: "What is the dress code for Mahakaleshwar Temple Garbhagriha and Bhasma Aarti?",
+      answer: "For Bhasma Aarti and Garbhagriha entry, traditional attire is required: an unstitched dhoti and sola (angavastram) for men and a saree for women. Modest traditional Indian clothing is recommended for general and Shighra Darshan."
+    },
+    {
+      question: "Can Rudrabhishek Pooja be arranged at Mahakaleshwar Kshetra in Ujjain?",
+      answer: "Yes. Verified Vedic Brahmins perform authentic Rudrabhishek, Laghu Rudra, and Mahamrityunjaya Jaap at authorized Shiva sanctums in Mahakaleshwar Kshetra and along Ramghat on the Kshipra River with Gotra Sankalp."
+    }
+  ],
+  "kal-bhairav-temple-ujjain": [
+    {
+      question: "What are the opening timings of Kal Bhairav Temple in Ujjain?",
+      answer: "Kal Bhairav Temple in Ujjain is typically open daily from 5:00 AM to 9:00 PM, with extra pilgrim queues on Ashtami, Sundays, and Tuesdays."
+    },
+    {
+      question: "Why is liquor (Madira) offered as prasad at Kal Bhairav Temple Ujjain?",
+      answer: "Kal Bhairav Ujjain follows an ancient Vamachara/Tantrik tradition where consecrated madira (from authorized stalls outside the temple) is offered symbolically in a saucer to the deity, while sweets, flowers, and coconut prasad are also widely offered."
+    },
+    {
+      question: "Which traditional poojas are associated with Kal Bhairav Temple Ujjain?",
+      answer: "Devotees commonly visit Kal Bhairav Temple during Ujjain Darshan for Kaal Bhairav Ashtakam prayers, Mirchi Havan at nearby Vikrant Bhairav, and protection from fear and obstacles."
+    },
+    {
+      question: "How far is Kal Bhairav Temple from Mahakaleshwar Jyotirlinga?",
+      answer: "Kal Bhairav Temple sits near the Kshipra River in Bhairavgarh, about 5 km (15-20 minutes by cab or auto) north of Shri Mahakaleshwar Temple."
+    }
+  ],
+  "mangalnath-temple-ujjain": [
+    {
+      question: "Why is Mangalnath Temple in Ujjain famous for Mangal Dosh Bhat Pooja?",
+      answer: "According to the Matsya Purana and Skanda Purana, Ujjain is revered as Mangal Janmasthali (the cosmic birthplace of planet Mars) situated near the Tropic of Cancer. Offering cool cooked white rice (Bhat) over the Shivling is traditionally performed here to pacify fiery Mars afflictions."
+    },
+    {
+      question: "What are the best days and timings for Bhat Pooja at Mangalnath Temple?",
+      answer: "Tuesdays (Mangalwar), Bhauma Pradosh, and Angarki Chaturthi are considered especially auspicious. Morning sankalp slots generally run between 7:00 AM and 12:30 PM."
+    },
+    {
+      question: "Can Bhat Pooja at Mangalnath be performed online if the devotee cannot travel?",
+      answer: "Yes. Through Aastha Sey Raasta Seva, devotees who cannot visit Ujjain in person can participate via live video Gotra Sankalp while qualified Vedic Pandits conduct the full ritual and dispatch Prasad."
+    },
+    {
+      question: "How far is Mangalnath Temple from Mahakaleshwar Temple?",
+      answer: "Mangalnath Temple overlooks the Kshipra River roughly 5 km north of Mahakaleshwar Temple, taking 15-20 minutes by private cab."
+    }
+  ],
+  "angareshwar-temple-ujjain": [
+    {
+      question: "What is the difference between Angareshwar Mahadev and Mangalnath Temple in Ujjain?",
+      answer: "Both Kshipra riverbank shrines are devoted to planet Mars (Mangal Dev). Mangalnath stands on the historic Tropic of Cancer hillock and is famed for classical Manglik Bhat Pooja, whereas Angareshwar Mahadev sits quietly on the Kshipra bank and is widely visited for both Mangal Bhat Pooja and Angarak Dosh (Mars-Rahu) pacification."
+    },
+    {
+      question: "When should devotees perform Angarak Dosh or Bhat Pooja at Angareshwar Temple?",
+      answer: "Tuesdays, auspicious Mars Nakshatras, and morning hours from 7:00 AM to 12:00 PM are traditionally preferred for calm riverbank Bhat Pooja and Angarak Shanti."
+    },
+    {
+      question: "What dress code and preparation are recommended for Angareshwar Temple rituals?",
+      answer: "Devotees are advised to bathe early, wear clean traditional attire (red, yellow, or white), avoid black outfits during Mars rituals, and observe light satvik food before morning Sankalp."
+    },
+    {
+      question: "How to reach Angareshwar Mahadev Temple in Ujjain?",
+      answer: "Angareshwar Temple is located near Siddhvat/Mangalnath road along the Kshipra River, approximately 6 km from Ujjain Junction railway station."
+    }
+  ]
+};
 
 // src/utils/whatsapp.ts
 var DEFAULT_WHATSAPP_NUMBER = "919516355155";
@@ -9519,14 +10113,23 @@ function normalizeWhatsAppNumber(raw) {
 var DEFAULT_BRAND_NAME = "Aastha Sey Raasta";
 var formatTitleWithBrand = (title, brand = DEFAULT_BRAND_NAME) => {
   if (!title) {
-    return `Official Pooja Services & Spiritual Tours Ujjain | ${brand}`;
+    return `Ujjain Pooja & Spiritual Tours | ${brand}`;
   }
-  const lowerTitle = title.toLowerCase();
+  const normalized = title.trim().replace(/\s+/g, " ");
+  const lowerTitle = normalized.toLowerCase();
   const lowerBrand = brand.toLowerCase();
   if (lowerTitle.includes(lowerBrand)) {
-    return title.trim().replace(/\s+/g, " ");
+    if (normalized.length <= 65) return normalized;
+    const sepMatch = normalized.match(/^(.+?)\s*[\-|—]\s*(Aastha Sey Raasta(?:\s+Seva)?)$/i);
+    if (sepMatch) {
+      const prefixMax = 65 - (sepMatch[2].length + 3);
+      if (prefixMax >= 15) {
+        return `${sepMatch[1].slice(0, prefixMax - 1).trim()}\u2026 | ${sepMatch[2]}`;
+      }
+    }
+    return normalized.slice(0, 62).trim() + "...";
   }
-  let cleanTitle = title.trim().replace(/[\s\-|:|—]+$/, "");
+  let cleanTitle = normalized.replace(/[\s\-|:|—]+$/, "");
   const maxTitleLen = 65 - (brand.length + 3);
   if (cleanTitle.length > maxTitleLen) {
     cleanTitle = cleanTitle.substring(0, maxTitleLen - 3).trim() + "...";
@@ -10858,43 +11461,51 @@ async function startServer() {
     "/blog/omkareshwar-jyotirlinga-yatra-guide": "/blog/ujjain-to-omkareshwar-tour-itinerary-guide"
   };
   function resolveCanonicalPath(rawPath) {
-    const cleanPath = rawPath.length > 1 && rawPath.endsWith("/") ? rawPath.slice(0, -1) : rawPath;
-    if (LEGACY_301_REDIRECTS[cleanPath]) {
-      return LEGACY_301_REDIRECTS[cleanPath];
+    const cleanRaw = rawPath.length > 1 && rawPath.endsWith("/") ? rawPath.slice(0, -1) : rawPath;
+    const isHi = cleanRaw === "/hi" || cleanRaw.startsWith("/hi/");
+    const innerPath = isHi ? cleanRaw === "/hi" ? "/" : cleanRaw.slice(3) : cleanRaw;
+    if (LEGACY_301_REDIRECTS[innerPath]) {
+      return isHi ? `/hi${LEGACY_301_REDIRECTS[innerPath]}` : LEGACY_301_REDIRECTS[innerPath];
     }
-    if (cleanPath.startsWith("/tour/")) {
-      return `/spiritual-tours/${cleanPath.replace("/tour/", "")}`;
+    if (innerPath.startsWith("/tour/")) {
+      const target = `/spiritual-tours/${innerPath.replace("/tour/", "")}`;
+      return isHi ? `/hi${target}` : target;
     }
-    if (cleanPath.startsWith("/tours/")) {
-      return `/spiritual-tours/${cleanPath.replace("/tours/", "")}`;
+    if (innerPath.startsWith("/tours/")) {
+      const target = `/spiritual-tours/${innerPath.replace("/tours/", "")}`;
+      return isHi ? `/hi${target}` : target;
     }
-    if (cleanPath.startsWith("/pooja-services/")) {
-      const inner = cleanPath.replace("/pooja-services/", "");
-      return resolveCanonicalPath(`/pooja/${inner}`);
+    if (innerPath.startsWith("/pooja-services/")) {
+      const inner = innerPath.replace("/pooja-services/", "");
+      const resolved = resolveCanonicalPath(`/pooja/${inner}`);
+      return isHi ? `/hi${resolved}` : resolved;
     }
-    if (cleanPath.startsWith("/poojas/")) {
-      const inner = cleanPath.replace("/poojas/", "");
-      return resolveCanonicalPath(`/pooja/${inner}`);
+    if (innerPath.startsWith("/poojas/")) {
+      const inner = innerPath.replace("/poojas/", "");
+      const resolved = resolveCanonicalPath(`/pooja/${inner}`);
+      return isHi ? `/hi${resolved}` : resolved;
     }
-    if (cleanPath.startsWith("/pooja/")) {
-      const slug = cleanPath.replace("/pooja/", "").trim();
+    if (innerPath.startsWith("/pooja/")) {
+      const slug = innerPath.replace("/pooja/", "").trim();
       const exactMatch = initialPoojas.find((p) => p.slug === slug);
       if (!exactMatch && slug) {
         const fuzzyMatch = initialPoojas.find(
           (p) => p.slug === `${slug}-ujjain` || p.slug === `${slug}-pooja-ujjain` || p.slug === `${slug}-shanti-ujjain` || p.slug === `${slug}-dosh-shanti-ujjain`
         );
         if (fuzzyMatch) {
-          return `/pooja/${fuzzyMatch.slug}`;
+          const target = `/pooja/${fuzzyMatch.slug}`;
+          return isHi ? `/hi${target}` : target;
         }
       }
-      return cleanPath;
+      return cleanRaw;
     }
-    const slugCandidate = cleanPath.replace(/^\//, "");
+    const slugCandidate = innerPath.replace(/^\//, "");
     const matchingPooja = initialPoojas.find((p) => p.slug === slugCandidate);
     if (matchingPooja) {
-      return `/pooja/${matchingPooja.slug}`;
+      const target = `/pooja/${matchingPooja.slug}`;
+      return isHi ? `/hi${target}` : target;
     }
-    return cleanPath;
+    return cleanRaw;
   }
   app.use((req, res, next) => {
     if (req.path.startsWith("/api/") || req.path.startsWith("/assets/") || req.path.startsWith("/src/assets/") || req.path.startsWith("/favicon") || req.path.endsWith(".ico") || req.path.endsWith(".png") || req.path.endsWith(".jpg") || req.path.endsWith(".jpeg") || req.path.endsWith(".webp") || req.path.endsWith(".svg") || req.path.endsWith(".js") || req.path.endsWith(".css") || req.path.endsWith(".xml") || req.path.endsWith(".txt")) {
@@ -13206,11 +13817,146 @@ async function startServer() {
   app.get("/api/admin/verify", requireAdminAuth, (req, res) => {
     return res.json({ success: true, message: "Session valid", user: req.adminUser });
   });
-  app.get("/sitemap.xml", (req, res) => {
+  let liveCatalogCache = {
+    data: {
+      poojas: initialPoojas.filter((p) => p.isPublished),
+      tours: initialTours.filter((t) => t.isPublished),
+      destinations: initialDestinations.filter((d) => d.isPublished),
+      blogs: initialBlogPosts.filter((b) => b.isPublished),
+      faqs: initialFAQs.filter((f) => f.isPublished),
+      testimonials: initialTestimonials.filter((t) => t.isPublished !== false)
+    },
+    lastFetched: 0
+  };
+  const CATALOG_CACHE_TTL_MS = 6e4;
+  async function getLiveCatalog() {
+    const now = Date.now();
+    if (now - liveCatalogCache.lastFetched < CATALOG_CACHE_TTL_MS) {
+      return liveCatalogCache.data;
+    }
+    const baseCatalog = {
+      poojas: initialPoojas.filter((p) => p.isPublished),
+      tours: initialTours.filter((t) => t.isPublished),
+      destinations: initialDestinations.filter((d) => d.isPublished),
+      blogs: initialBlogPosts.filter((b) => b.isPublished),
+      faqs: initialFAQs.filter((f) => f.isPublished),
+      testimonials: initialTestimonials.filter((t) => t.isPublished !== false)
+    };
+    if (!isDbConnected()) {
+      liveCatalogCache = { data: baseCatalog, lastFetched: now };
+      return baseCatalog;
+    }
+    try {
+      const [pRows, tRows, dRows, bRows, fRows, revRows] = await Promise.all([
+        query("SELECT * FROM poojas WHERE is_published = 1 ORDER BY sort_order ASC, created_at DESC").catch(() => []),
+        query("SELECT * FROM tours WHERE is_published = 1 ORDER BY sort_order ASC, created_at DESC").catch(() => []),
+        query("SELECT * FROM destinations WHERE is_published = 1 ORDER BY created_at DESC").catch(() => []),
+        query("SELECT * FROM blog_posts WHERE is_published = 1 ORDER BY created_at DESC").catch(() => []),
+        query("SELECT * FROM faqs WHERE is_published = 1").catch(() => []),
+        query("SELECT * FROM testimonials WHERE is_published = 1 ORDER BY created_at DESC").catch(() => [])
+      ]);
+      const mergeWithSeeds = (dbItems, seeds) => {
+        if (!dbItems || dbItems.length === 0) return seeds;
+        const missingSeeds = seeds.filter(
+          (s) => !dbItems.some((d) => s.id && d.id === s.id || s.slug && d.slug === s.slug)
+        );
+        return [...dbItems, ...missingSeeds];
+      };
+      const formattedPoojas = Array.isArray(pRows) && pRows.length > 0 ? pRows.map(formatPoojaRow) : [];
+      const formattedTours = Array.isArray(tRows) && tRows.length > 0 ? tRows.map(formatTourRow) : [];
+      const formattedDests = Array.isArray(dRows) && dRows.length > 0 ? dRows.map((d) => ({
+        id: d.id,
+        name: d.title || d.name,
+        hindiName: d.hindi_title || d.hindiName,
+        slug: d.slug,
+        shortDescription: d.description ? String(d.description).substring(0, 160) : "",
+        hindiShortDescription: d.hindi_description ? String(d.hindi_description).substring(0, 160) : "",
+        description: d.description || "",
+        hindiDescription: d.hindi_description || "",
+        heroImage: d.image || "/assets/images/header_bg_spiritual_1786196057015.jpg",
+        placesToVisit: d.key_attractions_json ? JSON.parse(d.key_attractions_json) : [],
+        hindiPlacesToVisit: d.hindi_key_attractions_json ? JSON.parse(d.hindi_key_attractions_json) : [],
+        temples: d.nearby_temples_json ? JSON.parse(d.nearby_temples_json) : [],
+        travelInformation: d.distance_from_center || "",
+        hindiTravelInformation: d.hindi_distance_from_center || "",
+        isFeatured: true,
+        isPublished: Boolean(d.is_published),
+        seoTitle: d.meta_title,
+        metaDescription: d.meta_description,
+        createdAt: d.created_at ? new Date(d.created_at).toISOString() : "2026-08-01T10:00:00Z",
+        updatedAt: d.updated_at ? new Date(d.updated_at).toISOString() : "2026-08-01T10:00:00Z"
+      })) : [];
+      const formattedBlogs = Array.isArray(bRows) && bRows.length > 0 ? bRows.map((b) => ({
+        id: b.id,
+        title: b.title,
+        hindiTitle: b.hindi_title,
+        slug: b.slug,
+        author: b.author || "Team Aastha Sey Raasta Seva",
+        category: b.category || "Pooja Guides",
+        hindiCategory: b.hindi_category,
+        featuredImage: b.image,
+        featuredImageAlt: b.title,
+        excerpt: b.excerpt || "",
+        hindiExcerpt: b.hindi_excerpt,
+        content: b.content || "",
+        hindiContent: b.hindi_content,
+        tags: b.tags_json ? JSON.parse(b.tags_json) : [],
+        isFeatured: false,
+        isPublished: Boolean(b.is_published),
+        publishedAt: b.created_at ? new Date(b.created_at).toISOString() : void 0,
+        updatedAt: b.updated_at ? new Date(b.updated_at).toISOString() : void 0,
+        seoTitle: b.meta_title,
+        metaDescription: b.meta_description
+      })) : [];
+      const formattedFaqs = Array.isArray(fRows) && fRows.length > 0 ? fRows.map((f) => ({
+        id: f.id,
+        question: f.question,
+        hindiQuestion: f.hindi_question,
+        answer: f.answer,
+        hindiAnswer: f.hindi_answer,
+        category: f.category,
+        isPublished: Boolean(f.is_published)
+      })) : [];
+      const formattedTestimonials = Array.isArray(revRows) && revRows.length > 0 ? revRows.map((r) => ({
+        id: r.id,
+        name: r.name || r.devotee_name || "Devotee",
+        location: r.location || r.city || "India",
+        city: r.city || r.location || "India",
+        serviceName: r.service_name || "Ujjain Pooja",
+        rating: Number(r.rating || 5),
+        testimonial: r.testimonial || r.comment || r.review || "",
+        comment: r.comment || r.testimonial || r.review || "",
+        isFeatured: Boolean(r.is_featured),
+        isPublished: Boolean(r.is_published),
+        createdAt: r.created_at ? new Date(r.created_at).toISOString() : (/* @__PURE__ */ new Date()).toISOString()
+      })) : [];
+      const merged = {
+        poojas: mergeWithSeeds(formattedPoojas, baseCatalog.poojas),
+        tours: mergeWithSeeds(formattedTours, baseCatalog.tours),
+        destinations: mergeWithSeeds(formattedDests, baseCatalog.destinations),
+        blogs: mergeWithSeeds(formattedBlogs, baseCatalog.blogs),
+        faqs: formattedFaqs.length > 0 ? formattedFaqs : baseCatalog.faqs,
+        testimonials: formattedTestimonials.length > 0 ? formattedTestimonials : baseCatalog.testimonials
+      };
+      liveCatalogCache = { data: merged, lastFetched: now };
+      return merged;
+    } catch (err) {
+      console.warn("[SSR CATALOG SYNC] Using static seed fallback:", err);
+      liveCatalogCache = { data: baseCatalog, lastFetched: now };
+      return baseCatalog;
+    }
+  }
+  app.get("/sitemap.xml", async (req, res) => {
     const protocol = req.headers["x-forwarded-proto"] || req.protocol || "https";
     const host = req.get("host") || "aasthasaysrasta.com";
     const dynamicBase = host.includes("localhost") ? `${protocol}://${host}` : "https://aasthasaysrasta.com";
-    const xml = generateSitemapXml(dynamicBase);
+    const catalog = await getLiveCatalog();
+    const xml = generateSitemapXml(dynamicBase, {
+      poojas: catalog.poojas,
+      tours: catalog.tours,
+      destinations: catalog.destinations,
+      blogs: catalog.blogs
+    });
     res.header("Content-Type", "application/xml; charset=utf-8");
     res.send(xml);
   });
@@ -13224,6 +13970,30 @@ Disallow: /admin
 Disallow: /dashboard
 Disallow: /api/
 Disallow: /saved-items
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
 
 Sitemap: ${baseUrl}/sitemap.xml
 `;
@@ -13271,30 +14041,62 @@ Sitemap: ${baseUrl}/sitemap.xml
     }
     return JSON.stringify({ "@context": "https://schema.org", "@graph": cleanGraphItems });
   }
-  function getRouteMetadata(reqPath) {
-    const cleanPath = reqPath.length > 1 && reqPath.endsWith("/") ? reqPath.slice(0, -1) : reqPath;
+  function getRouteMetadata(reqPath, catalog) {
+    const rawClean = reqPath.length > 1 && reqPath.endsWith("/") ? reqPath.slice(0, -1) : reqPath;
+    const isHi = rawClean === "/hi" || rawClean.startsWith("/hi/");
+    const lang = isHi ? "hi" : "en";
+    const cleanPath = isHi ? rawClean === "/hi" ? "/" : rawClean.slice(3) : rawClean || "/";
     const BASE = "https://aasthasaysrasta.com";
-    if (cleanPath === "" || cleanPath === "/") {
-      const faqSchema = buildFAQSchema(initialFAQs.slice(0, 8).map((f) => ({ question: f.question, answer: f.answer })));
-      const featuredPoojasHtml = initialPoojas.filter((p) => p.isPublished && p.isFeatured).slice(0, 8).map((p) => `<li><a href="/pooja/${escapeHtml(p.slug)}">${escapeHtml(p.name)}</a></li>`).join("");
-      const featuredToursHtml = initialTours.filter((t) => t.isPublished).slice(0, 6).map((t) => `<li><a href="/spiritual-tours/${escapeHtml(t.slug)}">${escapeHtml(t.name)}</a></li>`).join("");
+    const lp = (p) => isHi ? p === "/" ? "/hi" : `/hi${p}` : p;
+    const makeBilingualUrls = (enPath) => {
+      const normalizedEn = enPath === "" ? "/" : enPath;
+      const enUrl = `${BASE}${normalizedEn}`;
+      const hiUrl = `${BASE}${normalizedEn === "/" ? "/hi" : `/hi${normalizedEn}`}`;
       return {
-        title: "Ujjain Darshan, Pooja & Journeys | Aastha Sey Raasta Seva",
-        description: "Book Ujjain Darshan, Vedic Pooja, Rudrabhishek, Bhat Pooja, Kaal Sarp Dosh Shanti & Omkareshwar tours with Aastha Sey Raasta Seva. Trusted Ujjain guidance.",
+        enUrl,
+        hiUrl,
+        canonicalUrl: isHi ? hiUrl : enUrl
+      };
+    };
+    const poojasList = catalog.poojas.length > 0 ? catalog.poojas : initialPoojas.filter((p) => p.isPublished);
+    const toursList = catalog.tours.length > 0 ? catalog.tours : initialTours.filter((t) => t.isPublished);
+    const destList = catalog.destinations.length > 0 ? catalog.destinations : initialDestinations.filter((d) => d.isPublished);
+    const blogList = catalog.blogs.length > 0 ? catalog.blogs : initialBlogPosts.filter((b) => b.isPublished);
+    const faqSource = catalog.faqs.length > 0 ? catalog.faqs : initialFAQs;
+    const testimonialsList = catalog.testimonials.length > 0 ? catalog.testimonials : initialTestimonials;
+    const stripMd = (s) => String(s || "").replace(/\*\*/g, "").replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1");
+    if (cleanPath === "/" || cleanPath === "") {
+      const homeFaqs = faqSource.slice(0, 8).map((f) => ({
+        question: isHi && f.hindiQuestion ? f.hindiQuestion : f.question,
+        answer: isHi && f.hindiAnswer ? f.hindiAnswer : f.answer
+      }));
+      const faqSchema = buildFAQSchema(homeFaqs);
+      const featuredPoojasHtml = poojasList.filter((p) => p.isFeatured).slice(0, 8).map((p) => `<li><a href="${lp(`/pooja/${escapeHtml(p.slug)}`)}">${escapeHtml(isHi && p.hindiName ? p.hindiName : p.name)}</a></li>`).join("");
+      const featuredToursHtml = toursList.slice(0, 6).map((t) => `<li><a href="${lp(`/spiritual-tours/${escapeHtml(t.slug)}`)}">${escapeHtml(isHi && t.hindiName ? t.hindiName : t.name)}</a></li>`).join("");
+      const destLinksHtml = destList.slice(0, 8).map((d) => `<li><a href="${lp(`/destinations/${escapeHtml(d.slug)}`)}">${escapeHtml(isHi && d.hindiName ? d.hindiName : d.name)}</a></li>`).join("");
+      const homeFaqsHtml = homeFaqs.map((f) => `<h3>${escapeHtml(f.question)}</h3><p>${escapeHtml(f.answer)}</p>`).join("");
+      const urls = makeBilingualUrls("/");
+      const title = isHi ? "\u0909\u091C\u094D\u091C\u0948\u0928 \u0926\u0930\u094D\u0936\u0928, \u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u090F\u0935\u0902 \u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E | \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E" : "Ujjain Darshan, Pooja & Journeys | Aastha Sey Raasta Seva";
+      const description = isHi ? "\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u092E\u0939\u093E\u0915\u093E\u0932\u0947\u0936\u094D\u0935\u0930 \u0930\u0941\u0926\u094D\u0930\u093E\u092D\u093F\u0937\u0947\u0915, \u092E\u0902\u0917\u0932\u0928\u093E\u0925 \u092D\u093E\u0924 \u092A\u0942\u091C\u093E, \u0915\u093E\u0932\u0938\u0930\u094D\u092A \u0926\u094B\u0937 \u0936\u093E\u0902\u0924\u093F, \u092A\u093F\u0924\u0943 \u0924\u0930\u094D\u092A\u0923 \u0935 \u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E \u0938\u0947\u0935\u093E (78 \u092E\u0923\u093F\u092A\u093E\u0930\u094D\u0915 \u0935\u0947, \u0909\u091C\u094D\u091C\u0948\u0928) \u0915\u0947 \u0938\u093E\u0925 \u092C\u0941\u0915 \u0915\u0930\u0947\u0902\u0964" : "Book Ujjain Darshan, Vedic Pooja, Rudrabhishek, Bhat Pooja, Kaal Sarp Dosh Shanti & Omkareshwar tours with Aastha Sey Raasta Seva. Trusted Ujjain guidance.";
+      return {
+        title,
+        description,
         keywords: "Ujjain Darshan, Ujjain Pooja Booking, Puja Services in Ujjain, Mahakaleshwar Rudrabhishek, Kaal Sarp Dosh Pooja Ujjain, Mangalnath Bhat Pooja, Baglamukhi Havan Nalkheda, Ujjain Spiritual Journeys, 84 Mahadev Yatra, Aastha Sey Raasta Seva",
-        canonicalUrl: `${BASE}/`,
+        lang,
+        ...urls,
         ogImage: `${BASE}/assets/images/header_bg_spiritual_1786196057015.jpg`,
         isKnownRoute: true,
         jsonLdString: buildServerGraph([faqSchema]),
-        ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><p>Begin Your Journey of Faith</p><h1>Ujjain Pooja, Darshan &amp; Spiritual Journeys \u2014 Aastha Sey Raasta Seva</h1><p>Book Ujjain Darshan, authentic Vedic Pooja, Mahakaleshwar Rudrabhishek, Mangalnath &amp; Angareshwar Bhat Pooja, Kaal Sarp Dosh Shanti, Baglamukhi Havan &amp; spiritual pilgrimage tours across Ujjain, Omkareshwar, and India.</p><section><h2>Popular Ujjain Pooja Services</h2><ul>${featuredPoojasHtml}</ul></section><section><h2>Spiritual Tours &amp; Darshan Packages</h2><ul>${featuredToursHtml}</ul></section><nav><a href="/pooja-services">Pooja Services</a> | <a href="/spiritual-tours">Spiritual Tours</a> | <a href="/destinations">Destinations</a> | <a href="/blog">Spiritual Blog</a> | <a href="/faq">FAQ</a> | <a href="/site-map">Site Map</a> | <a href="/contact">Contact</a></nav></main>`
+        ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><p>${isHi ? "\u0906\u0938\u094D\u0925\u093E \u0915\u0940 \u092A\u093E\u0935\u0928 \u092F\u093E\u0924\u094D\u0930\u093E \u092A\u094D\u0930\u093E\u0930\u0902\u092D \u0915\u0930\u0947\u0902" : "Begin Your Journey of Faith"}</p><h1>${isHi ? "\u0909\u091C\u094D\u091C\u0948\u0928 \u092A\u0942\u091C\u093E, \u0926\u0930\u094D\u0936\u0928 \u090F\u0935\u0902 \u0906\u0927\u094D\u092F\u093E\u0924\u094D\u092E\u093F\u0915 \u092F\u093E\u0924\u094D\u0930\u093E \u2014 \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E \u0938\u0947\u0935\u093E" : "Ujjain Pooja, Darshan &amp; Spiritual Journeys \u2014 Aastha Sey Raasta Seva"}</h1><p>${escapeHtml(description)}</p><section><h2>${isHi ? "\u092A\u094D\u0930\u092E\u0941\u0916 \u0909\u091C\u094D\u091C\u0948\u0928 \u092A\u0942\u091C\u093E \u0938\u0947\u0935\u093E\u090F\u0902" : "Popular Ujjain Pooja Services"}</h2><ul>${featuredPoojasHtml}</ul></section><section><h2>${isHi ? "\u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E \u090F\u0935\u0902 \u0926\u0930\u094D\u0936\u0928 \u092A\u0948\u0915\u0947\u091C" : "Spiritual Tours &amp; Darshan Packages"}</h2><ul>${featuredToursHtml}</ul></section><section><h2>${isHi ? "\u092A\u094D\u0930\u092E\u0941\u0916 \u092E\u0902\u0926\u093F\u0930 \u090F\u0935\u0902 \u0924\u0940\u0930\u094D\u0925 \u092E\u093E\u0930\u094D\u0917\u0926\u0930\u094D\u0936\u093F\u0915\u093E" : "Ujjain Temples &amp; Destination Guides"}</h2><ul>${destLinksHtml}</ul></section><section><h2>${isHi ? "\u0905\u0915\u094D\u0938\u0930 \u092A\u0942\u091B\u0947 \u091C\u093E\u0928\u0947 \u0935\u093E\u0932\u0947 \u092A\u094D\u0930\u0936\u094D\u0928" : "Frequently Asked Questions"}</h2>${homeFaqsHtml}</section><nav><a href="${lp("/pooja-services")}">${isHi ? "\u092A\u0942\u091C\u093E \u0938\u0947\u0935\u093E\u090F\u0902" : "Pooja Services"}</a> | <a href="${lp("/spiritual-tours")}">${isHi ? "\u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E\u090F\u0902" : "Spiritual Tours"}</a> | <a href="${lp("/destinations")}">${isHi ? "\u0924\u0940\u0930\u094D\u0925 \u0938\u094D\u0925\u0932" : "Destinations"}</a> | <a href="${lp("/blog")}">${isHi ? "\u0906\u0927\u094D\u092F\u093E\u0924\u094D\u092E\u093F\u0915 \u092C\u094D\u0932\u0949\u0917" : "Spiritual Blog"}</a> | <a href="${lp("/about-us")}">${isHi ? "\u0939\u092E\u093E\u0930\u0947 \u092C\u093E\u0930\u0947 \u092E\u0947\u0902" : "About Us"}</a> | <a href="${lp("/how-it-works")}">${isHi ? "\u092C\u0941\u0915\u093F\u0902\u0917 \u092A\u094D\u0930\u0915\u094D\u0930\u093F\u092F\u093E" : "How It Works"}</a> | <a href="${lp("/testimonials")}">${isHi ? "\u0936\u094D\u0930\u0926\u094D\u0927\u093E\u0932\u0941 \u0905\u0928\u0941\u092D\u0935" : "Testimonials"}</a> | <a href="${lp("/gallery")}">${isHi ? "\u092B\u094B\u091F\u094B \u0917\u0948\u0932\u0930\u0940" : "Gallery"}</a> | <a href="${lp("/faq")}">${isHi ? "\u092A\u094D\u0930\u0936\u094D\u0928\u094B\u0924\u094D\u0924\u0930\u0940" : "FAQ"}</a> | <a href="${lp("/site-map")}">${isHi ? "\u0938\u093E\u0907\u091F \u092E\u0948\u092A" : "Site Map"}</a> | <a href="${lp("/contact")}">${isHi ? "\u0938\u0902\u092A\u0930\u094D\u0915 \u0915\u0930\u0947\u0902" : "Contact"}</a> | <a href="${lp("/privacy-policy")}">${isHi ? "\u0917\u094B\u092A\u0928\u0940\u092F\u0924\u093E \u0928\u0940\u0924\u093F" : "Privacy Policy"}</a> | <a href="${lp("/terms-and-conditions")}">${isHi ? "\u0928\u093F\u092F\u092E \u090F\u0935\u0902 \u0936\u0930\u094D\u0924\u0947\u0902" : "Terms"}</a> | <a href="${lp("/disclaimer")}">${isHi ? "\u0905\u0938\u094D\u0935\u0940\u0915\u0930\u0923" : "Disclaimer"}</a> | <a href="${lp("/refund-cancellation-policy")}">${isHi ? "\u0930\u093F\u092B\u0902\u0921 \u0928\u0940\u0924\u093F" : "Refund Policy"}</a></nav></main>`
       };
     }
     if (cleanPath.startsWith("/pooja/")) {
       const slug = cleanPath.replace("/pooja/", "").trim();
-      const pooja = initialPoojas.find((p) => p.slug === slug);
+      const pooja = poojasList.find((p) => p.slug === slug);
       if (pooja) {
-        const title = generatePoojaTitle(pooja);
-        const description = pooja.metaDescription || pooja.shortDescription;
+        const displayName = isHi && pooja.hindiName ? pooja.hindiName : pooja.name;
+        const title = isHi ? formatTitleWithBrand(`${pooja.hindiName || pooja.name}`, "\u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E") : generatePoojaTitle(pooja);
+        const description = (isHi && pooja.hindiShortDescription ? pooja.hindiShortDescription : pooja.metaDescription || pooja.shortDescription || "").slice(0, 160);
         const poojaImg = pooja.ogImage || pooja.featuredImage;
         const img = poojaImg?.startsWith("http") ? poojaImg : `${BASE}${poojaImg || "/assets/images/header_bg_spiritual_1786196057015.jpg"}`;
         const keywords = dedupeKeywords([
@@ -13307,37 +14109,62 @@ Sitemap: ${baseUrl}/sitemap.xml
         ]);
         const poojaSchema = buildPoojaServiceSchema(pooja, initialSiteSettings);
         const breadcrumbSchema = buildBreadcrumbSchema([
-          { name: "Home", url: "/" },
-          { name: "Pooja Services", url: "/pooja-services" },
-          { name: pooja.name, url: `/pooja/${pooja.slug}` }
+          { name: isHi ? "\u092E\u0941\u0916\u094D\u092F \u092A\u0943\u0937\u094D\u0920" : "Home", url: lp("/") },
+          { name: isHi ? "\u092A\u0942\u091C\u093E \u0938\u0947\u0935\u093E\u090F\u0902" : "Pooja Services", url: lp("/pooja-services") },
+          { name: displayName, url: lp(`/pooja/${pooja.slug}`) }
         ]);
-        const faqList = (pooja.faqs && pooja.faqs.length > 0 ? pooja.faqs : initialFAQs.slice(0, 5)).map((f) => ({
-          question: f.question,
-          answer: f.answer
+        const rawFaqList = Array.isArray(pooja.faqs) && pooja.faqs.length > 0 ? pooja.faqs : Array.isArray(pooja.aeoQuestions) && pooja.aeoQuestions.length > 0 ? pooja.aeoQuestions : faqSource.slice(0, 5);
+        const faqList = rawFaqList.map((f) => ({
+          question: isHi && f.hindiQuestion ? f.hindiQuestion : f.question,
+          answer: isHi && f.hindiAnswer ? f.hindiAnswer : stripMd(f.answer)
         }));
         const faqSchema = buildFAQSchema(faqList);
-        const howToSchema = buildHowToSchema(pooja);
-        const ssrH1 = pooja.h1 || pooja.name;
-        const ssrSummary = pooja.quickAnswer || pooja.shortDescription || description;
-        const ssrLinks = (pooja.internalLinks || []).map((l) => `<a href="${escapeHtml(l.link)}">${escapeHtml(l.anchor)}</a>`).join(" | ");
+        const stepsList = isHi && pooja.hindiProcedureSteps?.length ? pooja.hindiProcedureSteps : getPoojaProcedureSteps(pooja);
+        const howToSchema = buildHowToSchema({
+          ...pooja,
+          procedureSteps: stepsList
+        });
+        const ssrH1 = isHi && pooja.hindiName ? pooja.hindiName : pooja.h1 || pooja.name;
+        const ssrSummary = isHi && pooja.hindiShortDescription ? pooja.hindiShortDescription : pooja.quickAnswer || pooja.shortDescription || description;
+        const offersList = isHi && pooja.hindiWhatWeOffer?.length ? pooja.hindiWhatWeOffer : pooja.whatWeOffer || [];
+        const benefitsList = isHi && pooja.hindiBenefits?.length ? pooja.hindiBenefits : pooja.benefits || [];
+        const prepList = isHi && pooja.hindiPreparation?.length ? pooja.hindiPreparation : pooja.preparation || [];
+        const venueText = isHi && pooja.hindiTempleName ? pooja.hindiTempleName : pooja.templeName || "Ujjain Sacred Sanctums";
+        const cityText = isHi && pooja.hindiCity ? pooja.hindiCity : pooja.city || "Ujjain";
+        const durationText = isHi && pooja.hindiDuration ? pooja.hindiDuration : pooja.duration || "As per Vedic Vidhi";
+        const ssrOffersHtml = offersList.map((o) => `<li>${escapeHtml(o)}</li>`).join("");
+        const ssrBenefitsHtml = benefitsList.map((b) => `<li>${escapeHtml(b)}</li>`).join("");
+        const ssrPrepHtml = prepList.map((pr) => `<li>${escapeHtml(pr)}</li>`).join("");
+        const ssrStepsHtml = stepsList.map((st) => `<li>${escapeHtml(st)}</li>`).join("");
+        const ssrFaqHtml = faqList.map((f) => `<h3>${escapeHtml(f.question)}</h3><p>${escapeHtml(f.answer)}</p>`).join("");
+        const contextLinks = [
+          ...(pooja.internalLinks || []).map((l) => `<a href="${lp(escapeHtml(l.link))}">${escapeHtml(l.anchor)}</a>`),
+          `<a href="${lp("/destinations/ujjain")}">${isHi ? "\u0909\u091C\u094D\u091C\u0948\u0928 \u0924\u0940\u0930\u094D\u0925 \u092E\u093E\u0930\u094D\u0917\u0926\u0930\u094D\u0936\u093F\u0915\u093E" : "Ujjain Temple Guide"}</a>`,
+          `<a href="${lp("/spiritual-tours/ujjain-spiritual-tour")}">${isHi ? "\u0909\u091C\u094D\u091C\u0948\u0928 \u0926\u0930\u094D\u0936\u0928 \u092F\u093E\u0924\u094D\u0930\u093E" : "Ujjain Spiritual Tour"}</a>`,
+          `<a href="${lp("/pooja-services")}">${isHi ? "\u0938\u092D\u0940 \u092A\u0942\u091C\u093E \u0938\u0947\u0935\u093E\u090F\u0902" : "All Pooja Services"}</a>`,
+          `<a href="${lp("/how-it-works")}">${isHi ? "\u092C\u0941\u0915\u093F\u0902\u0917 \u092A\u094D\u0930\u0915\u094D\u0930\u093F\u092F\u093E" : "How Booking Works"}</a>`
+        ];
+        const urls = makeBilingualUrls(`/pooja/${pooja.slug}`);
         return {
           title,
           description,
           keywords,
-          canonicalUrl: normalizeCanonicalUrl(pooja.canonicalUrl, `/pooja/${pooja.slug}`),
+          lang,
+          ...urls,
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([poojaSchema, breadcrumbSchema, faqSchema, howToSchema]),
-          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(ssrH1)}</h1><p>${escapeHtml(ssrSummary)}</p><p><strong>Temple / Venue:</strong> ${escapeHtml(pooja.templeName || "Ujjain")}, ${escapeHtml(pooja.city || "Ujjain")}</p><p><strong>Arranged By:</strong> Aastha Sey Raasta Seva (78 Manipark Way, Ujjain | +91 9111099799)</p>${ssrLinks ? `<nav>${ssrLinks}</nav>` : ""}</main>`
+          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(ssrH1)}</h1><p>${escapeHtml(ssrSummary)}</p><section><h2>${isHi ? "\u092E\u0941\u0916\u094D\u092F \u0935\u093F\u0935\u0930\u0923 \u0924\u093E\u0932\u093F\u0915\u093E" : "Quick Ritual Summary"}</h2><table><tbody><tr><th>${isHi ? "\u092E\u0902\u0926\u093F\u0930 / \u0938\u094D\u0925\u093E\u0928" : "Temple / Venue"}</th><td>${escapeHtml(venueText)}, ${escapeHtml(cityText)}</td></tr><tr><th>${isHi ? "\u0905\u0928\u0941\u092E\u093E\u0928\u093F\u0924 \u0938\u092E\u092F" : "Duration"}</th><td>${escapeHtml(durationText)}</td></tr><tr><th>${isHi ? "\u0938\u0939\u092D\u093E\u0917\u093F\u0924\u093E" : "Participation Mode"}</th><td>${isHi ? "\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u092A\u094D\u0930\u0924\u094D\u092F\u0915\u094D\u0937 \u090F\u0935\u0902 \u0911\u0928\u0932\u093E\u0907\u0928 \u0935\u0940\u0921\u093F\u092F\u094B \u0938\u0902\u0915\u0932\u094D\u092A" : "In-Person in Ujjain &amp; Live Video Sankalp"}</td></tr><tr><th>${isHi ? "\u0906\u092F\u094B\u091C\u0915" : "Arranged By"}</th><td>Aastha Sey Raasta Seva (78 Manipark Way, Ujjain | +91 9111099799)</td></tr></tbody></table></section>${ssrOffersHtml ? `<section><h2>${isHi ? "\u092A\u0942\u091C\u093E \u0938\u093E\u092E\u0917\u094D\u0930\u0940 \u090F\u0935\u0902 \u0935\u094D\u092F\u0935\u0938\u094D\u0925\u093E" : "What Is Included"}</h2><ul>${ssrOffersHtml}</ul></section>` : ""}${ssrStepsHtml ? `<section><h2>${isHi ? "\u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u0935\u093F\u0927\u093F \u091A\u0930\u0923" : "Step-by-Step Vedic Procedure"}</h2><ol>${ssrStepsHtml}</ol></section>` : ""}${ssrBenefitsHtml ? `<section><h2>${isHi ? "\u092A\u093E\u0930\u0902\u092A\u0930\u093F\u0915 \u0906\u0927\u094D\u092F\u093E\u0924\u094D\u092E\u093F\u0915 \u0932\u093E\u092D" : "Traditional &amp; Scriptural Benefits"}</h2><ul>${ssrBenefitsHtml}</ul></section>` : ""}${ssrPrepHtml ? `<section><h2>${isHi ? "\u092D\u0915\u094D\u0924\u094B\u0902 \u0939\u0947\u0924\u0941 \u0924\u0948\u092F\u093E\u0930\u0940" : "Preparation for Devotees"}</h2><ul>${ssrPrepHtml}</ul></section>` : ""}${ssrFaqHtml ? `<section><h2>${isHi ? "\u0905\u0915\u094D\u0938\u0930 \u092A\u0942\u091B\u0947 \u091C\u093E\u0928\u0947 \u0935\u093E\u0932\u0947 \u092A\u094D\u0930\u0936\u094D\u0928" : "Frequently Asked Questions"}</h2>${ssrFaqHtml}</section>` : ""}<nav>${Array.from(new Set(contextLinks)).join(" | ")}</nav></main>`
         };
       }
     }
     if (cleanPath.startsWith("/spiritual-tours/")) {
       const slug = cleanPath.replace("/spiritual-tours/", "").trim();
-      const tour = initialTours.find((t) => t.slug === slug);
+      const tour = toursList.find((t) => t.slug === slug);
       if (tour) {
-        const title = generateTourTitle(tour);
-        const description = tour.metaDescription || tour.shortDescription;
+        const displayName = isHi && tour.hindiName ? tour.hindiName : tour.name;
+        const title = isHi ? formatTitleWithBrand(displayName, "\u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E") : generateTourTitle(tour);
+        const description = (isHi && tour.hindiShortDescription ? tour.hindiShortDescription : tour.metaDescription || tour.shortDescription || "").slice(0, 160);
         const img = tour.featuredImage?.startsWith("http") ? tour.featuredImage : `${BASE}${tour.featuredImage || "/assets/images/tour_ujjain_omkareshwar_1786196108956.jpg"}`;
         const keywords = dedupeKeywords([
           tour.focusKeyword,
@@ -13347,74 +14174,113 @@ Sitemap: ${baseUrl}/sitemap.xml
         ]);
         const tourSchema = buildTourSchema(tour);
         const breadcrumbSchema = buildBreadcrumbSchema([
-          { name: "Home", url: "/" },
-          { name: "Spiritual Tours", url: "/spiritual-tours" },
-          { name: tour.name, url: `/spiritual-tours/${tour.slug}` }
+          { name: isHi ? "\u092E\u0941\u0916\u094D\u092F \u092A\u0943\u0937\u094D\u0920" : "Home", url: lp("/") },
+          { name: isHi ? "\u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E\u090F\u0902" : "Spiritual Tours", url: lp("/spiritual-tours") },
+          { name: displayName, url: lp(`/spiritual-tours/${tour.slug}`) }
         ]);
+        const tourFaqs = (tour.faqs && tour.faqs.length > 0 ? tour.faqs : [
+          {
+            question: `How long is ${tour.name}?`,
+            answer: `The ${tour.name} spans ${tour.duration || "multiple days"} starting from ${tour.startingPoint || "Ujjain"}.`
+          },
+          {
+            question: `What places are covered in ${tour.name}?`,
+            answer: `Key stops include ${(tour.placesCovered || tour.destinations || []).slice(0, 6).join(", ")}.`
+          }
+        ]).map((f) => ({ question: f.question, answer: stripMd(f.answer) }));
+        const faqSchema = buildFAQSchema(tourFaqs);
+        const itineraryHtml = (isHi && tour.hindiItinerary?.length ? tour.hindiItinerary : tour.itinerary || []).map((d) => `<li><strong>Day ${escapeHtml(String(d.dayNumber || ""))}: ${escapeHtml(d.title)}</strong> \u2014 ${escapeHtml(d.description)}</li>`).join("");
+        const placesHtml = (isHi && tour.hindiPlacesCovered?.length ? tour.hindiPlacesCovered : tour.placesCovered || []).map((p) => `<li>${escapeHtml(p)}</li>`).join("");
+        const inclHtml = (isHi && tour.hindiIncluded?.length ? tour.hindiIncluded : tour.included || tour.whatWeOffer || []).map((i) => `<li>${escapeHtml(i)}</li>`).join("");
+        const tourFaqHtml = tourFaqs.map((f) => `<h3>${escapeHtml(f.question)}</h3><p>${escapeHtml(f.answer)}</p>`).join("");
+        const summaryText = isHi && tour.hindiDescription ? stripMd(String(tour.hindiDescription).split("\n\n")[0]) : tour.quickAnswer || description;
+        const urls = makeBilingualUrls(`/spiritual-tours/${tour.slug}`);
         return {
           title,
           description,
           keywords,
-          canonicalUrl: normalizeCanonicalUrl(tour.canonicalUrl, `/spiritual-tours/${tour.slug}`),
+          lang,
+          ...urls,
           ogImage: img,
           isKnownRoute: true,
-          jsonLdString: buildServerGraph([tourSchema, breadcrumbSchema]),
-          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(tour.name)}</h1><p>${escapeHtml(description)}</p><p><strong>Duration:</strong> ${escapeHtml(tour.duration || "")} | <strong>Starting Point:</strong> ${escapeHtml(tour.startingPoint || "Ujjain")}</p></main>`
+          jsonLdString: buildServerGraph([tourSchema, breadcrumbSchema, faqSchema]),
+          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(displayName)}</h1><p>${escapeHtml(summaryText)}</p><p><strong>${isHi ? "\u0905\u0935\u0927\u093F" : "Duration"}:</strong> ${escapeHtml(isHi && tour.hindiDuration ? tour.hindiDuration : tour.duration || "")} | <strong>${isHi ? "\u092A\u094D\u0930\u0938\u094D\u0925\u093E\u0928" : "Starting Point"}:</strong> ${escapeHtml(isHi && tour.hindiStartingPoint ? tour.hindiStartingPoint : tour.startingPoint || "Ujjain")}</p>${placesHtml ? `<section><h2>${isHi ? "\u092A\u094D\u0930\u092E\u0941\u0916 \u0926\u0930\u094D\u0936\u0928\u0940\u092F \u0938\u094D\u0925\u0932 \u090F\u0935\u0902 \u092E\u0902\u0926\u093F\u0930" : "Temples &amp; Places Covered"}</h2><ul>${placesHtml}</ul></section>` : ""}${itineraryHtml ? `<section><h2>${isHi ? "\u092F\u093E\u0924\u094D\u0930\u093E \u0915\u093E\u0930\u094D\u092F\u0915\u094D\u0930\u092E" : "Day-by-Day Itinerary"}</h2><ol>${itineraryHtml}</ol></section>` : ""}${inclHtml ? `<section><h2>${isHi ? "\u092A\u0948\u0915\u0947\u091C \u092E\u0947\u0902 \u0936\u093E\u092E\u093F\u0932 \u0935\u094D\u092F\u0935\u0938\u094D\u0925\u093E" : "What Is Included"}</h2><ul>${inclHtml}</ul></section>` : ""}${tour.howToReach ? `<section><h2>${isHi ? "\u0915\u0948\u0938\u0947 \u092A\u0939\u0941\u0901\u091A\u0947\u0902" : "How to Reach"}</h2><p>${escapeHtml(tour.howToReach)}</p></section>` : ""}${tourFaqHtml ? `<section><h2>${isHi ? "\u0905\u0915\u094D\u0938\u0930 \u092A\u0942\u091B\u0947 \u091C\u093E\u0928\u0947 \u0935\u093E\u0932\u0947 \u092A\u094D\u0930\u0936\u094D\u0928" : "Frequently Asked Questions"}</h2>${tourFaqHtml}</section>` : ""}<nav><a href="${lp("/spiritual-tours")}">${isHi ? "\u0938\u092D\u0940 \u092F\u093E\u0924\u094D\u0930\u093E \u092A\u0948\u0915\u0947\u091C" : "All Spiritual Tours"}</a> | <a href="${lp("/pooja-services")}">${isHi ? "\u092A\u0942\u091C\u093E \u0938\u0947\u0935\u093E\u090F\u0902" : "Ujjain Pooja Services"}</a> | <a href="${lp("/destinations/ujjain")}">${isHi ? "\u0909\u091C\u094D\u091C\u0948\u0928 \u0924\u0940\u0930\u094D\u0925 \u0917\u093E\u0907\u0921" : "Ujjain Temple Guide"}</a> | <a href="${lp("/contact")}">${isHi ? "\u0938\u0902\u092A\u0930\u094D\u0915 \u0915\u0930\u0947\u0902" : "Contact Us"}</a></nav></main>`
         };
       }
     }
     if (cleanPath.startsWith("/destinations/")) {
       const slug = cleanPath.replace("/destinations/", "").trim();
-      const dest = initialDestinations.find((d) => d.slug === slug);
+      const dest = destList.find((d) => d.slug === slug);
       if (dest) {
-        const title = generateDestinationTitle(dest);
-        const description = dest.metaDescription || dest.shortDescription;
+        const displayName = isHi && dest.hindiName ? dest.hindiName : dest.name;
+        const title = isHi ? formatTitleWithBrand(`${displayName} \u2014 \u0926\u0930\u094D\u0936\u0928 \u0935 \u092F\u093E\u0924\u094D\u0930\u093E \u0917\u093E\u0907\u0921`, "\u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E") : generateDestinationTitle(dest);
+        const description = (isHi && dest.hindiShortDescription ? dest.hindiShortDescription : dest.metaDescription || dest.shortDescription || "").slice(0, 160);
         const img = dest.heroImage?.startsWith("http") ? dest.heroImage : `${BASE}${dest.heroImage || "/assets/images/header_bg_spiritual_1786196057015.jpg"}`;
         const keywords = dedupeKeywords([dest.focusKeyword, dest.name, `${dest.name} Temple Guide`]);
+        const destSchema = buildDestinationSchema(dest);
         const breadcrumbSchema = buildBreadcrumbSchema([
-          { name: "Home", url: "/" },
-          { name: "Destinations", url: "/destinations" },
-          { name: dest.name, url: `/destinations/${dest.slug}` }
+          { name: isHi ? "\u092E\u0941\u0916\u094D\u092F \u092A\u0943\u0937\u094D\u0920" : "Home", url: lp("/") },
+          { name: isHi ? "\u0924\u0940\u0930\u094D\u0925 \u0938\u094D\u0925\u0932" : "Destinations", url: lp("/destinations") },
+          { name: displayName, url: lp(`/destinations/${dest.slug}`) }
         ]);
+        const destFaqs = DESTINATION_FAQS[dest.slug] || DESTINATION_FAQS[dest.slug.replace("baglamukhi-", "")] || faqSource.filter((f) => f.category === "General" || f.category === "Tour").slice(0, 4).map((f) => ({
+          question: f.question,
+          answer: f.answer
+        }));
+        const faqSchema = buildFAQSchema(destFaqs);
+        const placesHtml = (isHi && dest.hindiPlacesToVisit?.length ? dest.hindiPlacesToVisit : dest.placesToVisit || []).map((p) => `<li>${escapeHtml(p)}</li>`).join("");
+        const templesHtml = (dest.temples || []).map((t) => `<li>${escapeHtml(t)}</li>`).join("");
+        const travelInfo = isHi && dest.hindiTravelInformation ? dest.hindiTravelInformation : dest.travelInformation || "";
+        const fullDesc = isHi && dest.hindiDescription ? stripMd(dest.hindiDescription) : stripMd(dest.description || description);
+        const destFaqHtml = destFaqs.map((f) => `<h3>${escapeHtml(f.question)}</h3><p>${escapeHtml(f.answer)}</p>`).join("");
+        const relatedPoojaLinks = poojasList.filter((p) => dest.slug.includes("ujjain") ? p.city?.toLowerCase() === "ujjain" : true).slice(0, 4).map((p) => `<a href="${lp(`/pooja/${escapeHtml(p.slug)}`)}">${escapeHtml(isHi && p.hindiName ? p.hindiName : p.name)}</a>`).join(" | ");
+        const urls = makeBilingualUrls(`/destinations/${dest.slug}`);
         return {
           title,
           description,
           keywords,
-          canonicalUrl: `${BASE}/destinations/${dest.slug}`,
+          lang,
+          ...urls,
           ogImage: img,
           isKnownRoute: true,
-          jsonLdString: buildServerGraph([breadcrumbSchema]),
-          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(dest.name)} Temple &amp; Travel Guide</h1><p>${escapeHtml(description)}</p></main>`
+          jsonLdString: buildServerGraph([destSchema, breadcrumbSchema, faqSchema]),
+          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(displayName)} \u2014 ${isHi ? "\u092E\u0902\u0926\u093F\u0930 \u090F\u0935\u0902 \u092F\u093E\u0924\u094D\u0930\u093E \u092E\u093E\u0930\u094D\u0917\u0926\u0930\u094D\u0936\u093F\u0915\u093E" : "Temple &amp; Travel Guide"}</h1><p>${escapeHtml(fullDesc)}</p>${placesHtml ? `<section><h2>${isHi ? "\u092A\u094D\u0930\u092E\u0941\u0916 \u0926\u0930\u094D\u0936\u0928\u0940\u092F \u0938\u094D\u0925\u0932" : "Sacred Places to Visit"}</h2><ul>${placesHtml}</ul></section>` : ""}${templesHtml ? `<section><h2>${isHi ? "\u0938\u0902\u092C\u0902\u0927\u093F\u0924 \u092A\u094D\u0930\u092E\u0941\u0916 \u092E\u0902\u0926\u093F\u0930" : "Key Shrines"}</h2><ul>${templesHtml}</ul></section>` : ""}${travelInfo ? `<section><h2>${isHi ? "\u0915\u0948\u0938\u0947 \u092A\u0939\u0941\u0901\u091A\u0947\u0902 \u090F\u0935\u0902 \u092F\u093E\u0924\u094D\u0930\u093E \u091C\u093E\u0928\u0915\u093E\u0930\u0940" : "How to Reach &amp; Travel Info"}</h2><p>${escapeHtml(travelInfo)}</p></section>` : ""}${destFaqHtml ? `<section><h2>${isHi ? "\u0905\u0915\u094D\u0938\u0930 \u092A\u0942\u091B\u0947 \u091C\u093E\u0928\u0947 \u0935\u093E\u0932\u0947 \u092A\u094D\u0930\u0936\u094D\u0928" : "Frequently Asked Questions"}</h2>${destFaqHtml}</section>` : ""}<nav>${relatedPoojaLinks} | <a href="${lp("/destinations")}">${isHi ? "\u0938\u092D\u0940 \u0924\u0940\u0930\u094D\u0925 \u0938\u094D\u0925\u0932" : "All Destinations"}</a> | <a href="${lp("/spiritual-tours")}">${isHi ? "\u092F\u093E\u0924\u094D\u0930\u093E \u092A\u0948\u0915\u0947\u091C" : "Spiritual Tours"}</a></nav></main>`
         };
       }
     }
     if (cleanPath.startsWith("/blog/")) {
       const slug = cleanPath.replace("/blog/", "").trim();
-      const blog = initialBlogPosts.find((b) => b.slug === slug);
+      const blog = blogList.find((b) => b.slug === slug);
       if (blog) {
-        const title = generateBlogTitle(blog);
-        const description = blog.metaDescription || blog.excerpt;
+        const displayTitle = isHi && blog.hindiTitle ? blog.hindiTitle : blog.title;
+        const title = isHi ? formatTitleWithBrand(displayTitle, "\u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E") : generateBlogTitle(blog);
+        const description = (isHi && blog.hindiExcerpt ? blog.hindiExcerpt : blog.metaDescription || blog.excerpt || "").slice(0, 160);
         const img = blog.featuredImage?.startsWith("http") ? blog.featuredImage : `${BASE}${blog.featuredImage || "/assets/images/header_bg_spiritual_1786196057015.jpg"}`;
         const keywords = dedupeKeywords([blog.focusKeyword, ...blog.secondaryKeywords || [], blog.title]);
-        const blogSchema = buildBlogSchema(blog);
+        const blogSchema = buildBlogSchema({
+          ...blog,
+          title: displayTitle,
+          excerpt: description
+        });
         const faqSchema = blog.aeoQuestions && blog.aeoQuestions.length > 0 ? buildFAQSchema(blog.aeoQuestions) : null;
         const breadcrumbSchema = buildBreadcrumbSchema([
-          { name: "Home", url: "/" },
-          { name: "Blog", url: "/blog" },
-          { name: blog.title, url: `/blog/${blog.slug}` }
+          { name: isHi ? "\u092E\u0941\u0916\u094D\u092F \u092A\u0943\u0937\u094D\u0920" : "Home", url: lp("/") },
+          { name: isHi ? "\u092C\u094D\u0932\u0949\u0917" : "Blog", url: lp("/blog") },
+          { name: displayTitle, url: lp(`/blog/${blog.slug}`) }
         ]);
-        const ssrImgAlt = blog.featuredImageAlt || blog.title;
+        const ssrImgAlt = blog.featuredImageAlt || displayTitle;
+        const activeContent = isHi && blog.hindiContent ? blog.hindiContent : blog.content || "";
         const ssrTakeaways = (blog.keyTakeaways || []).map((t) => `<li>${escapeHtml(t)}</li>`).join("");
-        const ssrFaqsHtml = (blog.aeoQuestions || []).map((q) => `<h3>${escapeHtml(q.question)}</h3><p>${escapeHtml(String(q.answer).replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1"))}</p>`).join("");
+        const ssrFaqsHtml = (blog.aeoQuestions || []).map((q) => `<h3>${escapeHtml(q.question)}</h3><p>${escapeHtml(stripMd(q.answer))}</p>`).join("");
         const mdLinks = [];
         const linkRe = /\[([^\]]+)\]\(([^)]+)\)/g;
         let lm;
-        while ((lm = linkRe.exec(blog.content || "")) !== null) {
+        while ((lm = linkRe.exec(activeContent)) !== null) {
           if (lm[2].startsWith("/") || lm[2].startsWith("https://")) {
-            mdLinks.push(`<a href="${escapeHtml(lm[2])}">${escapeHtml(lm[1])}</a>`);
+            mdLinks.push(`<a href="${lm[2].startsWith("/") ? lp(escapeHtml(lm[2])) : escapeHtml(lm[2])}">${escapeHtml(lm[1])}</a>`);
           }
         }
-        const mdSections = (blog.content || "").split(/\n\n+/).filter((block) => block.trim() && !block.startsWith("# ") && !block.startsWith("---")).map((block) => {
+        const mdSections = activeContent.split(/\n\n+/).filter((block) => block.trim() && !block.startsWith("# ") && !block.startsWith("---")).map((block) => {
           const trimmed = block.trim();
           if (trimmed.startsWith("### ")) {
             return `<h3>${escapeHtml(trimmed.replace(/^###\s+/, ""))}</h3>`;
@@ -13422,136 +14288,226 @@ Sitemap: ${baseUrl}/sitemap.xml
           if (trimmed.startsWith("## ")) {
             return `<h2>${escapeHtml(trimmed.replace(/^##\s+/, ""))}</h2>`;
           }
-          const cleanText = trimmed.replace(/\*\*/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
-          return `<p>${escapeHtml(cleanText)}</p>`;
+          return `<p>${escapeHtml(stripMd(trimmed))}</p>`;
         }).join("");
+        const urls = makeBilingualUrls(`/blog/${blog.slug}`);
         return {
           title,
           description,
           keywords,
-          canonicalUrl: `${BASE}/blog/${blog.slug}`,
+          lang,
+          ...urls,
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([blogSchema, breadcrumbSchema, ...faqSchema ? [faqSchema] : []]),
-          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><article><h1>${escapeHtml(blog.title)}</h1><figure><img src="${escapeHtml(img)}" alt="${escapeHtml(ssrImgAlt)}" width="1200" height="675" /></figure><p>${escapeHtml(blog.quickAnswer || blog.excerpt)}</p>${ssrTakeaways ? `<ul>${ssrTakeaways}</ul>` : ""}${mdSections}${ssrFaqsHtml ? `<section><h2>Frequently Asked Questions</h2>${ssrFaqsHtml}</section>` : ""}${mdLinks.length ? `<nav>${Array.from(new Set(mdLinks)).join(" | ")}</nav>` : ""}</article></main>`
+          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><article><h1>${escapeHtml(displayTitle)}</h1><figure><img src="${escapeHtml(img)}" alt="${escapeHtml(ssrImgAlt)}" width="1200" height="675" /></figure><p>${escapeHtml(blog.quickAnswer || description)}</p>${ssrTakeaways ? `<ul>${ssrTakeaways}</ul>` : ""}${mdSections}${ssrFaqsHtml ? `<section><h2>${isHi ? "\u0905\u0915\u094D\u0938\u0930 \u092A\u0942\u091B\u0947 \u091C\u093E\u0928\u0947 \u0935\u093E\u0932\u0947 \u092A\u094D\u0930\u0936\u094D\u0928" : "Frequently Asked Questions"}</h2>${ssrFaqsHtml}</section>` : ""}<nav>${Array.from(new Set(mdLinks)).join(" | ")} | <a href="${lp("/blog")}">${isHi ? "\u0938\u092E\u0938\u094D\u0924 \u0932\u0947\u0916" : "All Blog Guides"}</a></nav></article></main>`
         };
       }
     }
     const staticMap = {
       "/pooja-services": {
         title: "Authentic Vedic Pooja Services in Ujjain | Aastha Sey Raasta",
-        description: "Book Vedic Poojas in Ujjain: Rudrabhishek, Bhat Pooja at Mangalnath & Angareshwar, Kaal Sarp Dosh Shanti, Baglamukhi Havan & Pitru Shanti.",
-        keywords: "Ujjain Pooja Services, Mahakaleshwar Rudrabhishek, Bhat Pooja Mangalnath, Kaal Sarp Dosh Shanti Ujjain, Baglamukhi Havan Nalkheda, Pitru Dosh Shanti",
-        canonicalUrl: `${BASE}/pooja-services`,
+        hindiTitle: "\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u092A\u094D\u0930\u093E\u092E\u093E\u0923\u093F\u0915 \u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u0938\u0947\u0935\u093E\u090F\u0902 | \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E",
+        description: "Book Vedic Poojas in Ujjain: Rudrabhishek, Bhat Pooja at Mangalnath & Angareshwar, Kaal Sarp Dosh Shanti, Pind Daan & Pitru Shanti.",
+        hindiDescription: "\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u092E\u0939\u093E\u0915\u093E\u0932\u0947\u0936\u094D\u0935\u0930 \u0930\u0941\u0926\u094D\u0930\u093E\u092D\u093F\u0937\u0947\u0915, \u092E\u0902\u0917\u0932\u0928\u093E\u0925 \u092D\u093E\u0924 \u092A\u0942\u091C\u093E, \u0915\u093E\u0932\u0938\u0930\u094D\u092A \u0926\u094B\u0937 \u0936\u093E\u0902\u0924\u093F, \u092E\u0939\u093E\u092E\u0943\u0924\u094D\u092F\u0941\u0902\u091C\u092F \u091C\u093E\u092A \u0914\u0930 \u092A\u093F\u0902\u0921 \u0926\u093E\u0928 \u0939\u0947\u0924\u0941 \u092A\u094D\u0930\u093E\u092E\u093E\u0923\u093F\u0915 \u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u0935\u094D\u092F\u0935\u0938\u094D\u0925\u093E\u0964",
+        keywords: "Ujjain Pooja Services, Mahakaleshwar Rudrabhishek, Bhat Pooja Mangalnath, Kaal Sarp Dosh Shanti Ujjain, Baglamukhi Havan Nalkheda, Pitru Dosh Shanti, Pind Daan Siddhvat",
         h1: "Authentic Vedic Pooja Services in Ujjain",
-        extraHtml: `<ul>${initialPoojas.filter((p) => p.isPublished).map((p) => `<li><a href="/pooja/${escapeHtml(p.slug)}">${escapeHtml(p.name)}</a></li>`).join("")}</ul>`,
-        extraSchemas: [buildBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Pooja Services", url: "/pooja-services" }])]
+        hindiH1: "\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u092A\u094D\u0930\u093E\u092E\u093E\u0923\u093F\u0915 \u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u0938\u0947\u0935\u093E\u090F\u0902",
+        extraHtml: `<ul>${poojasList.map((p) => `<li><a href="${lp(`/pooja/${escapeHtml(p.slug)}`)}">${escapeHtml(isHi && p.hindiName ? p.hindiName : p.name)}</a></li>`).join("")}</ul>`,
+        extraSchemas: [buildBreadcrumbSchema([{ name: isHi ? "\u092E\u0941\u0916\u094D\u092F \u092A\u0943\u0937\u094D\u0920" : "Home", url: lp("/") }, { name: isHi ? "\u092A\u0942\u091C\u093E \u0938\u0947\u0935\u093E\u090F\u0902" : "Pooja Services", url: lp("/pooja-services") }])]
       },
       "/spiritual-tours": {
         title: "Spiritual Tours & Yatra Packages in Ujjain | Aastha Sey Raasta",
-        description: "Book customized spiritual pilgrimage tours in Ujjain, Omkareshwar, Baglamukhi Nalkheda, Indore, and Char Dham Uttarakhand with private AC transport and hotel stays.",
+        hindiTitle: "\u0909\u091C\u094D\u091C\u0948\u0928 \u090F\u0935\u0902 \u092D\u093E\u0930\u0924 \u0915\u0940 \u092A\u0935\u093F\u0924\u094D\u0930 \u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E\u090F\u0902 | \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E",
+        description: "Book customized spiritual pilgrimage tours in Ujjain, Omkareshwar, Baglamukhi Nalkheda, Indore, and Char Dham Uttarakhand with private AC transport.",
+        hindiDescription: "\u0909\u091C\u094D\u091C\u0948\u0928, \u0913\u0902\u0915\u093E\u0930\u0947\u0936\u094D\u0935\u0930, \u0928\u0932\u0916\u0947\u0921\u093C\u093E, \u092C\u094D\u0930\u091C \u0927\u093E\u092E, \u0915\u093E\u0936\u0940-\u0905\u092F\u094B\u0927\u094D\u092F\u093E \u090F\u0935\u0902 \u091A\u093E\u0930 \u0927\u093E\u092E \u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E \u092A\u0948\u0915\u0947\u091C \u0906\u0930\u093E\u092E\u0926\u093E\u092F\u0915 \u090F\u0938\u0940 \u0935\u093E\u0939\u0928 \u090F\u0935\u0902 \u0926\u0930\u094D\u0936\u0928 \u0938\u0939\u093E\u092F\u0924\u093E \u0938\u0939\u093F\u0924\u0964",
         keywords: "Ujjain Spiritual Tours, Ujjain Omkareshwar Tour Package, Char Dham Yatra, Braj Dham Yatra, Pilgrimage Packages India",
-        canonicalUrl: `${BASE}/spiritual-tours`,
         h1: "Spiritual Tours &amp; Yatra Packages in Ujjain",
-        extraHtml: `<ul>${initialTours.filter((t) => t.isPublished).map((t) => `<li><a href="/spiritual-tours/${escapeHtml(t.slug)}">${escapeHtml(t.name)}</a></li>`).join("")}</ul>`,
-        extraSchemas: [buildBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Spiritual Tours", url: "/spiritual-tours" }])]
+        hindiH1: "\u0909\u091C\u094D\u091C\u0948\u0928 \u090F\u0935\u0902 \u0938\u0902\u092A\u0942\u0930\u094D\u0923 \u092D\u093E\u0930\u0924 \u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E \u092A\u0948\u0915\u0947\u091C",
+        extraHtml: `<ul>${toursList.map((t) => `<li><a href="${lp(`/spiritual-tours/${escapeHtml(t.slug)}`)}">${escapeHtml(isHi && t.hindiName ? t.hindiName : t.name)}</a></li>`).join("")}</ul>`,
+        extraSchemas: [buildBreadcrumbSchema([{ name: isHi ? "\u092E\u0941\u0916\u094D\u092F \u092A\u0943\u0937\u094D\u0920" : "Home", url: lp("/") }, { name: isHi ? "\u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E\u090F\u0902" : "Spiritual Tours", url: lp("/spiritual-tours") }])]
       },
       "/destinations": {
         title: "Sacred Destinations & Temple Guides in Ujjain | Aastha Sey Raasta",
-        description: "Comprehensive temple guides and darshan timings for Ujjain Mahakaleshwar, Omkareshwar Jyotirlinga, Maa Baglamukhi Nalkheda, and Indore.",
-        keywords: "Ujjain Temples, Mahakaleshwar Temple Guide, Omkareshwar Jyotirlinga, Baglamukhi Temple Nalkheda",
-        canonicalUrl: `${BASE}/destinations`,
+        hindiTitle: "\u092A\u093E\u0935\u0928 \u0924\u0940\u0930\u094D\u0925 \u0938\u094D\u0925\u0932 \u090F\u0935\u0902 \u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0902\u0926\u093F\u0930 \u092E\u093E\u0930\u094D\u0917\u0926\u0930\u094D\u0936\u093F\u0915\u093E | \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E",
+        description: "Comprehensive temple guides and darshan timings for Mahakaleshwar, Kal Bhairav, Mangalnath, Angareshwar, Omkareshwar, and Baglamukhi Nalkheda.",
+        hindiDescription: "\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0939\u093E\u0915\u093E\u0932\u0947\u0936\u094D\u0935\u0930, \u0915\u093E\u0932 \u092D\u0948\u0930\u0935, \u092E\u0902\u0917\u0932\u0928\u093E\u0925, \u0905\u0902\u0917\u093E\u0930\u0947\u0936\u094D\u0935\u0930, \u0913\u0902\u0915\u093E\u0930\u0947\u0936\u094D\u0935\u0930 \u091C\u094D\u092F\u094B\u0924\u093F\u0930\u094D\u0932\u093F\u0902\u0917 \u0914\u0930 \u092E\u093E\u0901 \u092C\u0917\u0932\u093E\u092E\u0941\u0916\u0940 \u0928\u0932\u0916\u0947\u0921\u093C\u093E \u092E\u0902\u0926\u093F\u0930\u094B\u0902 \u0915\u0940 \u0938\u0902\u092A\u0942\u0930\u094D\u0923 \u092E\u093E\u0930\u094D\u0917\u0926\u0930\u094D\u0936\u093F\u0915\u093E\u0964",
+        keywords: "Ujjain Temples, Mahakaleshwar Temple Guide, Kal Bhairav Ujjain, Mangalnath Temple, Omkareshwar Jyotirlinga, Baglamukhi Temple Nalkheda",
         h1: "Sacred Destinations &amp; Temple Guides",
-        extraHtml: `<ul>${initialDestinations.filter((d) => d.isPublished).map((d) => `<li><a href="/destinations/${escapeHtml(d.slug)}">${escapeHtml(d.name)}</a></li>`).join("")}</ul>`,
-        extraSchemas: [buildBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Destinations", url: "/destinations" }])]
+        hindiH1: "\u092A\u093E\u0935\u0928 \u0924\u0940\u0930\u094D\u0925 \u0938\u094D\u0925\u0932 \u090F\u0935\u0902 \u092A\u094D\u0930\u092E\u0941\u0916 \u092E\u0902\u0926\u093F\u0930 \u0917\u093E\u0907\u0921",
+        extraHtml: `<ul>${destList.map((d) => `<li><a href="${lp(`/destinations/${escapeHtml(d.slug)}`)}">${escapeHtml(isHi && d.hindiName ? d.hindiName : d.name)}</a></li>`).join("")}</ul>`,
+        extraSchemas: [buildBreadcrumbSchema([{ name: isHi ? "\u092E\u0941\u0916\u094D\u092F \u092A\u0943\u0937\u094D\u0920" : "Home", url: lp("/") }, { name: isHi ? "\u0924\u0940\u0930\u094D\u0925 \u0938\u094D\u0925\u0932" : "Destinations", url: lp("/destinations") }])]
       },
       "/blog": {
         title: "Spiritual Blog & Vedic Ritual Guides | Aastha Sey Raasta",
+        hindiTitle: "\u0906\u0927\u094D\u092F\u093E\u0924\u094D\u092E\u093F\u0915 \u092C\u094D\u0932\u0949\u0917 \u090F\u0935\u0902 \u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u092E\u093E\u0930\u094D\u0917\u0926\u0930\u094D\u0936\u093F\u0915\u093E | \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E",
         description: "Read detailed articles on Rudrabhishek vidhi, Bhat Pooja significance at Mangalnath, Baglamukhi Havan Mahatmyam, and Ujjain pilgrimage tips.",
+        hindiDescription: "\u0930\u0941\u0926\u094D\u0930\u093E\u092D\u093F\u0937\u0947\u0915, \u092D\u093E\u0924 \u092A\u0942\u091C\u093E, \u0915\u093E\u0932\u0938\u0930\u094D\u092A \u0926\u094B\u0937, \u092D\u0938\u094D\u092E \u0906\u0930\u0924\u0940 \u0935 \u091A\u093E\u0930 \u0927\u093E\u092E \u092F\u093E\u0924\u094D\u0930\u093E \u0938\u0947 \u091C\u0941\u0921\u093C\u0947 \u092A\u094D\u0930\u093E\u092E\u093E\u0923\u093F\u0915 \u0935\u0948\u0926\u093F\u0915 \u0932\u0947\u0916 \u092A\u0922\u093C\u0947\u0902\u0964",
         keywords: "Ujjain Pooja Blog, Rudrabhishek Guide, Mangalnath Bhat Pooja Guide, Kaal Sarp Dosh Guide",
-        canonicalUrl: `${BASE}/blog`,
         h1: "Spiritual Blog &amp; Vedic Ritual Guides",
-        extraHtml: `<ul>${initialBlogPosts.filter((b) => b.isPublished).map((b) => `<li><a href="/blog/${escapeHtml(b.slug)}">${escapeHtml(b.title)}</a></li>`).join("")}</ul>`,
-        extraSchemas: [buildBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Blog", url: "/blog" }])]
+        hindiH1: "\u0906\u0927\u094D\u092F\u093E\u0924\u094D\u092E\u093F\u0915 \u092C\u094D\u0932\u0949\u0917 \u090F\u0935\u0902 \u0935\u0948\u0926\u093F\u0915 \u092E\u093E\u0930\u094D\u0917\u0926\u0930\u094D\u0936\u093F\u0915\u093E",
+        extraHtml: `<ul>${blogList.map((b) => `<li><a href="${lp(`/blog/${escapeHtml(b.slug)}`)}">${escapeHtml(isHi && b.hindiTitle ? b.hindiTitle : b.title)}</a></li>`).join("")}</ul>`,
+        extraSchemas: [buildBreadcrumbSchema([{ name: isHi ? "\u092E\u0941\u0916\u094D\u092F \u092A\u0943\u0937\u094D\u0920" : "Home", url: lp("/") }, { name: isHi ? "\u092C\u094D\u0932\u0949\u0917" : "Blog", url: lp("/blog") }])]
       },
       "/about-us": {
-        title: "Vedic Brahmins & Pandit Seva Lineage in Ujjain | Aastha Sey Raasta",
-        description: "Learn about our lineage of Vedic Brahmins in Ujjain, authentic gotra sankalp pooja management, and dedicated pilgrimage arrangements.",
-        canonicalUrl: `${BASE}/about-us`
+        title: "Vedic Brahmins & Pooja Seva in Ujjain | Aastha Sey Raasta",
+        hindiTitle: "\u0939\u092E\u093E\u0930\u0947 \u092C\u093E\u0930\u0947 \u092E\u0947\u0902 \u2014 \u0909\u091C\u094D\u091C\u0948\u0928 \u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u0938\u0947\u0935\u093E | \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E",
+        description: "Learn about Aastha Sey Raasta Seva in Ujjain: authentic Gotra Sankalp rituals by experienced Vedic Brahmins, transparent arrangements, and dedicated yatra support.",
+        hindiDescription: "78 \u092E\u0923\u093F\u092A\u093E\u0930\u094D\u0915 \u0935\u0947, \u0909\u091C\u094D\u091C\u0948\u0928 \u0938\u094D\u0925\u093F\u0924 \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E \u0938\u0947\u0935\u093E \u0915\u0940 \u092A\u094D\u0930\u093E\u092E\u093E\u0923\u093F\u0915 \u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u0935 \u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E \u0935\u094D\u092F\u0935\u0938\u094D\u0925\u093E \u0915\u0947 \u0935\u093F\u0937\u092F \u092E\u0947\u0902 \u091C\u093E\u0928\u0947\u0902\u0964",
+        h1: "About Aastha Sey Raasta Seva \u2014 Ujjain",
+        hindiH1: "\u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E \u0938\u0947\u0935\u093E \u2014 \u0909\u091C\u094D\u091C\u0948\u0928 \u092A\u0930\u093F\u091A\u092F",
+        extraHtml: `<section><h2>Our Ujjain Seva Mission</h2><p>Aastha Sey Raasta Seva (78 Manipark Way, Ujjain, Madhya Pradesh - 456001) coordinates authentic Vedic Poojas, Rudrabhishek, Mangalnath &amp; Angareshwar Bhat Pooja, Kaal Sarp Dosh Shanti, Pitru Tarpan at Siddhvat/Ramghat, and pilgrimage logistics across Central &amp; North India.</p><ul><li>Verified Vedic Brahmins &amp; traditional Gotra Sankalp</li><li>Complete puja samagri &amp; serene Ujjain temple/riverbank scheduling</li><li>In-person or remote Live Video Sankalp with Prasad courier</li></ul></section><nav><a href="${lp("/pooja-services")}">Pooja Services</a> | <a href="${lp("/how-it-works")}">How It Works</a> | <a href="${lp("/contact")}">Contact Ujjain Desk</a></nav>`,
+        extraSchemas: [
+          buildStaticPageSchema({
+            type: "AboutPage",
+            name: "About Aastha Sey Raasta Seva",
+            path: "/about-us",
+            description: "Authentic Vedic Pooja & pilgrimage seva in Ujjain by Aastha Sey Raasta Seva."
+          }),
+          buildBreadcrumbSchema([{ name: "Home", url: lp("/") }, { name: "About Us", url: lp("/about-us") }])
+        ]
       },
       "/contact": {
-        title: "Contact Ujjain Seva Kendra & Pandit Helpline | Aastha Sey Raasta",
-        description: "Reach out to Aastha Sey Raasta Seva at 78 Manipark Way, Ujjain (+91 9111099799 / WhatsApp +91 9516355155) for pooja reservations and yatra guidance.",
-        canonicalUrl: `${BASE}/contact`
+        title: "Contact Ujjain Seva Kendra & Helpline | Aastha Sey Raasta",
+        hindiTitle: "\u0938\u0902\u092A\u0930\u094D\u0915 \u0915\u0930\u0947\u0902 \u2014 \u0909\u091C\u094D\u091C\u0948\u0928 \u0938\u0947\u0935\u093E \u0915\u0947\u0902\u0926\u094D\u0930 | \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E",
+        description: "Contact Aastha Sey Raasta Seva at 78 Manipark Way, Ujjain (+91 9111099799 / WhatsApp +91 9516355155) for pooja reservations and yatra guidance.",
+        hindiDescription: "\u092A\u0942\u091C\u093E \u092C\u0941\u0915\u093F\u0902\u0917 \u090F\u0935\u0902 \u0909\u091C\u094D\u091C\u0948\u0928 \u0926\u0930\u094D\u0936\u0928 \u0938\u0939\u093E\u092F\u0924\u093E \u0939\u0947\u0924\u0941 78 \u092E\u0923\u093F\u092A\u093E\u0930\u094D\u0915 \u0935\u0947, \u0909\u091C\u094D\u091C\u0948\u0928 \u0938\u0947 \u0938\u0902\u092A\u0930\u094D\u0915 \u0915\u0930\u0947\u0902 (+91 9111099799 / \u0935\u094D\u0939\u093E\u091F\u094D\u0938\u090F\u092A +91 9516355155)\u0964",
+        h1: "Contact Aastha Sey Raasta Seva \u2014 Ujjain Helpline",
+        hindiH1: "\u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E \u0938\u0947\u0935\u093E \u0909\u091C\u094D\u091C\u0948\u0928 \u0938\u0947 \u0938\u0902\u092A\u0930\u094D\u0915 \u0915\u0930\u0947\u0902",
+        extraHtml: `<section><h2>Verified Office &amp; Contact Information</h2><ul><li><strong>Address:</strong> 78 Manipark Way, Ujjain, Madhya Pradesh - 456001, India</li><li><strong>Helpline:</strong> +91 9111099799</li><li><strong>WhatsApp Booking Desk:</strong> +91 9516355155</li><li><strong>Email:</strong> ${escapeHtml(initialSiteSettings.email)}</li><li><strong>Hours:</strong> Daily 5:00 AM \u2013 10:00 PM IST</li></ul></section>`,
+        extraSchemas: [
+          buildStaticPageSchema({
+            type: "ContactPage",
+            name: "Contact Aastha Sey Raasta Seva",
+            path: "/contact",
+            description: "Reach Aastha Sey Raasta Seva at 78 Manipark Way, Ujjain (+91 9111099799 / WhatsApp +91 9516355155)."
+          }),
+          buildBreadcrumbSchema([{ name: "Home", url: lp("/") }, { name: "Contact", url: lp("/contact") }])
+        ]
       },
       "/faq": {
-        title: "Vedic Pooja & Pilgrimage FAQ | Questions & Answers | Aastha Sey Raasta",
-        description: "Find verified answers to frequently asked questions about Mahakaleshwar Rudrabhishek, Mangalnath Bhat Pooja, Kaal Sarp Dosh Shanti, Pandit Gotra Sankalp, and Ujjain spiritual tours.",
+        title: "Vedic Pooja & Ujjain Pilgrimage FAQ | Aastha Sey Raasta",
+        hindiTitle: "\u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u090F\u0935\u0902 \u0909\u091C\u094D\u091C\u0948\u0928 \u092F\u093E\u0924\u094D\u0930\u093E \u092A\u094D\u0930\u0936\u094D\u0928\u094B\u0924\u094D\u0924\u0930\u0940 | \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E",
+        description: "Verified answers to questions about Mahakaleshwar Rudrabhishek, Mangalnath Bhat Pooja, Kaal Sarp Dosh Shanti, Gotra Sankalp, and Ujjain spiritual tours.",
+        hindiDescription: "\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u0930\u0941\u0926\u094D\u0930\u093E\u092D\u093F\u0937\u0947\u0915, \u092D\u093E\u0924 \u092A\u0942\u091C\u093E, \u0915\u093E\u0932\u0938\u0930\u094D\u092A \u0926\u094B\u0937 \u0936\u093E\u0902\u0924\u093F, \u0911\u0928\u0932\u093E\u0907\u0928 \u0938\u0902\u0915\u0932\u094D\u092A \u0914\u0930 \u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E \u0938\u0947 \u091C\u0941\u0921\u093C\u0947 \u092A\u094D\u0930\u092E\u0941\u0916 \u092A\u094D\u0930\u0936\u094D\u0928\u094B\u0902 \u0915\u0947 \u0909\u0924\u094D\u0924\u0930\u0964",
         keywords: "Ujjain Pooja FAQ, Rudrabhishek Questions, Mangalnath Bhat Pooja FAQ, Kaal Sarp Dosh FAQ, Ujjain Pilgrimage Help",
-        canonicalUrl: `${BASE}/faq`,
         h1: "Vedic Pooja &amp; Pilgrimage Frequently Asked Questions",
-        extraHtml: `<section>${initialFAQs.map((f) => `<h2>${escapeHtml(f.question)}</h2><p>${escapeHtml(f.answer)}</p>`).join("")}</section>`,
+        hindiH1: "\u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u090F\u0935\u0902 \u0909\u091C\u094D\u091C\u0948\u0928 \u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E \u092A\u094D\u0930\u0936\u094D\u0928\u094B\u0924\u094D\u0924\u0930\u0940",
+        extraHtml: `<section>${faqSource.map((f) => `<h2>${escapeHtml(isHi && f.hindiQuestion ? f.hindiQuestion : f.question)}</h2><p>${escapeHtml(isHi && f.hindiAnswer ? f.hindiAnswer : f.answer)}</p>`).join("")}</section>`,
         extraSchemas: [
-          buildFAQSchema(initialFAQs.map((f) => ({ question: f.question, answer: f.answer }))),
-          buildBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "FAQ", url: "/faq" }])
+          buildFAQSchema(faqSource.map((f) => ({ question: f.question, answer: f.answer }))),
+          buildBreadcrumbSchema([{ name: "Home", url: lp("/") }, { name: "FAQ", url: lp("/faq") }])
         ]
       },
       "/testimonials": {
-        title: "Devotee Testimonials & Reviews | Verified Experiences | Aastha Sey Raasta",
-        description: "Read authentic, verified experiences and reviews from devotees across India who booked Mahakaleshwar Rudrabhishek, Bhat Pooja, Kaal Sarp Dosh Shanti, and Spiritual Yatras with Aastha Sey Raasta Seva.",
-        canonicalUrl: `${BASE}/testimonials`
+        title: "Verified Devotee Reviews | Aastha Sey Raasta",
+        hindiTitle: "\u0936\u094D\u0930\u0926\u094D\u0927\u093E\u0932\u0941 \u0905\u0928\u0941\u092D\u0935 \u090F\u0935\u0902 \u0938\u092E\u0940\u0915\u094D\u0937\u093E\u090F\u0902 | \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E",
+        description: "Read verified experiences from devotees across India who booked Mahakaleshwar Rudrabhishek, Bhat Pooja, Kaal Sarp Shanti & Ujjain Yatras.",
+        hindiDescription: "\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u090F\u0935\u0902 \u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E \u0938\u0902\u092A\u0928\u094D\u0928 \u0915\u0930 \u091A\u0941\u0915\u0947 \u0936\u094D\u0930\u0926\u094D\u0927\u093E\u0932\u0941\u0913\u0902 \u0915\u0947 \u092A\u094D\u0930\u093E\u092E\u093E\u0923\u093F\u0915 \u0905\u0928\u0941\u092D\u0935 \u092A\u0922\u093C\u0947\u0902\u0964",
+        h1: "Verified Devotee Experiences &amp; Feedback",
+        hindiH1: "\u0936\u094D\u0930\u0926\u094D\u0927\u093E\u0932\u0941\u0913\u0902 \u0915\u0947 \u092A\u094D\u0930\u093E\u092E\u093E\u0923\u093F\u0915 \u0905\u0928\u0941\u092D\u0935 \u090F\u0935\u0902 \u0938\u092E\u0940\u0915\u094D\u0937\u093E\u090F\u0902",
+        extraHtml: `<section><p>${testimonialsList.length} verified devotee feedback entries recorded.</p><ul>${testimonialsList.slice(0, 12).map((t) => `<li><strong>${escapeHtml(t.name)}</strong> (${escapeHtml(t.city || "India")} \u2014 ${escapeHtml(t.serviceName || "Ujjain Seva")}): ${escapeHtml(t.comment)}</li>`).join("")}</ul></section>`,
+        extraSchemas: [
+          buildStaticPageSchema({
+            type: "WebPage",
+            name: "Devotee Testimonials & Feedback",
+            path: "/testimonials",
+            description: "Verified experiences from devotees who booked Ujjain Vedic poojas and spiritual yatras."
+          }),
+          buildBreadcrumbSchema([{ name: "Home", url: lp("/") }, { name: "Testimonials", url: lp("/testimonials") }])
+        ]
       },
       "/privacy-policy": {
         title: "Privacy Policy & Devotee Data Protection | Aastha Sey Raasta",
-        description: "Learn how Aastha Sey Raasta Seva protects devotee personal data, gotra sankalp details, and booking confidentiality.",
-        canonicalUrl: `${BASE}/privacy-policy`
+        description: "Learn how Aastha Sey Raasta Seva protects devotee personal data, birth details, gotra sankalp details, and booking confidentiality.",
+        h1: "Privacy Policy &amp; Devotee Data Protection",
+        extraHtml: `<section><h2>Information Collected &amp; Usage</h2><p>Aastha Sey Raasta Seva collects only enquiry names, phone/WhatsApp contact details, preferred dates, and optional Gotra/Nakshatra details submitted voluntarily for pooja sankalp and yatra planning. Personal details are never sold to third parties.</p></section>`,
+        extraSchemas: [
+          buildStaticPageSchema({ type: "WebPage", name: "Privacy Policy", path: "/privacy-policy", description: "Devotee privacy & data protection policy." }),
+          buildBreadcrumbSchema([{ name: "Home", url: lp("/") }, { name: "Privacy Policy", url: lp("/privacy-policy") }])
+        ]
       },
       "/terms-and-conditions": {
         title: "Terms and Conditions | Service Agreement | Aastha Sey Raasta",
-        description: "Terms of service, devotee code of conduct, and guidelines governing pooja coordination and yatra packages arranged by Aastha Sey Raasta Seva.",
-        canonicalUrl: `${BASE}/terms-and-conditions`
+        description: "Terms of service, devotee guidelines, and transparent booking rules for Vedic poojas and yatra packages arranged by Aastha Sey Raasta Seva.",
+        h1: "Terms and Conditions \u2014 Aastha Sey Raasta Seva",
+        extraHtml: `<section><h2>Booking &amp; Seva Guidelines</h2><p>All temple rituals depend on local Ujjain temple trust schedules and auspicious Muhurat confirmation. Pilgrims must carry original government photo IDs for temple darshan passes.</p></section>`,
+        extraSchemas: [
+          buildStaticPageSchema({ type: "WebPage", name: "Terms & Conditions", path: "/terms-and-conditions", description: "Service terms for Ujjain pooja & tour coordination." }),
+          buildBreadcrumbSchema([{ name: "Home", url: lp("/") }, { name: "Terms & Conditions", url: lp("/terms-and-conditions") }])
+        ]
       },
       "/disclaimer": {
         title: "Astrological & Spiritual Service Disclaimer | Aastha Sey Raasta",
-        description: "Important disclaimer regarding Vedic poojas, planetary dosha remedies, and pilgrimage tour coordination in Ujjain.",
-        canonicalUrl: `${BASE}/disclaimer`
+        description: "Important disclaimer regarding Vedic poojas, traditional astrological beliefs, and independent pilgrimage coordination in Ujjain.",
+        h1: "Astrological &amp; Spiritual Service Disclaimer",
+        extraHtml: `<section><h2>Faith-Based &amp; Traditional Context</h2><p>Vedic rituals, planetary Shanti poojas, and pilgrimage guidance are provided in accordance with Sanatana Dharma traditions and cultural belief. Outcomes are spiritual and faith-oriented; no medical, legal, or financial guarantees are made. Aastha Sey Raasta Seva is a private Ujjain coordination center and is not an official government temple trust portal or affiliated with unrelated external apps.</p></section>`,
+        extraSchemas: [
+          buildStaticPageSchema({ type: "WebPage", name: "Service Disclaimer", path: "/disclaimer", description: "Important astrological and temple coordination disclaimer." }),
+          buildBreadcrumbSchema([{ name: "Home", url: lp("/") }, { name: "Disclaimer", url: lp("/disclaimer") }])
+        ]
       },
       "/refund-cancellation-policy": {
-        title: "Refund & Cancellation Policy | Pooja & Yatra Bookings | Aastha Sey Raasta",
-        description: "Review our transparent cancellation and refund policy for temple pooja dakshina, gotra sankalp samagri, and spiritual yatra vehicle bookings.",
-        canonicalUrl: `${BASE}/refund-cancellation-policy`
+        title: "Refund & Cancellation Policy | Aastha Sey Raasta",
+        description: "Transparent cancellation, rescheduling, and refund policy for temple pooja samagri, dakshina commitments, and spiritual yatra vehicle bookings.",
+        h1: "Refund &amp; Cancellation Policy",
+        extraHtml: `<section><h2>Rescheduling &amp; Cancellations</h2><p>Because Vedic Pooja Samagri, Brahmin Sankalp slots, and private AC cabs are reserved in advance, rescheduling requests are accommodated with prior notice, while perishable samagri and confirmed third-party transport costs apply as per booking terms.</p></section>`,
+        extraSchemas: [
+          buildStaticPageSchema({ type: "WebPage", name: "Refund & Cancellation Policy", path: "/refund-cancellation-policy", description: "Cancellation and rescheduling rules for bookings." }),
+          buildBreadcrumbSchema([{ name: "Home", url: lp("/") }, { name: "Refund Policy", url: lp("/refund-cancellation-policy") }])
+        ]
       },
       "/how-it-works": {
         title: "How It Works | Booking Vedic Pooja & Yatras | Aastha Sey Raasta",
-        description: "Step-by-step guide to booking authentic Vedic Poojas, personalized Gotra Sankalp, certified Brahmins, and pilgrimage tour arrangements in Ujjain.",
-        canonicalUrl: `${BASE}/how-it-works`
+        hindiTitle: "\u092A\u0942\u091C\u093E \u092C\u0941\u0915\u093F\u0902\u0917 \u092A\u094D\u0930\u0915\u094D\u0930\u093F\u092F\u093E \u0915\u0948\u0938\u0947 \u0915\u093E\u0930\u094D\u092F \u0915\u0930\u0924\u0940 \u0939\u0948 | \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E",
+        description: "Step-by-step guide to booking authentic Vedic Poojas, personalized Gotra Sankalp, and pilgrimage tour arrangements in Ujjain.",
+        hindiDescription: "\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u092A\u094D\u0930\u093E\u092E\u093E\u0923\u093F\u0915 \u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E, \u0917\u094B\u0924\u094D\u0930 \u0938\u0902\u0915\u0932\u094D\u092A \u0914\u0930 \u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E \u092C\u0941\u0915\u093F\u0902\u0917 \u0915\u0940 5 \u0938\u0930\u0932 \u091A\u0930\u0923\u094B\u0902 \u0935\u093E\u0932\u0940 \u092A\u094D\u0930\u0915\u094D\u0930\u093F\u092F\u093E \u091C\u093E\u0928\u0947\u0902\u0964",
+        h1: "How Vedic Pooja &amp; Pilgrimage Booking Works",
+        hindiH1: "\u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u090F\u0935\u0902 \u0924\u0940\u0930\u094D\u0925 \u092F\u093E\u0924\u094D\u0930\u093E \u092C\u0941\u0915\u093F\u0902\u0917 \u092A\u094D\u0930\u0915\u094D\u0930\u093F\u092F\u093E",
+        extraHtml: `<section><h2>5-Step Booking &amp; Sankalp Process</h2><ol><li>Share your preferred Pooja or Yatra and optional birth details on WhatsApp (+91 9516355155) or our booking form.</li><li>Receive verified temple/ghat location, auspicious Muhurat, samagri checklist, and transparent seva details.</li><li>Submit participant names and family Gotra for personalized Sankalp.</li><li>Attend in person in Ujjain or join remotely via Live HD Video Call Sankalp.</li><li>Receive sanctified Prasad &amp; Raksha Sutra in person or via home courier.</li></ol></section>`,
+        extraSchemas: [
+          buildHowItWorksSchema(),
+          buildBreadcrumbSchema([{ name: "Home", url: lp("/") }, { name: "How It Works", url: lp("/how-it-works") }])
+        ]
       },
       "/site-map": {
         title: "Complete Service & Yatra Directory Index | Aastha Sey Raasta",
         description: "Comprehensive Site Map of all Ujjain Pooja services, Spiritual Yatra packages, Temple destination guides, and Vedic blog articles.",
         keywords: "Ujjain Sitemap, Aastha Sey Raasta Site Map, All Ujjain Poojas, All Spiritual Tours",
-        canonicalUrl: `${BASE}/site-map`,
         h1: "Complete Pooja Services &amp; Spiritual Yatra Directory",
-        extraHtml: `<section><h2>Pooja Services</h2><ul>${initialPoojas.filter((p) => p.isPublished).map((p) => `<li><a href="/pooja/${escapeHtml(p.slug)}">${escapeHtml(p.name)}</a></li>`).join("")}</ul><h2>Spiritual Tours</h2><ul>${initialTours.filter((t) => t.isPublished).map((t) => `<li><a href="/spiritual-tours/${escapeHtml(t.slug)}">${escapeHtml(t.name)}</a></li>`).join("")}</ul><h2>Destinations &amp; Guides</h2><ul>${initialDestinations.filter((d) => d.isPublished).map((d) => `<li><a href="/destinations/${escapeHtml(d.slug)}">${escapeHtml(d.name)}</a></li>`).join("")}${initialBlogPosts.filter((b) => b.isPublished).map((b) => `<li><a href="/blog/${escapeHtml(b.slug)}">${escapeHtml(b.title)}</a></li>`).join("")}</ul></section>`,
-        extraSchemas: [buildBreadcrumbSchema([{ name: "Home", url: "/" }, { name: "Site Map", url: "/site-map" }])]
+        extraHtml: `<section><h2>Pooja Services</h2><ul>${poojasList.map((p) => `<li><a href="${lp(`/pooja/${escapeHtml(p.slug)}`)}">${escapeHtml(p.name)}</a></li>`).join("")}</ul><h2>Spiritual Tours</h2><ul>${toursList.map((t) => `<li><a href="${lp(`/spiritual-tours/${escapeHtml(t.slug)}`)}">${escapeHtml(t.name)}</a></li>`).join("")}</ul><h2>Destinations &amp; Guides</h2><ul>${destList.map((d) => `<li><a href="${lp(`/destinations/${escapeHtml(d.slug)}`)}">${escapeHtml(d.name)}</a></li>`).join("")}${blogList.map((b) => `<li><a href="${lp(`/blog/${escapeHtml(b.slug)}`)}">${escapeHtml(b.title)}</a></li>`).join("")}</ul></section>`,
+        extraSchemas: [buildBreadcrumbSchema([{ name: "Home", url: lp("/") }, { name: "Site Map", url: lp("/site-map") }])]
       },
       "/gallery": {
-        title: "Spiritual Photo Gallery - Sacred Darshan & Vedic Pooja Photos | Aastha Sey Raasta",
-        description: "Explore the sacred photo gallery of Mahakaleshwar Jyotirlinga, Omkareshwar, Vedic Poojas, Ramghat Aarti, and Himalayan Yatras.",
-        canonicalUrl: `${BASE}/gallery`
+        title: "Sacred Darshan & Pooja Photo Gallery | Aastha Sey Raasta",
+        hindiTitle: "\u092A\u093E\u0935\u0928 \u0926\u0930\u094D\u0936\u0928 \u090F\u0935\u0902 \u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u092B\u094B\u091F\u094B \u0917\u0948\u0932\u0930\u0940 | \u0906\u0938\u094D\u0925\u093E \u0938\u0947 \u0930\u093E\u0938\u094D\u0924\u093E",
+        description: "Explore sacred photographs of Mahakaleshwar Jyotirlinga, Omkareshwar, Vedic Poojas, Ramghat Aarti, and spiritual yatras.",
+        hindiDescription: "\u092E\u0939\u093E\u0915\u093E\u0932\u0947\u0936\u094D\u0935\u0930 \u091C\u094D\u092F\u094B\u0924\u093F\u0930\u094D\u0932\u093F\u0902\u0917, \u0913\u0902\u0915\u093E\u0930\u0947\u0936\u094D\u0935\u0930, \u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u0905\u0928\u0941\u0937\u094D\u0920\u093E\u0928\u094B\u0902 \u090F\u0935\u0902 \u092A\u093E\u0935\u0928 \u0915\u094D\u0937\u093F\u092A\u094D\u0930\u093E \u0906\u0930\u0924\u0940 \u0915\u0947 \u0926\u093F\u0935\u094D\u092F \u091A\u093F\u0924\u094D\u0930 \u0926\u0947\u0916\u0947\u0902\u0964",
+        h1: "Sacred Darshan &amp; Vedic Pooja Photo Gallery",
+        hindiH1: "\u092A\u093E\u0935\u0928 \u0926\u0930\u094D\u0936\u0928 \u090F\u0935\u0902 \u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u092B\u094B\u091F\u094B \u0917\u0948\u0932\u0930\u0940",
+        extraHtml: `<section><p>Authentic sacred moments from Ujjain temples, Ramghat Aarti, Mangalnath Bhat Pooja, Baglamukhi Nalkheda Havan, and Himalayan shrines.</p><ul>${initialGalleryItems.slice(0, 10).map((g) => `<li>${escapeHtml(g.title)}</li>`).join("")}</ul></section>`,
+        extraSchemas: [
+          buildStaticPageSchema({ type: "WebPage", name: "Sacred Photo Gallery", path: "/gallery", description: "Photos from Ujjain temples and Vedic poojas." }),
+          buildBreadcrumbSchema([{ name: "Home", url: lp("/") }, { name: "Gallery", url: lp("/gallery") }])
+        ]
       }
     };
     if (staticMap[cleanPath]) {
       const s = staticMap[cleanPath];
+      const urls = makeBilingualUrls(cleanPath);
+      const effectiveTitle = isHi && s.hindiTitle ? s.hindiTitle : s.title;
+      const effectiveDesc = isHi && s.hindiDescription ? s.hindiDescription : s.description;
+      const effectiveH1 = isHi && s.hindiH1 ? s.hindiH1 : s.h1 || escapeHtml(effectiveTitle);
       return {
-        title: s.title,
-        description: s.description,
+        title: effectiveTitle,
+        description: effectiveDesc,
         keywords: s.keywords,
-        canonicalUrl: s.canonicalUrl,
+        lang,
+        ...urls,
         ogImage: `${BASE}/assets/images/header_bg_spiritual_1786196057015.jpg`,
         isKnownRoute: true,
         jsonLdString: buildServerGraph(s.extraSchemas || []),
-        ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${s.h1 || escapeHtml(s.title)}</h1><p>${escapeHtml(s.description)}</p>${s.extraHtml || ""}</main>`
+        ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${effectiveH1}</h1><p>${escapeHtml(effectiveDesc)}</p>${s.extraHtml || ""}</main>`
       };
     }
     if (cleanPath.startsWith("/admin") || cleanPath.startsWith("/dashboard")) {
@@ -13559,6 +14515,9 @@ Sitemap: ${baseUrl}/sitemap.xml
         title: "Admin Control Portal | Aastha Sey Raasta Seva",
         description: "Administrative portal for Aastha Sey Raasta Seva management.",
         canonicalUrl: `${BASE}${cleanPath}`,
+        lang: "en",
+        enUrl: `${BASE}${cleanPath}`,
+        hiUrl: `${BASE}${cleanPath}`,
         robots: "noindex, nofollow",
         isKnownRoute: true
       };
@@ -13568,6 +14527,9 @@ Sitemap: ${baseUrl}/sitemap.xml
         title: "My Saved Rituals & Pilgrimage Wishlist | Aastha Sey Raasta",
         description: "Saved Pooja services and spiritual tour packages.",
         canonicalUrl: `${BASE}/saved-items`,
+        lang,
+        enUrl: `${BASE}/saved-items`,
+        hiUrl: `${BASE}/hi/saved-items`,
         robots: "noindex, nofollow",
         isKnownRoute: true
       };
@@ -13576,13 +14538,17 @@ Sitemap: ${baseUrl}/sitemap.xml
       title: "404 \u2014 Page Not Found | Aastha Sey Raasta Seva",
       description: "The requested page could not be found. Explore our authentic Vedic Pooja services and spiritual pilgrimage tour packages in Ujjain.",
       canonicalUrl: `${BASE}${cleanPath}`,
+      lang,
+      enUrl: `${BASE}${cleanPath}`,
+      hiUrl: `${BASE}/hi${cleanPath}`,
       robots: "noindex, nofollow",
       isKnownRoute: false
     };
   }
-  function renderHtmlWithMeta(templateHtml, reqPath) {
-    const meta = getRouteMetadata(reqPath);
+  function renderHtmlWithMeta(templateHtml, reqPath, catalog) {
+    const meta = getRouteMetadata(reqPath, catalog);
     let html = templateHtml;
+    html = html.replace(/<html\b([^>]*?)\blang=["'][^"']*["']/i, `<html$1lang="${meta.lang}"`);
     html = html.replace(/<title>.*?<\/title>/i, `<title>${escapeHtml(meta.title)}</title>`);
     html = html.replace(
       /<meta\s+name=["']description["']\s+content=["'][^"']*["']\s*\/?>/i,
@@ -13616,6 +14582,15 @@ Sitemap: ${baseUrl}/sitemap.xml
     } else {
       html = html.replace("</head>", `${canonicalTag}  </head>`);
     }
+    if (!meta.robots?.includes("noindex")) {
+      const hreflangTags = [
+        `    <link rel="alternate" hreflang="en-IN" href="${escapeHtml(meta.enUrl)}" />`,
+        `    <link rel="alternate" hreflang="hi-IN" href="${escapeHtml(meta.hiUrl)}" />`,
+        `    <link rel="alternate" hreflang="x-default" href="${escapeHtml(meta.enUrl)}" />`
+      ].join("\n");
+      html = html.replace("</head>", `${hreflangTags}
+  </head>`);
+    }
     if (meta.ogImage) {
       html = html.replace(
         /<meta\s+property=["']og:image["']\s+content=["'][^"']*["']\s*\/?>/i,
@@ -13642,9 +14617,21 @@ Sitemap: ${baseUrl}/sitemap.xml
       /<meta\s+name=["']twitter:description["']\s+content=["'][^"']*["']\s*\/?>/i,
       `<meta name="twitter:description" content="${escapeHtml(meta.description)}" />`
     );
+    const ogLocaleTag = `<meta property="og:locale" content="${meta.lang === "hi" ? "hi_IN" : "en_IN"}" />`;
+    if (/<meta\s+property=["']og:locale["']/i.test(html)) {
+      html = html.replace(/<meta\s+property=["']og:locale["']\s+content=["'][^"']*["']\s*\/?>/i, ogLocaleTag);
+    } else {
+      html = html.replace("</head>", `    ${ogLocaleTag}
+  </head>`);
+    }
     if (!/<meta\s+property=["']og:url["']/i.test(html)) {
       html = html.replace("</head>", `    <meta property="og:url" content="${escapeHtml(meta.canonicalUrl)}" />
   </head>`);
+    } else {
+      html = html.replace(
+        /<meta\s+property=["']og:url["']\s+content=["'][^"']*["']\s*\/?>/i,
+        `<meta property="og:url" content="${escapeHtml(meta.canonicalUrl)}" />`
+      );
     }
     if (meta.jsonLdString) {
       const schemaTag = `    <script type="application/ld+json" id="seo-schema">${meta.jsonLdString}</script>
@@ -13671,7 +14658,8 @@ Sitemap: ${baseUrl}/sitemap.xml
         const templatePath = import_path2.default.resolve(process.cwd(), "index.html");
         let template = import_fs2.default.readFileSync(templatePath, "utf-8");
         template = await vite.transformIndexHtml(url, template);
-        const { html, status } = renderHtmlWithMeta(template, req.path);
+        const catalog = await getLiveCatalog();
+        const { html, status } = renderHtmlWithMeta(template, req.path, catalog);
         res.status(status).set({ "Content-Type": "text/html; charset=utf-8" }).end(html);
       } catch (e) {
         vite.ssrFixStacktrace(e);
@@ -13692,11 +14680,12 @@ Sitemap: ${baseUrl}/sitemap.xml
         }
       }
     }));
-    app.get("*", (req, res) => {
+    app.get("*", async (req, res) => {
       try {
         if (import_fs2.default.existsSync(indexHtmlPath)) {
           const rawHtml = import_fs2.default.readFileSync(indexHtmlPath, "utf-8");
-          const { html, status } = renderHtmlWithMeta(rawHtml, req.path);
+          const catalog = await getLiveCatalog();
+          const { html, status } = renderHtmlWithMeta(rawHtml, req.path, catalog);
           return res.status(status).header("Content-Type", "text/html; charset=utf-8").send(html);
         }
       } catch (err) {

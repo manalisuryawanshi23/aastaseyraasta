@@ -2,6 +2,7 @@ import React from 'react';
 import { StoreService } from '../services/store';
 import { Breadcrumbs } from '../components/Breadcrumbs';
 import { SEOHead } from '../components/SEOHead';
+import { buildStaticPageSchema, buildBreadcrumbSchema } from '../utils/seoSchemas';
 import { ShieldCheck, Flame, Users, Award, MapPin, CheckCircle2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -22,6 +23,18 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenBooking }) => {
         canonicalUrl="https://aasthasaysrasta.com/about-us"
         ogImage="/assets/images/header_bg_spiritual_1786196057015.jpg"
         ogImageAlt={`About ${settings.businessName} - Vedic Acharyas in Ujjain`}
+        jsonLd={[
+          buildStaticPageSchema({
+            type: 'AboutPage',
+            name: 'About Aastha Sey Raasta Seva',
+            path: '/about-us',
+            description: 'Traditional Gurukul Brahmins & Vedic seva coordination in Ujjain.',
+          }),
+          buildBreadcrumbSchema([
+            { name: 'Home', url: '/' },
+            { name: 'About Us', url: '/about-us' },
+          ]),
+        ]}
       />
 
       <Breadcrumbs items={[{ label: t('nav.about', 'About Us') }]} />

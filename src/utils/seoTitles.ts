@@ -8,22 +8,29 @@ export const DEFAULT_BRAND_NAME = 'Aastha Sey Raasta';
  */
 export const formatTitleWithBrand = (title: string, brand: string = DEFAULT_BRAND_NAME): string => {
   if (!title) {
-    return `Official Pooja Services & Spiritual Tours Ujjain | ${brand}`;
+    return `Ujjain Pooja & Spiritual Tours | ${brand}`;
   }
 
-  // If title already contains the brand, format neatly
-  const lowerTitle = title.toLowerCase();
+  const normalized = title.trim().replace(/\s+/g, ' ');
+  const lowerTitle = normalized.toLowerCase();
   const lowerBrand = brand.toLowerCase();
 
   if (lowerTitle.includes(lowerBrand)) {
-    // If it's already structured well, return it cleaned up
-    return title.trim().replace(/\s+/g, ' ');
+    if (normalized.length <= 65) return normalized;
+    const sepMatch = normalized.match(/^(.+?)\s*[\-|—]\s*(Aastha Sey Raasta(?:\s+Seva)?)$/i);
+    if (sepMatch) {
+      const prefixMax = 65 - (sepMatch[2].length + 3);
+      if (prefixMax >= 15) {
+        return `${sepMatch[1].slice(0, prefixMax - 1).trim()}… | ${sepMatch[2]}`;
+      }
+    }
+    return normalized.slice(0, 62).trim() + '...';
   }
 
   // Remove existing trailing separators if any
-  let cleanTitle = title.trim().replace(/[\s\-|:|—]+$/, '');
+  let cleanTitle = normalized.replace(/[\s\-|:|—]+$/, '');
 
-  // Truncate cleanTitle if appending brand would exceed ~65 chars
+  // Truncate cleanTitle if appending brand would exceed 65 chars
   const maxTitleLen = 65 - (brand.length + 3); // 3 chars for " | "
   if (cleanTitle.length > maxTitleLen) {
     cleanTitle = cleanTitle.substring(0, maxTitleLen - 3).trim() + '...';

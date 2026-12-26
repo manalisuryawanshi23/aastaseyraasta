@@ -77,6 +77,8 @@ export function buildLocalBusinessSchema(customSettings?: any) {
     ],
     description:
       'Certified Gurukul Brahmins & Vedic Acharyas in Ujjain providing authentic Mahakaleshwar Rudrabhishek, Mangalnath Bhat Pooja, Kaal Sarp Dosh Shanti, Pitru Dosh Narayan Bali, Baglamukhi Havan at Nalkheda, and spiritual pilgrimage yatra packages across Madhya Pradesh.',
+    disambiguatingDescription:
+      'Official spiritual seva platform of Aastha Sey Raasta Seva (https://aasthasaysrasta.com/) headquartered at 78 Manipark Way, Ujjain, MP - 456001. Independent coordination service, not affiliated with government temple committees or unrelated third-party domains.',
     telephone: phone,
     email: email,
     priceRange: '₹500 - ₹51000',
@@ -263,13 +265,14 @@ export function buildPoojaServiceSchema(
   const phone = customSettings?.phone1 || '+91 9111099799';
   const addressStr = customSettings?.address || '78 Manipark Way';
 
-  const defaultPrice = pooja.price || 3500;
-  const minPrice = pooja.packages?.length
-    ? Math.min(...pooja.packages.map((p) => p.price))
-    : defaultPrice;
-  const maxPrice = pooja.packages?.length
-    ? Math.max(...pooja.packages.map((p) => p.price))
-    : defaultPrice * 3;
+  const validPackages = (pooja.packages || []).filter((p) => Number(p.price) > 0);
+  const explicitPrice = Number(pooja.price) > 0 ? Number(pooja.price) : 0;
+  const minPrice = validPackages.length
+    ? Math.min(...validPackages.map((p) => Number(p.price)))
+    : explicitPrice;
+  const maxPrice = validPackages.length
+    ? Math.max(...validPackages.map((p) => Number(p.price)))
+    : explicitPrice;
 
   const image = pooja.featuredImage
     ? pooja.featuredImage.startsWith('http')
@@ -316,22 +319,105 @@ export function buildPoojaServiceSchema(
       name: `${temple}, ${cityName}, Madhya Pradesh, India`,
     },
     termsOfService: `${baseUrl}/terms-and-conditions`,
-    offers: {
-      '@type': 'AggregateOffer',
-      priceCurrency: 'INR',
-      lowPrice: minPrice,
-      highPrice: maxPrice,
-      offerCount: pooja.packages?.length || 1,
-      availability: 'https://schema.org/InStock',
-      seller: {
-        '@type': 'Organization',
-        name: 'Aastha Sey Raasta Seva',
-        url: baseUrl,
-      },
-    },
+    ...(minPrice > 0
+      ? {
+          offers: {
+            '@type': 'AggregateOffer',
+            priceCurrency: 'INR',
+            lowPrice: minPrice,
+            highPrice: maxPrice > 0 ? maxPrice : minPrice,
+            offerCount: validPackages.length || 1,
+            availability: 'https://schema.org/InStock',
+            seller: {
+              '@type': 'Organization',
+              name: 'Aastha Sey Raasta Seva',
+              url: baseUrl,
+            },
+          },
+        }
+      : {}),
   };
 
   return schema;
+}
+
+function parseDurationToIso8601(duration?: string | null): string | undefined {
+  if (!duration) return undefined;
+  const lower = duration.toLowerCase();
+  const dayMatch = lower.match(/(\d+(?:\.\d+)?)\s*(?:days?|दिन)/);
+  if (dayMatch) return `P${Math.max(1, Math.round(Number(dayMatch[1])))}D`;
+  const hrMatch = lower.match(/(\d+(?:\.\d+)?)(?:\s*(?:to|-|–)\s*(\d+(?:\.\d+)?))?\s*(?:hours?|hrs?|hr|घंटे|घंटा)/);
+  if (hrMatch) {
+    const val = Number(hrMatch[2] || hrMatch[1]);
+    return `PT${Math.max(1, Math.round(val))}H`;
+  }
+  const minMatch = lower.match(/(\d+)(?:\s*(?:to|-|–)\s*(\d+))?\s*(?:minutes?|mins?|min|मिनट)/);
+  if (minMatch) {
+    const val = Number(minMatch[2] || minMatch[1]);
+    return `PT${Math.max(15, Math.round(val))}M`;
+  }
+  return undefined;
+}
+
+/**
+ * Derives explicit or structured step-by-step Vedic ritual steps so every Pooja
+ * page maintains parity between visible process steps and HowTo JSON-LD.
+ */
+export function getPoojaProcedureSteps(pooja: {
+  name: string;
+  procedureSteps?: string[];
+  ritualDetails?: string;
+  templeName?: string;
+  city?: string;
+  categoryName?: string;
+  slug?: string;
+}): string[] {
+  if (Array.isArray(pooja.procedureSteps) && pooja.procedureSteps.length > 0) {
+    return pooja.procedureSteps;
+  }
+
+  if (pooja.ritualDetails && pooja.ritualDetails.trim().length > 20) {
+    const numbered = pooja.ritualDetails
+      .split(/\n+|\.\s+/)
+      .map((s) => s.replace(/^\d+[\.\)]\s*/, '').trim())
+      .filter((s) => s.length >= 18);
+    if (numbered.length >= 3) {
+      return numbered.slice(0, 6).map((step, i) =>
+        step.includes(':') ? step : `Step ${i + 1}: ${step.endsWith('.') ? step : `${step}.`}`
+      );
+    }
+  }
+
+  const venue = pooja.templeName || `sacred Vedic sanctums in ${pooja.city || 'Ujjain'}`;
+  const isPitru = /pitru|pind|narayan|tarpan/i.test(`${pooja.name} ${pooja.slug || ''} ${pooja.categoryName || ''}`);
+  if (isPitru) {
+    return [
+      `Purification & Gotra Sankalp: Devotees perform holy Achaman at ${venue} and take formal Sankalp with family name, Gotra, and ancestral lineage.`,
+      'Ganesh & Vishnu Aavahan: Vedic Pandits invoke Lord Ganesha and Sriman Narayana for an unobstructed ancestral rite.',
+      'Pind Daan & Til Tarpan: Sacred rice balls (Pind), black sesame (Til), barley, and Kusha grass are offered with Vedic Pitru Sukta recitations.',
+      'Shraddha Havan & Pind Visarjan: Consecrated offerings and Kshipra river Pind Visarjan are completed per Garuda Purana tradition.',
+      'Brahman Dan & Prasad: Final prayers, dakshina, and blessings for ancestral peace (Moksha) and household harmony.',
+    ];
+  }
+
+  const isJaapOrHavan = /jaap|havan|path|yagya/i.test(`${pooja.name} ${pooja.slug || ''} ${pooja.categoryName || ''}`);
+  if (isJaapOrHavan) {
+    return [
+      `Sankalp & Swasti Vachan: Devotees take Gotra and Nakshatra Sankalp at ${venue} (in-person or via live video call).`,
+      'Ganesh Pujan & Kalash Sthapana: Preliminary Vedic prayers to Lord Ganesha, Navgraha mandal, and sacred Kalash.',
+      `Vedic Mantra Jaap for ${pooja.name}: Learned Brahmins recite the prescribed mantra count using Rudraksha/Haldi malas with proper Vedic Svara.`,
+      'Purnahuti & Shanti Havan: Concluding fire offering with sacred herbs, cow ghee, and Vedic ahutis.',
+      'Aarti & Prasad Dispatch: Final Kapoor Aarti and distribution or home courier of sanctified Prasad.',
+    ];
+  }
+
+  return [
+    `Purification & Gotra Sankalp: Begin at ${venue} with holy Achaman and personalized Name-Gotra Sankalp (in-person or remote video call).`,
+    'Ganesh Pujan & Kalash Sthapana: Formal invocation of Lord Ganesha, Kuldevta, and Navgraha deities for spiritual harmony.',
+    `Main ${pooja.name} Vidhi: Vedic Pandits perform prescribed Abhishek, Samagri अर्पण, and Shri Rudram / Dosh Shanti mantra chanting.`,
+    'Havan & Purnahuti: Offering of sacred herbs and ghee ahutis (as applicable to the ritual vidhi) followed by Vedic Aarti.',
+    'Blessings & Prasad: Devotees receive sanctified Prasad, Raksha Sutra, and completion confirmation.',
+  ];
 }
 
 /**
@@ -343,15 +429,19 @@ export function buildHowToSchema(pooja: {
   shortDescription: string;
   duration?: string;
   procedureSteps?: string[];
+  ritualDetails?: string;
+  categoryName?: string;
   featuredImage?: string;
   templeName?: string;
   city?: string;
 }) {
   const baseUrl = getBaseUrl();
   const pageUrl = `${baseUrl}/pooja/${pooja.slug}`;
-  const steps = pooja.procedureSteps || [];
+  const steps = getPoojaProcedureSteps(pooja);
 
   if (steps.length === 0) return null;
+
+  const isoDuration = parseDurationToIso8601(pooja.duration);
 
   return {
     '@context': 'https://schema.org',
@@ -359,7 +449,7 @@ export function buildHowToSchema(pooja: {
     '@id': `${pageUrl}/#howto`,
     name: `Vedic Vidhi & Steps for ${pooja.name}`,
     description: `Complete step-by-step Vedic ritual process for ${pooja.name} conducted at ${pooja.templeName || 'sacred Vedic sanctums'} in ${pooja.city || 'Ujjain'}.`,
-    totalTime: pooja.duration ? `PT3H` : 'PT3H',
+    ...(isoDuration ? { totalTime: isoDuration } : {}),
     image: pooja.featuredImage
       ? pooja.featuredImage.startsWith('http')
         ? pooja.featuredImage
@@ -399,13 +489,14 @@ export function buildTourSchema(tour: {
   const baseUrl = getBaseUrl();
   const pageUrl = `${baseUrl}/spiritual-tours/${tour.slug}`;
 
-  const defaultPrice = tour.price || 2500;
-  const minPrice = tour.packages?.length
-    ? Math.min(...tour.packages.map((p) => p.price))
-    : defaultPrice;
-  const maxPrice = tour.packages?.length
-    ? Math.max(...tour.packages.map((p) => p.price))
-    : defaultPrice * 3;
+  const validPackages = (tour.packages || []).filter((p) => Number(p.price) > 0);
+  const explicitPrice = Number(tour.price) > 0 ? Number(tour.price) : 0;
+  const minPrice = validPackages.length
+    ? Math.min(...validPackages.map((p) => Number(p.price)))
+    : explicitPrice;
+  const maxPrice = validPackages.length
+    ? Math.max(...validPackages.map((p) => Number(p.price)))
+    : explicitPrice;
 
   const image = tour.featuredImage
     ? tour.featuredImage.startsWith('http')
@@ -432,19 +523,23 @@ export function buildTourSchema(tour: {
         description: it.description,
       })),
     } : undefined,
-    offers: {
-      '@type': 'AggregateOffer',
-      priceCurrency: 'INR',
-      lowPrice: minPrice,
-      highPrice: maxPrice,
-      offerCount: tour.packages?.length || 1,
-      availability: 'https://schema.org/InStock',
-      seller: {
-        '@type': 'Organization',
-        name: 'Aastha Sey Raasta Seva',
-        url: baseUrl,
-      },
-    },
+    ...(minPrice > 0
+      ? {
+          offers: {
+            '@type': 'AggregateOffer',
+            priceCurrency: 'INR',
+            lowPrice: minPrice,
+            highPrice: maxPrice > 0 ? maxPrice : minPrice,
+            offerCount: validPackages.length || 1,
+            availability: 'https://schema.org/InStock',
+            seller: {
+              '@type': 'Organization',
+              name: 'Aastha Sey Raasta Seva',
+              url: baseUrl,
+            },
+          },
+        }
+      : {}),
     provider: {
       '@type': 'TravelAgency',
       name: 'Aastha Sey Raasta Seva',
@@ -521,5 +616,147 @@ export function buildBlogSchema(post: {
       '@type': 'WebPage',
       '@id': pageUrl,
     },
+  };
+}
+
+/**
+ * TouristAttraction Schema for Destination & Temple Guides
+ */
+export function buildDestinationSchema(dest: {
+  name: string;
+  slug: string;
+  shortDescription: string;
+  description?: string;
+  heroImage?: string;
+  placesToVisit?: string[];
+  state?: string;
+}) {
+  const baseUrl = getBaseUrl();
+  const pageUrl = `${baseUrl}/destinations/${dest.slug}`;
+  const imageUrl = dest.heroImage
+    ? dest.heroImage.startsWith('http')
+      ? dest.heroImage
+      : `${baseUrl}${dest.heroImage}`
+    : LOGO_URL;
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'TouristAttraction',
+    '@id': `${pageUrl}/#place`,
+    name: `${dest.name} Temple & Pilgrimage Guide`,
+    url: pageUrl,
+    image: imageUrl,
+    description: dest.shortDescription || dest.description,
+    touristType: ['Pilgrimage', 'Spiritual Traveler', 'Cultural Heritage'],
+    isAccessibleForFree: true,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: dest.name,
+      addressRegion: dest.state || 'Madhya Pradesh',
+      addressCountry: 'IN',
+    },
+    ...(dest.placesToVisit && dest.placesToVisit.length > 0
+      ? {
+          containsPlace: dest.placesToVisit.slice(0, 8).map((place) => ({
+            '@type': 'LandmarksOrHistoricalBuildings',
+            name: place,
+          })),
+        }
+      : {}),
+  };
+}
+
+/**
+ * WebPage / AboutPage / ContactPage Schema for Trust & Policy Hubs
+ */
+export function buildStaticPageSchema(opts: {
+  type: 'AboutPage' | 'ContactPage' | 'WebPage';
+  name: string;
+  path: string;
+  description: string;
+}) {
+  const baseUrl = getBaseUrl();
+  const url = `${baseUrl}${opts.path.startsWith('/') ? opts.path : `/${opts.path}`}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': opts.type,
+    '@id': `${url}/#webpage`,
+    url,
+    name: opts.name,
+    description: opts.description,
+    about: { '@id': `${baseUrl}/#organization` },
+  };
+}
+
+/**
+ * HowTo Schema for Booking & Sankalp Process (/how-it-works)
+ */
+export function buildHowItWorksSchema() {
+  const baseUrl = getBaseUrl();
+  const url = `${baseUrl}/how-it-works`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    '@id': `${url}/#howto`,
+    name: 'How to Book Vedic Poojas & Spiritual Tours in Ujjain',
+    description:
+      'Step-by-step guide to booking authentic Vedic Poojas, Gotra Sankalp, and pilgrimage tour arrangements with Aastha Sey Raasta Seva.',
+    step: [
+      {
+        '@type': 'HowToStep',
+        position: 1,
+        name: 'Share Enquiry or Birth Details',
+        text: 'Select your Pooja or Spiritual Yatra and submit preferred dates or optional birth details for Muhurat consultation.',
+      },
+      {
+        '@type': 'HowToStep',
+        position: 2,
+        name: 'Receive Muhurat & Arrangement Confirmation',
+        text: 'Our Ujjain coordinators confirm temple/ghat location, auspicious muhurat, samagri checklist, and transparent arrangement details.',
+      },
+      {
+        '@type': 'HowToStep',
+        position: 3,
+        name: 'Provide Family Gotra Sankalp Details',
+        text: 'Share participant full names and family Gotra for personalized Vedic Sankalp.',
+      },
+      {
+        '@type': 'HowToStep',
+        position: 4,
+        name: 'Attend In-Person or via Live Video Call',
+        text: 'Participate directly at Ujjain sacred shrines/Ramghat or join remotely via Live HD Video Sankalp.',
+      },
+      {
+        '@type': 'HowToStep',
+        position: 5,
+        name: 'Receive Sanctified Prasad',
+        text: 'Collect blessed Prasad in person or receive sealed Bhasma, Raksha Sutra, and Prasad via home courier.',
+      },
+    ],
+  };
+}
+
+/**
+ * Reusable VideoObject Schema Helper (use only for verified embedded videos)
+ */
+export function buildVideoObjectSchema(video: {
+  name: string;
+  description: string;
+  thumbnailUrl: string;
+  uploadDate: string;
+  contentUrl?: string;
+  embedUrl?: string;
+  duration?: string;
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: video.name,
+    description: video.description,
+    thumbnailUrl: video.thumbnailUrl,
+    uploadDate: video.uploadDate,
+    ...(video.contentUrl ? { contentUrl: video.contentUrl } : {}),
+    ...(video.embedUrl ? { embedUrl: video.embedUrl } : {}),
+    ...(video.duration ? { duration: video.duration } : {}),
   };
 }

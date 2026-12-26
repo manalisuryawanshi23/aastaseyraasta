@@ -32,8 +32,8 @@ import {
   buildPoojaServiceSchema,
   buildBreadcrumbSchema,
   buildFAQSchema,
-  buildLocalBusinessSchema,
   buildHowToSchema,
+  getPoojaProcedureSteps,
 } from '../utils/seoSchemas';
 import { getPoojaContextualDetails } from '../utils/poojaMeta';
 
@@ -121,6 +121,11 @@ export const PoojaDetailPage: React.FC<PoojaDetailPageProps> = ({ slug, onOpenBo
 
   const whoCanConsider = enrichedPooja.whoCanConsider;
 
+  const procedureSteps =
+    language === 'hi' && (enrichedPooja as any).hindiProcedureSteps?.length
+      ? (enrichedPooja as any).hindiProcedureSteps
+      : getPoojaProcedureSteps(enrichedPooja as any);
+
   const internalLinks: { anchor: string; link: string }[] =
     (enrichedPooja as any).internalLinks || [];
 
@@ -147,9 +152,8 @@ export const PoojaDetailPage: React.FC<PoojaDetailPageProps> = ({ slug, onOpenBo
   const faqSchema = buildFAQSchema(
     poojaFaqs.map((f) => ({ question: f.question, answer: f.answer }))
   );
-  const localBusinessSchema = buildLocalBusinessSchema(settings);
   const howToSchema = buildHowToSchema(pooja as any);
-  const jsonLd = [poojaSchema, breadcrumbSchema, faqSchema, localBusinessSchema, howToSchema].filter(Boolean);
+  const jsonLd = [poojaSchema, breadcrumbSchema, faqSchema, howToSchema].filter(Boolean);
 
   // ── INLINE MARKDOWN FORMATTER ─────────────────────────────────────────────
   const formatInlineMarkdown = (text: string): React.ReactNode => {
@@ -624,18 +628,44 @@ export const PoojaDetailPage: React.FC<PoojaDetailPageProps> = ({ slug, onOpenBo
       )}
 
       {/* ── 6. RITUAL DETAILS & PREPARATION ──────────────────────────────── */}
-      {(ritualDetails || (preparation && preparation.length > 0)) && (
+      {(ritualDetails || procedureSteps.length > 0 || (preparation && preparation.length > 0)) && (
         <section className="bg-[#F6F0E6] dark:bg-[#151312] py-16 border-b border-[#E6DBC8] dark:border-stone-800">
           <div className="max-w-4xl mx-auto px-4 space-y-8">
-            {ritualDetails && (
+            {(ritualDetails || procedureSteps.length > 0) && (
               <FadeIn direction="up">
                 <h2 className="text-2xl sm:text-3xl font-serif font-bold text-stone-900 dark:text-amber-100 border-b border-amber-200/50 dark:border-stone-800 pb-2 flex items-center gap-2">
                   <Flame className="w-5 h-5 text-amber-700 dark:text-amber-500 shrink-0" />
                   {language === 'hi' ? 'वैदिक पूजा विधि एवं मुख्य चरण' : 'Vedic Ritual Steps & Vidhi'}
                 </h2>
-                <p className="text-stone-700 dark:text-stone-300 text-sm sm:text-base leading-relaxed whitespace-pre-line mt-4">
-                  {ritualDetails}
-                </p>
+                {ritualDetails && (
+                  <p className="text-stone-700 dark:text-stone-300 text-sm sm:text-base leading-relaxed whitespace-pre-line mt-4">
+                    {ritualDetails}
+                  </p>
+                )}
+                {procedureSteps.length > 0 && (
+                  <ol className="mt-5 space-y-3 list-none">
+                    {procedureSteps.map((step: string, idx: number) => {
+                      const colonIdx = step.indexOf(':');
+                      const stepTitle = colonIdx > -1 ? step.slice(0, colonIdx).trim() : `Step ${idx + 1}`;
+                      const stepBody = colonIdx > -1 ? step.slice(colonIdx + 1).trim() : step;
+                      return (
+                        <li
+                          key={idx}
+                          id={`step-${idx + 1}`}
+                          className="flex items-start gap-3 bg-white dark:bg-[#1C1917] p-4 rounded-xl border border-stone-200/80 dark:border-stone-800"
+                        >
+                          <span className="w-7 h-7 rounded-full bg-amber-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
+                            {idx + 1}
+                          </span>
+                          <div className="text-xs sm:text-sm text-stone-700 dark:text-stone-300 leading-relaxed">
+                            <span className="font-bold text-stone-900 dark:text-amber-100">{stepTitle}: </span>
+                            <span>{formatInlineMarkdown(stepBody)}</span>
+                          </div>
+                        </li>
+                      );
+                    })}
+                  </ol>
+                )}
               </FadeIn>
             )}
             {preparation && preparation.length > 0 && (

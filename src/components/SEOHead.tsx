@@ -6,6 +6,7 @@ import {
 } from '../utils/seoSchemas';
 import { formatTitleWithBrand } from '../utils/seoTitles';
 import { StoreService } from '../services/store';
+import { useLanguage } from '../context/LanguageContext';
 
 interface SEOHeadProps {
   title?: string;
@@ -30,6 +31,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
   noindex = false,
   jsonLd,
 }) => {
+  const { language } = useLanguage();
   const formattedTitle = formatTitleWithBrand(title);
 
   useEffect(() => {
@@ -49,7 +51,17 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
 
     const origin = typeof window !== 'undefined' ? window.location.origin : 'https://aasthasaysrasta.com';
     const rawCurrentUrl = canonicalUrl || (typeof window !== 'undefined' ? window.location.href.split('?')[0] : origin);
-    const currentUrl = normalizeCanonicalUrl(rawCurrentUrl);
+    const normalizedEnUrl = normalizeCanonicalUrl(rawCurrentUrl);
+    const enUrlObj = new URL(normalizedEnUrl);
+    const enPathname = enUrlObj.pathname === '/hi'
+      ? '/'
+      : enUrlObj.pathname.startsWith('/hi/')
+      ? enUrlObj.pathname.slice(3)
+      : enUrlObj.pathname;
+    const enHref = `${enUrlObj.origin}${enPathname}`;
+    const hiHref = `${enUrlObj.origin}${enPathname === '/' ? '/hi' : `/hi${enPathname}`}`;
+    const isHiRoute = typeof window !== 'undefined' && (window.location.pathname === '/hi' || window.location.pathname.startsWith('/hi/'));
+    const currentUrl = isHiRoute || language === 'hi' ? hiHref : enHref;
 
     // Resolve absolute image URL for Social Media previews (WhatsApp, Facebook, Twitter, LinkedIn, iMessage)
     const resolveImageUrl = (img?: string): string => {
@@ -100,7 +112,8 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
     setMeta('property', 'og:description', description);
     setMeta('property', 'og:type', ogType);
     setMeta('property', 'og:url', currentUrl);
-    setMeta('property', 'og:locale', 'en_IN');
+    setMeta('property', 'og:locale', language === 'hi' ? 'hi_IN' : 'en_IN');
+    setMeta('property', 'og:locale:alternate', language === 'hi' ? 'en_IN' : 'hi_IN');
     setMeta('property', 'og:image', resolvedOgImage);
     setMeta('property', 'og:image:secure_url', resolvedOgImage.replace(/^http:/, 'https:'));
     setMeta('property', 'og:image:type', mimeType);
@@ -126,6 +139,25 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
       document.head.appendChild(linkCanonical);
     }
     linkCanonical.setAttribute('href', currentUrl);
+
+    // Reciprocal hreflang alternate link tags for indexable pages
+    const setHreflang = (code: string, href: string) => {
+      let el = document.querySelector(`link[rel="alternate"][hreflang="${code}"]`);
+      if (noindex) {
+        if (el) el.remove();
+        return;
+      }
+      if (!el) {
+        el = document.createElement('link');
+        el.setAttribute('rel', 'alternate');
+        el.setAttribute('hreflang', code);
+        document.head.appendChild(el);
+      }
+      el.setAttribute('href', href);
+    };
+    setHreflang('en-IN', enHref);
+    setHreflang('hi-IN', hiHref);
+    setHreflang('x-default', enHref);
 
     // Dynamic JSON-LD Schema Graph
     const settings = StoreService.getSettings();
@@ -178,7 +210,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
       document.head.appendChild(scriptJsonLd);
     }
     scriptJsonLd.textContent = JSON.stringify(fullGraphSchema, null, 2);
-  }, [title, description, keywords, canonicalUrl, ogImage, ogImageAlt, ogType, noindex, jsonLd]);
+  }, [title, description, keywords, canonicalUrl, ogImage, ogImageAlt, ogType, noindex, jsonLd, language]);
 
   return null;
 };

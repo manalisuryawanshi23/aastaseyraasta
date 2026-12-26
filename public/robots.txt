@@ -5,4 +5,29 @@ Disallow: /dashboard
 Disallow: /api/
 Disallow: /saved-items
 
+# AI Search & Retrieval Crawlers (Explicitly Permitted for Answer Engine Citations)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 Sitemap: https://aasthasaysrasta.com/sitemap.xml

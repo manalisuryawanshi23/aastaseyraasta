@@ -12,7 +12,7 @@ import {
   MapPin, Landmark, Car, Sparkles, Compass, MessageSquare,
   ChevronRight, Train, Plane
 } from 'lucide-react';
-import { buildBreadcrumbSchema } from '../utils/seoSchemas';
+import { buildBreadcrumbSchema, buildDestinationSchema } from '../utils/seoSchemas';
 import { buildWhatsAppUrl } from '../utils/whatsapp';
 import { DESTINATION_FAQS } from '../data/destinationFAQs';
 
@@ -121,11 +121,26 @@ export const DestinationDetailPage: React.FC<DestinationDetailPageProps> = ({ sl
   const destPlacesToVisit: string[] = localize(dest, 'placesToVisit', 'hindiPlacesToVisit') || dest.placesToVisit || [];
   const destTravelInfo = localize(dest, 'travelInformation', 'hindiTravelInformation') || dest.travelInformation || '';
 
-  const relatedPoojas = StoreService.getPoojas().filter(
-    (p) => p.city?.toLowerCase() === dest.name.toLowerCase()
-  );
+  const isUjjainDest = dest.slug.includes('ujjain');
+  const destSlugKey = dest.slug.split('-temple')[0];
+  const allPoojas = StoreService.getPoojas();
+  const matchedDirectPoojas = allPoojas.filter((p) => {
+    const cityLow = (p.city || '').toLowerCase();
+    const templeLow = `${p.templeName || ''} ${p.name || ''} ${p.slug || ''}`.toLowerCase();
+    if (dest.slug === 'ujjain') return cityLow === 'ujjain';
+    if (isUjjainDest) return templeLow.includes(destSlugKey.replace('-', ' ')) || templeLow.includes(destSlugKey);
+    return cityLow === dest.name.toLowerCase();
+  });
+  const relatedPoojas = matchedDirectPoojas.length > 0
+    ? matchedDirectPoojas
+    : isUjjainDest
+    ? allPoojas.filter((p) => p.city?.toLowerCase() === 'ujjain').slice(0, 6)
+    : [];
   const relatedTours = StoreService.getTours().filter((t) =>
-    t.destinations?.some((d: string) => d.toLowerCase().includes(dest.name.toLowerCase()))
+    t.destinations?.some((d: string) =>
+      d.toLowerCase().includes(dest.name.toLowerCase()) ||
+      (isUjjainDest && d.toLowerCase().includes('ujjain'))
+    )
   );
 
   // FAQs: destination-specific first, then generic fallback
@@ -253,6 +268,7 @@ export const DestinationDetailPage: React.FC<DestinationDetailPageProps> = ({ sl
     })),
   };
 
+  const destinationSchema = buildDestinationSchema(dest as any);
   const heroStyle = {
     backgroundImage: `linear-gradient(rgba(58, 21, 24, 0.91), rgba(58, 21, 24, 0.93)), url("${(dest.heroImage || '/assets/images/header_bg_spiritual_1786196057015.jpg').replace(/^\/(?:src|public)\/assets\//, '/assets/')}")`,
   };
@@ -272,7 +288,7 @@ export const DestinationDetailPage: React.FC<DestinationDetailPageProps> = ({ sl
         canonicalUrl={dest.canonicalUrl || `https://aasthasaysrasta.com/destinations/${dest.slug}`}
         ogImage={dest.heroImage}
         ogImageAlt={`${dest.name} Sacred Temple & Shrine`}
-        jsonLd={[breadcrumbSchema, faqSchema]}
+        jsonLd={[destinationSchema, breadcrumbSchema, faqSchema]}
       />
 
       {/* ── 1. BREADCRUMB BAR ── */}
