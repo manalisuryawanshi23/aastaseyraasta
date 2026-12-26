@@ -3788,9 +3788,23 @@ Sitemap: ${baseUrl}/sitemap.xml
     };
   }
 
+  const CORE_HINDI_AEO_PATHS = new Set(['/', '/pooja-services', '/faq']);
+
   function renderHtmlWithMeta(templateHtml: string, reqPath: string, catalog: LiveCatalog): { html: string; status: number } {
     const meta = getRouteMetadata(reqPath, catalog);
     let html = templateHtml;
+
+    const cleanRawReq = reqPath.length > 1 && reqPath.endsWith('/') ? reqPath.slice(0, -1) : reqPath;
+    const isHiReq = cleanRawReq === '/hi' || cleanRawReq.startsWith('/hi/');
+    const innerEnPath = isHiReq ? (cleanRawReq === '/hi' ? '/' : cleanRawReq.slice(3)) : (cleanRawReq || '/');
+    const isCoreBilingualPair = CORE_HINDI_AEO_PATHS.has(innerEnPath);
+
+    // Non-core /hi/* pages remain usable for devotees via browser rendering, but carry noindex + EN canonical so mixed Hindi/EN bodies are not indexed
+    const effectiveRobots =
+      isHiReq && !isCoreBilingualPair && meta.isKnownRoute
+        ? 'noindex, follow'
+        : meta.robots || 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1';
+    const effectiveCanonical = isHiReq && !isCoreBilingualPair ? meta.enUrl : meta.canonicalUrl;
 
     // Set <html lang="en|hi"> dynamically per route language
     html = html.replace(/<html\b([^>]*?)\blang=["'][^"']*["']/i, `<html$1lang="${meta.lang}"`);
@@ -3817,25 +3831,24 @@ Sitemap: ${baseUrl}/sitemap.xml
     }
 
     // Replace or inject meta robots
-    const robotsContent = meta.robots || 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1';
     if (html.includes('<meta name="robots"')) {
       html = html.replace(
         /<meta\s+name=["']robots["']\s+content=["'][^"']*["']\s*\/?>/i,
-        `<meta name="robots" content="${robotsContent}" />`
+        `<meta name="robots" content="${effectiveRobots}" />`
       );
     } else {
-      html = html.replace('</head>', `    <meta name="robots" content="${robotsContent}" />\n  </head>`);
+      html = html.replace('</head>', `    <meta name="robots" content="${effectiveRobots}" />\n  </head>`);
     }
 
-    // Inject canonical link tag & reciprocal hreflang links (indexable routes only)
-    const canonicalTag = `    <link rel="canonical" href="${meta.canonicalUrl}" />\n`;
+    // Inject canonical link tag & reciprocal hreflang links (core bilingual AEO pairs only)
+    const canonicalTag = `    <link rel="canonical" href="${effectiveCanonical}" />\n`;
     if (html.includes('<link rel="canonical"')) {
       html = html.replace(/<link\s+rel=["']canonical["']\s+href=["'][^"']*["']\s*\/?>/i, canonicalTag.trim());
     } else {
       html = html.replace('</head>', `${canonicalTag}  </head>`);
     }
 
-    if (!meta.robots?.includes('noindex')) {
+    if (!effectiveRobots.includes('noindex') && isCoreBilingualPair) {
       const hreflangTags = [
         `    <link rel="alternate" hreflang="en-IN" href="${escapeHtml(meta.enUrl)}" />`,
         `    <link rel="alternate" hreflang="hi-IN" href="${escapeHtml(meta.hiUrl)}" />`,

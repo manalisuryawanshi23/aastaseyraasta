@@ -466,7 +466,8 @@ export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }
       if (!isUtility) {
         const cleanCur = curPath.length > 1 && curPath.endsWith('/') ? curPath.slice(0, -1) : curPath;
         const isCurrentlyHi = cleanCur === '/hi' || cleanCur.startsWith('/hi/');
-        if (lang === 'hi' && !isCurrentlyHi) {
+        const coreHiRoutes = new Set(['/', '/pooja-services', '/faq']);
+        if (lang === 'hi' && !isCurrentlyHi && coreHiRoutes.has(cleanCur)) {
           const nextPath = cleanCur === '/' ? '/hi' : `/hi${cleanCur}`;
           window.history.pushState({}, '', nextPath + window.location.search);
           window.dispatchEvent(new CustomEvent('aastha:locationchange'));

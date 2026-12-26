@@ -9355,6 +9355,7 @@ function generateSitemapXml(customBaseUrl, overrides) {
       });
     }
   });
+  const CORE_HINDI_AEO_PATHS = /* @__PURE__ */ new Set(["/", "/pooja-services", "/faq"]);
   const seen = /* @__PURE__ */ new Set();
   const urls = [];
   for (const entry of baseEntries) {
@@ -9366,13 +9367,15 @@ function generateSitemapXml(customBaseUrl, overrides) {
       changefreq: entry.changefreq,
       priority: entry.priority
     });
-    const hiPath = entry.path === "/" ? "/hi" : `/hi${entry.path}`;
-    urls.push({
-      loc: `${BASE_URL2}${hiPath}`,
-      lastmod: entry.lastmod,
-      changefreq: entry.changefreq,
-      priority: entry.priority === "1.0" ? "0.9" : entry.priority
-    });
+    if (CORE_HINDI_AEO_PATHS.has(entry.path)) {
+      const hiPath = entry.path === "/" ? "/hi" : `/hi${entry.path}`;
+      urls.push({
+        loc: `${BASE_URL2}${hiPath}`,
+        lastmod: entry.lastmod,
+        changefreq: entry.changefreq,
+        priority: entry.priority === "1.0" ? "0.9" : entry.priority
+      });
+    }
   }
   let xml = `<?xml version="1.0" encoding="UTF-8"?>
 `;
@@ -14559,9 +14562,16 @@ Sitemap: ${baseUrl}/sitemap.xml
       isKnownRoute: false
     };
   }
+  const CORE_HINDI_AEO_PATHS = /* @__PURE__ */ new Set(["/", "/pooja-services", "/faq"]);
   function renderHtmlWithMeta(templateHtml, reqPath, catalog) {
     const meta = getRouteMetadata(reqPath, catalog);
     let html = templateHtml;
+    const cleanRawReq = reqPath.length > 1 && reqPath.endsWith("/") ? reqPath.slice(0, -1) : reqPath;
+    const isHiReq = cleanRawReq === "/hi" || cleanRawReq.startsWith("/hi/");
+    const innerEnPath = isHiReq ? cleanRawReq === "/hi" ? "/" : cleanRawReq.slice(3) : cleanRawReq || "/";
+    const isCoreBilingualPair = CORE_HINDI_AEO_PATHS.has(innerEnPath);
+    const effectiveRobots = isHiReq && !isCoreBilingualPair && meta.isKnownRoute ? "noindex, follow" : meta.robots || "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1";
+    const effectiveCanonical = isHiReq && !isCoreBilingualPair ? meta.enUrl : meta.canonicalUrl;
     html = html.replace(/<html\b([^>]*?)\blang=["'][^"']*["']/i, `<html$1lang="${meta.lang}"`);
     html = html.replace(/<title>.*?<\/title>/i, `<title>${escapeHtml(meta.title)}</title>`);
     html = html.replace(
@@ -14579,24 +14589,23 @@ Sitemap: ${baseUrl}/sitemap.xml
   </head>`);
       }
     }
-    const robotsContent = meta.robots || "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1";
     if (html.includes('<meta name="robots"')) {
       html = html.replace(
         /<meta\s+name=["']robots["']\s+content=["'][^"']*["']\s*\/?>/i,
-        `<meta name="robots" content="${robotsContent}" />`
+        `<meta name="robots" content="${effectiveRobots}" />`
       );
     } else {
-      html = html.replace("</head>", `    <meta name="robots" content="${robotsContent}" />
+      html = html.replace("</head>", `    <meta name="robots" content="${effectiveRobots}" />
   </head>`);
     }
-    const canonicalTag = `    <link rel="canonical" href="${meta.canonicalUrl}" />
+    const canonicalTag = `    <link rel="canonical" href="${effectiveCanonical}" />
 `;
     if (html.includes('<link rel="canonical"')) {
       html = html.replace(/<link\s+rel=["']canonical["']\s+href=["'][^"']*["']\s*\/?>/i, canonicalTag.trim());
     } else {
       html = html.replace("</head>", `${canonicalTag}  </head>`);
     }
-    if (!meta.robots?.includes("noindex")) {
+    if (!effectiveRobots.includes("noindex") && isCoreBilingualPair) {
       const hreflangTags = [
         `    <link rel="alternate" hreflang="en-IN" href="${escapeHtml(meta.enUrl)}" />`,
         `    <link rel="alternate" hreflang="hi-IN" href="${escapeHtml(meta.hiUrl)}" />`,

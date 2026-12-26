@@ -61,7 +61,9 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
     const enHref = `${enUrlObj.origin}${enPathname}`;
     const hiHref = `${enUrlObj.origin}${enPathname === '/' ? '/hi' : `/hi${enPathname}`}`;
     const isHiRoute = typeof window !== 'undefined' && (window.location.pathname === '/hi' || window.location.pathname.startsWith('/hi/'));
-    const currentUrl = isHiRoute || language === 'hi' ? hiHref : enHref;
+    const coreHiRoutes = new Set(['/', '/pooja-services', '/faq']);
+    const isCoreBilingualPair = coreHiRoutes.has(enPathname);
+    const currentUrl = (isHiRoute || language === 'hi') && isCoreBilingualPair ? hiHref : enHref;
 
     // Resolve absolute image URL for Social Media previews (WhatsApp, Facebook, Twitter, LinkedIn, iMessage)
     const resolveImageUrl = (img?: string): string => {
@@ -140,10 +142,10 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
     }
     linkCanonical.setAttribute('href', currentUrl);
 
-    // Reciprocal hreflang alternate link tags for indexable pages
+    // Reciprocal hreflang alternate link tags for core bilingual AEO pages only
     const setHreflang = (code: string, href: string) => {
       let el = document.querySelector(`link[rel="alternate"][hreflang="${code}"]`);
-      if (noindex) {
+      if (noindex || !isCoreBilingualPair) {
         if (el) el.remove();
         return;
       }

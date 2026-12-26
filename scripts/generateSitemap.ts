@@ -130,7 +130,11 @@ export function generateSitemapXml(customBaseUrl?: string, overrides?: SitemapOv
     }
   });
 
-  // Dedupe paths and include reciprocal Hindi (/hi) URLs for primary, pooja, tour, destination, blog & trust pages
+  // Only include core Hindi AEO hubs that have verified full Hindi SSR content (/hi, /hi/pooja-services, /hi/faq).
+  // Remaining pages stay accessible in Hindi for users via UI language toggle without inflating sitemap with mixed-language URLs.
+  const CORE_HINDI_AEO_PATHS = new Set(['/', '/pooja-services', '/faq']);
+
+  // Dedupe paths and emit clean canonical sitemap entries
   const seen = new Set<string>();
   const urls: SitemapUrl[] = [];
   for (const entry of baseEntries) {
@@ -142,13 +146,15 @@ export function generateSitemapXml(customBaseUrl?: string, overrides?: SitemapOv
       changefreq: entry.changefreq,
       priority: entry.priority,
     });
-    const hiPath = entry.path === '/' ? '/hi' : `/hi${entry.path}`;
-    urls.push({
-      loc: `${BASE_URL}${hiPath}`,
-      lastmod: entry.lastmod,
-      changefreq: entry.changefreq,
-      priority: entry.priority === '1.0' ? '0.9' : entry.priority,
-    });
+    if (CORE_HINDI_AEO_PATHS.has(entry.path)) {
+      const hiPath = entry.path === '/' ? '/hi' : `/hi${entry.path}`;
+      urls.push({
+        loc: `${BASE_URL}${hiPath}`,
+        lastmod: entry.lastmod,
+        changefreq: entry.changefreq,
+        priority: entry.priority === '1.0' ? '0.9' : entry.priority,
+      });
+    }
   }
 
   // Build Google Search Console compliant XML document
