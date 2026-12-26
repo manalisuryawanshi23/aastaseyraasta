@@ -9473,7 +9473,7 @@ function buildLocalBusinessSchema(customSettings) {
       `${baseUrl}/assets/images/pooja_rudrabhishek_1786196070818.jpg`
     ],
     description: "Certified Gurukul Brahmins & Vedic Acharyas in Ujjain providing authentic Mahakaleshwar Rudrabhishek, Mangalnath Bhat Pooja, Kaal Sarp Dosh Shanti, Pitru Dosh Narayan Bali, Baglamukhi Havan at Nalkheda, and spiritual pilgrimage yatra packages across Madhya Pradesh.",
-    disambiguatingDescription: "Official spiritual seva platform of Aastha Sey Raasta Seva (https://aasthasaysrasta.com/) headquartered at 78 Manipark Way, Ujjain, MP - 456001. Independent coordination service, not affiliated with government temple committees or unrelated third-party domains.",
+    disambiguatingDescription: "Official spiritual seva platform of Aastha Sey Raasta Seva (https://aasthasaysrasta.com/) headquartered at 78 Manipark Way, Ujjain, MP - 456001. Independent coordination service, unrelated to third-party domains such as aastha.app.",
     telephone: phone,
     email,
     priceRange: "\u20B9500 - \u20B951000",
