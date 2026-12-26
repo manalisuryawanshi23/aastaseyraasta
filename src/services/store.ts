@@ -195,6 +195,10 @@ export function normalizeSiteSettings(settings: SiteSettings): SiteSettings {
 
   return {
     ...settings,
+    email:
+      !settings.email || settings.email === 'aasthaserasta@gmail.com'
+        ? 'aasthaseyrasta@gmail.com'
+        : settings.email,
     whatsappNumber: normalizeWhatsAppNumber(settings.whatsappNumber),
     googleBusinessProfile: isLegacyGoogleUrl(settings.googleBusinessProfile)
       ? VERIFIED_GOOGLE_BUSINESS_URL

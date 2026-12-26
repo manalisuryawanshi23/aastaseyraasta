@@ -51,7 +51,11 @@ export function buildLocalBusinessSchema(customSettings?: any) {
   const baseUrl = getBaseUrl();
   const phone = customSettings?.phone1 || '+91 9111099799';
   const altPhone = customSettings?.phone2 || '+91 9516355155';
-  const email = customSettings?.email || 'aasthaserasta@gmail.com';
+  const rawEmail = customSettings?.email;
+  const email =
+    !rawEmail || rawEmail === 'aasthaserasta@gmail.com'
+      ? 'aasthaseyrasta@gmail.com'
+      : rawEmail;
   const businessName = customSettings?.businessName || ORGANIZATION_NAME;
   const addressStr = customSettings?.address || '78 Manipark Way';
   const city = customSettings?.city || 'Ujjain';

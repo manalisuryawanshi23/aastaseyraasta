@@ -9,8 +9,8 @@ import crypto from 'crypto';
 import { fileURLToPath } from 'url';
 
 const resolvedFilename = typeof __filename !== 'undefined' ? __filename : '';
-const resolvedDirname = typeof __dirname !== 'undefined' 
-  ? __dirname 
+const resolvedDirname = typeof __dirname !== 'undefined'
+  ? __dirname
   : path.dirname(resolvedFilename || process.cwd());
 
 // Comprehensive multi-path .env loader for Hostinger / Passenger / local environments
@@ -451,11 +451,11 @@ async function startServer() {
       <circle cx="400" cy="400" r="140" fill="none" stroke="white" stroke-width="1"/>
       <circle cx="400" cy="400" r="60" fill="none" stroke="white" stroke-width="1"/>
       ${Array.from({ length: 16 }, (_, i) => {
-        const angle = (i / 16) * 2 * Math.PI;
-        const x1 = 400 + 60 * Math.cos(angle); const y1 = 400 + 60 * Math.sin(angle);
-        const x2 = 400 + 380 * Math.cos(angle); const y2 = 400 + 380 * Math.sin(angle);
-        return `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="white" stroke-width="0.5"/>`;
-      }).join('')}
+      const angle = (i / 16) * 2 * Math.PI;
+      const x1 = 400 + 60 * Math.cos(angle); const y1 = 400 + 60 * Math.sin(angle);
+      const x2 = 400 + 380 * Math.cos(angle); const y2 = 400 + 380 * Math.sin(angle);
+      return `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="white" stroke-width="0.5"/>`;
+    }).join('')}
     </svg>
   </div>
 
@@ -473,7 +473,7 @@ async function startServer() {
       For urgent queries, WhatsApp us at
       <a href="https://wa.me/919111099799">+91 91110 99799</a>
       or email
-      <a href="mailto:aasthaserasta@gmail.com">aasthaserasta@gmail.com</a>
+      <a href="mailto:aasthaseyrasta@gmail.com">aasthaseyrasta@gmail.com</a>
     </div>
   </div>
 </body>
@@ -556,7 +556,7 @@ async function startServer() {
           const rows = await query<any>('SELECT id, passcode, is_active FROM admin_users WHERE is_active = 1');
           const match = rows.find((r: any) => r.passcode && r.passcode === passcode);
           if (match) return next();
-        } catch {}
+        } catch { }
       }
     }
 
@@ -673,7 +673,10 @@ async function startServer() {
             phone2: row.phone2,
             whatsappNumber: normalizeWhatsAppNumber(row.whatsapp_number),
             emergencyHelpline: row.emergency_helpline,
-            email: row.email,
+            email:
+              !row.email || row.email === 'aasthaserasta@gmail.com'
+                ? 'aasthaseyrasta@gmail.com'
+                : row.email,
             address: row.address,
             city: row.city,
             state: row.state,
@@ -685,7 +688,7 @@ async function startServer() {
             socialYoutube: row.social_youtube,
             googleBusinessProfile:
               !row.google_business_profile ||
-              String(row.google_business_profile).includes('Mahakaleshwar')
+                String(row.google_business_profile).includes('Mahakaleshwar')
                 ? VERIFIED_GOOGLE_BUSINESS_URL
                 : row.google_business_profile,
             socialHandles: (row.social_handles_json ? JSON.parse(row.social_handles_json) : []).map((h: any) => {
@@ -945,7 +948,7 @@ async function startServer() {
     }
     const item = initialPoojas.find(
       (p) => p.slug === slug || p.id === slug || p.urlSlug === `/pooja/${slug}` || p.urlSlug === `/${slug}` ||
-      ((slug === 'pitru-dosh-shanti-narayan-bali-ujjain' || slug === 'narayan-bali-pooja-ujjain') && (p.id === 'pooja-narayan-bali' || p.slug.includes('narayan-bali')))
+        ((slug === 'pitru-dosh-shanti-narayan-bali-ujjain' || slug === 'narayan-bali-pooja-ujjain') && (p.id === 'pooja-narayan-bali' || p.slug.includes('narayan-bali')))
     );
     if (!item) return res.status(404).json({ success: false, message: 'Pooja not found' });
     res.json({ success: true, data: item });
@@ -962,7 +965,7 @@ async function startServer() {
       try {
         const rows = await query<any>('SELECT * FROM poojas WHERE id = ?', [cleanId]);
         if (rows.length > 0) existingRow = rows[0];
-      } catch (e) {}
+      } catch (e) { }
     }
     const initPooja = initialPoojas.find((ip) => ip.id === cleanId);
 
@@ -970,10 +973,10 @@ async function startServer() {
       p.name && String(p.name).trim() && String(p.name).trim() !== 'New Pooja Ritual'
         ? String(p.name).trim()
         : existingRow && existingRow.name && existingRow.name !== 'New Pooja Ritual'
-        ? existingRow.name
-        : initPooja
-        ? initPooja.name
-        : 'New Pooja Ritual';
+          ? existingRow.name
+          : initPooja
+            ? initPooja.name
+            : 'New Pooja Ritual';
 
     const fallbackSlug =
       name
@@ -986,35 +989,35 @@ async function startServer() {
       p.slug && String(p.slug).trim() && String(p.slug).trim() !== 'new-pooja-ritual'
         ? String(p.slug).trim().toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-|-$/g, '')
         : existingRow && existingRow.slug && existingRow.slug !== 'new-pooja-ritual'
-        ? existingRow.slug
-        : initPooja
-        ? initPooja.slug
-        : fallbackSlug;
+          ? existingRow.slug
+          : initPooja
+            ? initPooja.slug
+            : fallbackSlug;
 
     const hindiName =
       p.hindiName !== undefined
         ? String(p.hindiName)
         : existingRow
-        ? existingRow.hindi_name || ''
-        : initPooja
-        ? initPooja.hindiName || ''
-        : '';
+          ? existingRow.hindi_name || ''
+          : initPooja
+            ? initPooja.hindiName || ''
+            : '';
     const urlSlug =
       p.urlSlug && String(p.urlSlug).trim()
         ? String(p.urlSlug).trim()
         : existingRow && existingRow.url_slug
-        ? existingRow.url_slug
-        : initPooja && initPooja.urlSlug
-        ? initPooja.urlSlug
-        : `/pooja/${slug}`;
+          ? existingRow.url_slug
+          : initPooja && initPooja.urlSlug
+            ? initPooja.urlSlug
+            : `/pooja/${slug}`;
     const h1 =
       p.h1 && String(p.h1).trim()
         ? String(p.h1).trim()
         : existingRow && existingRow.h1
-        ? existingRow.h1
-        : initPooja && initPooja.h1
-        ? initPooja.h1
-        : name;
+          ? existingRow.h1
+          : initPooja && initPooja.h1
+            ? initPooja.h1
+            : name;
     const categoryId =
       p.categoryId || (existingRow ? existingRow.category_id : initPooja ? initPooja.categoryId : 'cat-temple');
     const categoryName =
@@ -1027,12 +1030,12 @@ async function startServer() {
       p.focusKeyword !== undefined && p.focusKeyword !== ''
         ? p.focusKeyword
         : p.primaryKeyword !== undefined
-        ? p.primaryKeyword
-        : existingRow
-        ? existingRow.primary_keyword
-        : initPooja
-        ? initPooja.focusKeyword || initPooja.primaryKeyword || ''
-        : '';
+          ? p.primaryKeyword
+          : existingRow
+            ? existingRow.primary_keyword
+            : initPooja
+              ? initPooja.focusKeyword || initPooja.primaryKeyword || ''
+              : '';
     const secondaryKeywords =
       p.secondaryKeywords || (existingRow && existingRow.secondary_keywords_json ? JSON.parse(existingRow.secondary_keywords_json) : initPooja ? initPooja.secondaryKeywords || [] : []);
     const searchIntent =
@@ -1409,7 +1412,7 @@ async function startServer() {
       try {
         const rows = await query<any>('SELECT * FROM tours WHERE id = ?', [cleanId]);
         if (rows.length > 0) existingRow = rows[0];
-      } catch (e) {}
+      } catch (e) { }
     }
     const initTour = initialTours.find((it) => it.id === cleanId);
 
@@ -1417,10 +1420,10 @@ async function startServer() {
       (t.name || t.title) && String(t.name || t.title).trim() && String(t.name || t.title).trim() !== 'New Spiritual Tour'
         ? String(t.name || t.title).trim()
         : existingRow && (existingRow.title || existingRow.name) && (existingRow.title !== 'New Spiritual Tour')
-        ? (existingRow.title || existingRow.name)
-        : initTour
-        ? (initTour.name || (initTour as any).title)
-        : 'New Spiritual Tour';
+          ? (existingRow.title || existingRow.name)
+          : initTour
+            ? (initTour.name || (initTour as any).title)
+            : 'New Spiritual Tour';
 
     const fallbackSlug =
       name
@@ -1433,10 +1436,10 @@ async function startServer() {
       t.slug && String(t.slug).trim() && String(t.slug).trim() !== 'new-spiritual-tour'
         ? String(t.slug).trim().toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-|-$/g, '')
         : existingRow && existingRow.slug && existingRow.slug !== 'new-spiritual-tour'
-        ? existingRow.slug
-        : initTour
-        ? initTour.slug
-        : fallbackSlug;
+          ? existingRow.slug
+          : initTour
+            ? initTour.slug
+            : fallbackSlug;
 
     const hindiTitle =
       t.hindiName || t.hindiTitle || (existingRow ? existingRow.hindi_title : initTour ? initTour.hindiName : '');
@@ -2376,7 +2379,7 @@ async function startServer() {
           if (r.follow_up_json) {
             try {
               followUpHistory = typeof r.follow_up_json === 'string' ? JSON.parse(r.follow_up_json) : r.follow_up_json;
-            } catch (e) {}
+            } catch (e) { }
           }
           return {
             id: r.id,
@@ -2628,7 +2631,7 @@ async function startServer() {
           let permissions = {};
           try {
             permissions = typeof u.permissions_json === 'string' ? JSON.parse(u.permissions_json) : (u.permissions_json || {});
-          } catch {}
+          } catch { }
           return {
             id: u.id,
             name: u.name,
@@ -2772,7 +2775,7 @@ async function startServer() {
           } else if (u.password_hash) {
             try {
               passMatch = bcrypt.compareSync(inputPass, u.password_hash);
-            } catch {}
+            } catch { }
           }
 
           return idMatch && passMatch;
@@ -2791,7 +2794,7 @@ async function startServer() {
           let permissions = {};
           try {
             permissions = typeof found.permissions_json === 'string' ? JSON.parse(found.permissions_json) : (found.permissions_json || {});
-          } catch {}
+          } catch { }
 
           return res.json({
             success: true,
@@ -2962,77 +2965,77 @@ async function startServer() {
       const formattedTours = Array.isArray(tRows) && tRows.length > 0 ? tRows.map(formatTourRow) : [];
       const formattedDests = Array.isArray(dRows) && dRows.length > 0
         ? dRows.map((d: any) => ({
-            id: d.id,
-            name: d.title || d.name,
-            hindiName: d.hindi_title || d.hindiName,
-            slug: d.slug,
-            shortDescription: d.description ? String(d.description).substring(0, 160) : '',
-            hindiShortDescription: d.hindi_description ? String(d.hindi_description).substring(0, 160) : '',
-            description: d.description || '',
-            hindiDescription: d.hindi_description || '',
-            heroImage: d.image || '/assets/images/header_bg_spiritual_1786196057015.jpg',
-            placesToVisit: d.key_attractions_json ? JSON.parse(d.key_attractions_json) : [],
-            hindiPlacesToVisit: d.hindi_key_attractions_json ? JSON.parse(d.hindi_key_attractions_json) : [],
-            temples: d.nearby_temples_json ? JSON.parse(d.nearby_temples_json) : [],
-            travelInformation: d.distance_from_center || '',
-            hindiTravelInformation: d.hindi_distance_from_center || '',
-            isFeatured: true,
-            isPublished: Boolean(d.is_published),
-            seoTitle: d.meta_title,
-            metaDescription: d.meta_description,
-            createdAt: d.created_at ? new Date(d.created_at).toISOString() : '2026-08-01T10:00:00Z',
-            updatedAt: d.updated_at ? new Date(d.updated_at).toISOString() : '2026-08-01T10:00:00Z',
-          }))
+          id: d.id,
+          name: d.title || d.name,
+          hindiName: d.hindi_title || d.hindiName,
+          slug: d.slug,
+          shortDescription: d.description ? String(d.description).substring(0, 160) : '',
+          hindiShortDescription: d.hindi_description ? String(d.hindi_description).substring(0, 160) : '',
+          description: d.description || '',
+          hindiDescription: d.hindi_description || '',
+          heroImage: d.image || '/assets/images/header_bg_spiritual_1786196057015.jpg',
+          placesToVisit: d.key_attractions_json ? JSON.parse(d.key_attractions_json) : [],
+          hindiPlacesToVisit: d.hindi_key_attractions_json ? JSON.parse(d.hindi_key_attractions_json) : [],
+          temples: d.nearby_temples_json ? JSON.parse(d.nearby_temples_json) : [],
+          travelInformation: d.distance_from_center || '',
+          hindiTravelInformation: d.hindi_distance_from_center || '',
+          isFeatured: true,
+          isPublished: Boolean(d.is_published),
+          seoTitle: d.meta_title,
+          metaDescription: d.meta_description,
+          createdAt: d.created_at ? new Date(d.created_at).toISOString() : '2026-08-01T10:00:00Z',
+          updatedAt: d.updated_at ? new Date(d.updated_at).toISOString() : '2026-08-01T10:00:00Z',
+        }))
         : [];
       const formattedBlogs = Array.isArray(bRows) && bRows.length > 0
         ? bRows.map((b: any) => ({
-            id: b.id,
-            title: b.title,
-            hindiTitle: b.hindi_title,
-            slug: b.slug,
-            author: b.author || 'Team Aastha Sey Raasta Seva',
-            category: b.category || 'Pooja Guides',
-            hindiCategory: b.hindi_category,
-            featuredImage: b.image,
-            featuredImageAlt: b.title,
-            excerpt: b.excerpt || '',
-            hindiExcerpt: b.hindi_excerpt,
-            content: b.content || '',
-            hindiContent: b.hindi_content,
-            tags: b.tags_json ? JSON.parse(b.tags_json) : [],
-            isFeatured: false,
-            isPublished: Boolean(b.is_published),
-            publishedAt: b.created_at ? new Date(b.created_at).toISOString() : undefined,
-            updatedAt: b.updated_at ? new Date(b.updated_at).toISOString() : undefined,
-            seoTitle: b.meta_title,
-            metaDescription: b.meta_description,
-          }))
+          id: b.id,
+          title: b.title,
+          hindiTitle: b.hindi_title,
+          slug: b.slug,
+          author: b.author || 'Team Aastha Sey Raasta Seva',
+          category: b.category || 'Pooja Guides',
+          hindiCategory: b.hindi_category,
+          featuredImage: b.image,
+          featuredImageAlt: b.title,
+          excerpt: b.excerpt || '',
+          hindiExcerpt: b.hindi_excerpt,
+          content: b.content || '',
+          hindiContent: b.hindi_content,
+          tags: b.tags_json ? JSON.parse(b.tags_json) : [],
+          isFeatured: false,
+          isPublished: Boolean(b.is_published),
+          publishedAt: b.created_at ? new Date(b.created_at).toISOString() : undefined,
+          updatedAt: b.updated_at ? new Date(b.updated_at).toISOString() : undefined,
+          seoTitle: b.meta_title,
+          metaDescription: b.meta_description,
+        }))
         : [];
       const formattedFaqs = Array.isArray(fRows) && fRows.length > 0
         ? fRows.map((f: any) => ({
-            id: f.id,
-            question: f.question,
-            hindiQuestion: f.hindi_question,
-            answer: f.answer,
-            hindiAnswer: f.hindi_answer,
-            category: f.category,
-            isPublished: Boolean(f.is_published),
-          }))
+          id: f.id,
+          question: f.question,
+          hindiQuestion: f.hindi_question,
+          answer: f.answer,
+          hindiAnswer: f.hindi_answer,
+          category: f.category,
+          isPublished: Boolean(f.is_published),
+        }))
         : [];
       const formattedTestimonials = Array.isArray(revRows) && revRows.length > 0
         ? revRows.map((r: any) => ({
-            id: r.id,
-            name: r.name || r.devotee_name || 'Devotee',
-            location: r.location || r.city || 'India',
-            city: r.city || r.location || 'India',
-            serviceName: r.service_name || 'Ujjain Pooja',
-            rating: Number(r.rating || 5),
-            testimonial: r.testimonial || r.comment || r.review || '',
-            comment: r.comment || r.testimonial || r.review || '',
-            isFeatured: Boolean(r.is_featured),
-            isPublished: Boolean(r.is_published),
-            createdAt: r.created_at ? new Date(r.created_at).toISOString() : new Date().toISOString(),
-          }))
+          id: r.id,
+          name: r.name || r.devotee_name || 'Devotee',
+          location: r.location || r.city || 'India',
+          city: r.city || r.location || 'India',
+          serviceName: r.service_name || 'Ujjain Pooja',
+          rating: Number(r.rating || 5),
+          testimonial: r.testimonial || r.comment || r.review || '',
+          comment: r.comment || r.testimonial || r.review || '',
+          isFeatured: Boolean(r.is_featured),
+          isPublished: Boolean(r.is_published),
+          createdAt: r.created_at ? new Date(r.created_at).toISOString() : new Date().toISOString(),
+        }))
         : [];
 
       const merged: LiveCatalog = {
@@ -3285,8 +3288,8 @@ Sitemap: ${baseUrl}/sitemap.xml
           Array.isArray(pooja.faqs) && pooja.faqs.length > 0
             ? pooja.faqs
             : Array.isArray((pooja as any).aeoQuestions) && (pooja as any).aeoQuestions.length > 0
-            ? (pooja as any).aeoQuestions
-            : faqSource.slice(0, 5);
+              ? (pooja as any).aeoQuestions
+              : faqSource.slice(0, 5);
         const faqList = rawFaqList.map((f: any) => ({
           question: isHi && f.hindiQuestion ? f.hindiQuestion : f.question,
           answer: isHi && f.hindiAnswer ? f.hindiAnswer : stripMd(f.answer),
@@ -3368,15 +3371,15 @@ Sitemap: ${baseUrl}/sitemap.xml
         const tourFaqs = (tour.faqs && tour.faqs.length > 0
           ? tour.faqs
           : [
-              {
-                question: `How long is ${tour.name}?`,
-                answer: `The ${tour.name} spans ${tour.duration || 'multiple days'} starting from ${tour.startingPoint || 'Ujjain'}.`,
-              },
-              {
-                question: `What places are covered in ${tour.name}?`,
-                answer: `Key stops include ${(tour.placesCovered || tour.destinations || []).slice(0, 6).join(', ')}.`,
-              },
-            ]
+            {
+              question: `How long is ${tour.name}?`,
+              answer: `The ${tour.name} spans ${tour.duration || 'multiple days'} starting from ${tour.startingPoint || 'Ujjain'}.`,
+            },
+            {
+              question: `What places are covered in ${tour.name}?`,
+              answer: `Key stops include ${(tour.placesCovered || tour.destinations || []).slice(0, 6).join(', ')}.`,
+            },
+          ]
         ).map((f: any) => ({ question: f.question, answer: stripMd(f.answer) }));
         const faqSchema = buildFAQSchema(tourFaqs);
 

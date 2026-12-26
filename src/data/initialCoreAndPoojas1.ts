@@ -19,7 +19,7 @@ export const initialSiteSettings: SiteSettings = {
   phone2: '+91 9516355155',
   whatsappNumber: '919516355155',
   emergencyHelpline: '+91 9111099799',
-  email: 'aasthaserasta@gmail.com',
+  email: 'aasthaseyrasta@gmail.com',
   address: '78 Manipark Way',
   city: 'Ujjain',
   state: 'Madhya Pradesh',

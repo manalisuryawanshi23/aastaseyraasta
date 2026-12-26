@@ -40,7 +40,7 @@ var initialSiteSettings = {
   phone2: "+91 9516355155",
   whatsappNumber: "919516355155",
   emergencyHelpline: "+91 9111099799",
-  email: "aasthaserasta@gmail.com",
+  email: "aasthaseyrasta@gmail.com",
   address: "78 Manipark Way",
   city: "Ujjain",
   state: "Madhya Pradesh",
@@ -9452,7 +9452,8 @@ function buildLocalBusinessSchema(customSettings) {
   const baseUrl = getBaseUrl();
   const phone = customSettings?.phone1 || "+91 9111099799";
   const altPhone = customSettings?.phone2 || "+91 9516355155";
-  const email = customSettings?.email || "aasthaserasta@gmail.com";
+  const rawEmail = customSettings?.email;
+  const email = !rawEmail || rawEmail === "aasthaserasta@gmail.com" ? "aasthaseyrasta@gmail.com" : rawEmail;
   const businessName = customSettings?.businessName || ORGANIZATION_NAME;
   const addressStr = customSettings?.address || "78 Manipark Way";
   const city = customSettings?.city || "Ujjain";
@@ -11719,7 +11720,7 @@ async function startServer() {
       For urgent queries, WhatsApp us at
       <a href="https://wa.me/919111099799">+91 91110 99799</a>
       or email
-      <a href="mailto:aasthaserasta@gmail.com">aasthaserasta@gmail.com</a>
+      <a href="mailto:aasthaseyrasta@gmail.com">aasthaseyrasta@gmail.com</a>
     </div>
   </div>
 </body>
@@ -11891,7 +11892,7 @@ async function startServer() {
             phone2: row.phone2,
             whatsappNumber: normalizeWhatsAppNumber(row.whatsapp_number),
             emergencyHelpline: row.emergency_helpline,
-            email: row.email,
+            email: !row.email || row.email === "aasthaserasta@gmail.com" ? "aasthaseyrasta@gmail.com" : row.email,
             address: row.address,
             city: row.city,
             state: row.state,
