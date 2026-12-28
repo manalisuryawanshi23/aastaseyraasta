@@ -187,31 +187,31 @@ async function startServer() {
     '/blog/omkareshwar-jyotirlinga-yatra-guide': '/blog/ujjain-to-omkareshwar-tour-itinerary-guide',
   };
 
+  const CORE_HINDI_AEO_PATHS = new Set(['/', '/pooja-services', '/faq']);
+
   function resolveCanonicalPath(rawPath: string): string {
     const cleanRaw = rawPath.length > 1 && rawPath.endsWith('/') ? rawPath.slice(0, -1) : rawPath;
     const isHi = cleanRaw === '/hi' || cleanRaw.startsWith('/hi/');
     const innerPath = isHi ? (cleanRaw === '/hi' ? '/' : cleanRaw.slice(3)) : cleanRaw;
+    const withOptionalHi = (target: string) =>
+      isHi && CORE_HINDI_AEO_PATHS.has(target) ? (target === '/' ? '/hi' : `/hi${target}`) : target;
 
     if (LEGACY_301_REDIRECTS[innerPath]) {
-      return isHi ? `/hi${LEGACY_301_REDIRECTS[innerPath]}` : LEGACY_301_REDIRECTS[innerPath];
+      return withOptionalHi(LEGACY_301_REDIRECTS[innerPath]);
     }
     if (innerPath.startsWith('/tour/')) {
-      const target = `/spiritual-tours/${innerPath.replace('/tour/', '')}`;
-      return isHi ? `/hi${target}` : target;
+      return withOptionalHi(`/spiritual-tours/${innerPath.replace('/tour/', '')}`);
     }
     if (innerPath.startsWith('/tours/')) {
-      const target = `/spiritual-tours/${innerPath.replace('/tours/', '')}`;
-      return isHi ? `/hi${target}` : target;
+      return withOptionalHi(`/spiritual-tours/${innerPath.replace('/tours/', '')}`);
     }
     if (innerPath.startsWith('/pooja-services/')) {
       const inner = innerPath.replace('/pooja-services/', '');
-      const resolved = resolveCanonicalPath(`/pooja/${inner}`);
-      return isHi ? `/hi${resolved}` : resolved;
+      return withOptionalHi(resolveCanonicalPath(`/pooja/${inner}`));
     }
     if (innerPath.startsWith('/poojas/')) {
       const inner = innerPath.replace('/poojas/', '');
-      const resolved = resolveCanonicalPath(`/pooja/${inner}`);
-      return isHi ? `/hi${resolved}` : resolved;
+      return withOptionalHi(resolveCanonicalPath(`/pooja/${inner}`));
     }
     if (innerPath.startsWith('/pooja/')) {
       const slug = innerPath.replace('/pooja/', '').trim();
@@ -225,22 +225,20 @@ async function startServer() {
             p.slug === `${slug}-dosh-shanti-ujjain`
         );
         if (fuzzyMatch) {
-          const target = `/pooja/${fuzzyMatch.slug}`;
-          return isHi ? `/hi${target}` : target;
+          return withOptionalHi(`/pooja/${fuzzyMatch.slug}`);
         }
       }
-      return cleanRaw;
+      return withOptionalHi(innerPath);
     }
 
     // Direct pooja slugs without /pooja/ prefix
     const slugCandidate = innerPath.replace(/^\//, '');
     const matchingPooja = initialPoojas.find((p) => p.slug === slugCandidate);
     if (matchingPooja) {
-      const target = `/pooja/${matchingPooja.slug}`;
-      return isHi ? `/hi${target}` : target;
+      return withOptionalHi(`/pooja/${matchingPooja.slug}`);
     }
 
-    return cleanRaw;
+    return withOptionalHi(innerPath || '/');
   }
 
   app.use((req, res, next) => {
@@ -3192,7 +3190,15 @@ Sitemap: ${baseUrl}/sitemap.xml
     const lang: 'en' | 'hi' = isHi ? 'hi' : 'en';
     const cleanPath = isHi ? (rawClean === '/hi' ? '/' : rawClean.slice(3)) : (rawClean || '/');
     const BASE = 'https://aasthasaysrasta.com';
-    const lp = (p: string) => (isHi ? (p === '/' ? '/hi' : `/hi${p}`) : p);
+    const lp = (p: string) => {
+      if (!isHi) return p;
+      const normalized = p === '' ? '/' : p;
+      return CORE_HINDI_AEO_PATHS.has(normalized)
+        ? normalized === '/'
+          ? '/hi'
+          : `/hi${normalized}`
+        : normalized;
+    };
     const makeBilingualUrls = (enPath: string) => {
       const normalizedEn = enPath === '' ? '/' : enPath;
       const enUrl = `${BASE}${normalizedEn}`;
@@ -3790,8 +3796,6 @@ Sitemap: ${baseUrl}/sitemap.xml
       isKnownRoute: false,
     };
   }
-
-  const CORE_HINDI_AEO_PATHS = new Set(['/', '/pooja-services', '/faq']);
 
   function renderHtmlWithMeta(templateHtml: string, reqPath: string, catalog: LiveCatalog): { html: string; status: number } {
     const meta = getRouteMetadata(reqPath, catalog);

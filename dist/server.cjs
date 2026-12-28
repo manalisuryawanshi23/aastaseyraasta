@@ -11478,30 +11478,28 @@ async function startServer() {
     "/blog/kaal-sarp-dosh-ujjain-complete-guide": "/blog/kaal-sarp-dosh-shanti-pooja-ujjain-guide",
     "/blog/omkareshwar-jyotirlinga-yatra-guide": "/blog/ujjain-to-omkareshwar-tour-itinerary-guide"
   };
+  const CORE_HINDI_AEO_PATHS = /* @__PURE__ */ new Set(["/", "/pooja-services", "/faq"]);
   function resolveCanonicalPath(rawPath) {
     const cleanRaw = rawPath.length > 1 && rawPath.endsWith("/") ? rawPath.slice(0, -1) : rawPath;
     const isHi = cleanRaw === "/hi" || cleanRaw.startsWith("/hi/");
     const innerPath = isHi ? cleanRaw === "/hi" ? "/" : cleanRaw.slice(3) : cleanRaw;
+    const withOptionalHi = (target) => isHi && CORE_HINDI_AEO_PATHS.has(target) ? target === "/" ? "/hi" : `/hi${target}` : target;
     if (LEGACY_301_REDIRECTS[innerPath]) {
-      return isHi ? `/hi${LEGACY_301_REDIRECTS[innerPath]}` : LEGACY_301_REDIRECTS[innerPath];
+      return withOptionalHi(LEGACY_301_REDIRECTS[innerPath]);
     }
     if (innerPath.startsWith("/tour/")) {
-      const target = `/spiritual-tours/${innerPath.replace("/tour/", "")}`;
-      return isHi ? `/hi${target}` : target;
+      return withOptionalHi(`/spiritual-tours/${innerPath.replace("/tour/", "")}`);
     }
     if (innerPath.startsWith("/tours/")) {
-      const target = `/spiritual-tours/${innerPath.replace("/tours/", "")}`;
-      return isHi ? `/hi${target}` : target;
+      return withOptionalHi(`/spiritual-tours/${innerPath.replace("/tours/", "")}`);
     }
     if (innerPath.startsWith("/pooja-services/")) {
       const inner = innerPath.replace("/pooja-services/", "");
-      const resolved = resolveCanonicalPath(`/pooja/${inner}`);
-      return isHi ? `/hi${resolved}` : resolved;
+      return withOptionalHi(resolveCanonicalPath(`/pooja/${inner}`));
     }
     if (innerPath.startsWith("/poojas/")) {
       const inner = innerPath.replace("/poojas/", "");
-      const resolved = resolveCanonicalPath(`/pooja/${inner}`);
-      return isHi ? `/hi${resolved}` : resolved;
+      return withOptionalHi(resolveCanonicalPath(`/pooja/${inner}`));
     }
     if (innerPath.startsWith("/pooja/")) {
       const slug = innerPath.replace("/pooja/", "").trim();
@@ -11511,19 +11509,17 @@ async function startServer() {
           (p) => p.slug === `${slug}-ujjain` || p.slug === `${slug}-pooja-ujjain` || p.slug === `${slug}-shanti-ujjain` || p.slug === `${slug}-dosh-shanti-ujjain`
         );
         if (fuzzyMatch) {
-          const target = `/pooja/${fuzzyMatch.slug}`;
-          return isHi ? `/hi${target}` : target;
+          return withOptionalHi(`/pooja/${fuzzyMatch.slug}`);
         }
       }
-      return cleanRaw;
+      return withOptionalHi(innerPath);
     }
     const slugCandidate = innerPath.replace(/^\//, "");
     const matchingPooja = initialPoojas.find((p) => p.slug === slugCandidate);
     if (matchingPooja) {
-      const target = `/pooja/${matchingPooja.slug}`;
-      return isHi ? `/hi${target}` : target;
+      return withOptionalHi(`/pooja/${matchingPooja.slug}`);
     }
-    return cleanRaw;
+    return withOptionalHi(innerPath || "/");
   }
   app.use((req, res, next) => {
     if (req.path.startsWith("/api/") || req.path.startsWith("/assets/") || req.path.startsWith("/src/assets/") || req.path.startsWith("/favicon") || req.path.endsWith(".ico") || req.path.endsWith(".png") || req.path.endsWith(".jpg") || req.path.endsWith(".jpeg") || req.path.endsWith(".webp") || req.path.endsWith(".svg") || req.path.endsWith(".js") || req.path.endsWith(".css") || req.path.endsWith(".xml") || req.path.endsWith(".txt")) {
@@ -14065,7 +14061,11 @@ Sitemap: ${baseUrl}/sitemap.xml
     const lang = isHi ? "hi" : "en";
     const cleanPath = isHi ? rawClean === "/hi" ? "/" : rawClean.slice(3) : rawClean || "/";
     const BASE = "https://aasthasaysrasta.com";
-    const lp = (p) => isHi ? p === "/" ? "/hi" : `/hi${p}` : p;
+    const lp = (p) => {
+      if (!isHi) return p;
+      const normalized = p === "" ? "/" : p;
+      return CORE_HINDI_AEO_PATHS.has(normalized) ? normalized === "/" ? "/hi" : `/hi${normalized}` : normalized;
+    };
     const makeBilingualUrls = (enPath) => {
       const normalizedEn = enPath === "" ? "/" : enPath;
       const enUrl = `${BASE}${normalizedEn}`;
@@ -14563,7 +14563,6 @@ Sitemap: ${baseUrl}/sitemap.xml
       isKnownRoute: false
     };
   }
-  const CORE_HINDI_AEO_PATHS = /* @__PURE__ */ new Set(["/", "/pooja-services", "/faq"]);
   function renderHtmlWithMeta(templateHtml, reqPath, catalog) {
     const meta = getRouteMetadata(reqPath, catalog);
     let html = templateHtml;

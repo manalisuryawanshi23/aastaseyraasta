@@ -81,12 +81,15 @@ export default function App() {
       ) {
         const url = new URL(target.href);
         let nextPathname = url.pathname;
+        const coreHiRoutes = new Set(['/', '/pooja-services', '/faq']);
         const isHiRoute = currentPath === '/hi' || currentPath.startsWith('/hi/');
+        const normalizedNext = nextPathname.length > 1 && nextPathname.endsWith('/') ? nextPathname.slice(0, -1) : nextPathname;
         const skipHiPrefix =
           nextPathname.startsWith('/hi') ||
           nextPathname.startsWith('/admin') ||
           nextPathname.startsWith('/dashboard') ||
-          nextPathname.startsWith('/assets');
+          nextPathname.startsWith('/assets') ||
+          !coreHiRoutes.has(normalizedNext);
         if (isHiRoute && !skipHiPrefix && !target.hasAttribute('data-no-hi-prefix')) {
           nextPathname = nextPathname === '/' ? '/hi' : `/hi${nextPathname}`;
         }
