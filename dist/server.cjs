@@ -999,6 +999,7 @@ Organizing a Bhat Pooja at Mangalnath Temple through Aastha Sey Raasta Seva offe
     ],
     internalLinks: [
       { anchor: "Bhat Pooja at Angareshwar", link: "/pooja/bhat-pooja-angareshwar-ujjain", reason: "Alternative Mars riverbank Bhat Pooja." },
+      { anchor: "Kumbh Vivah Pooja", link: "/pooja/kumbh-vivah-ujjain", reason: "Symbolic marriage remedy for Manglik brides." },
       { anchor: "Angarak Dosh Pooja", link: "/pooja/angarak-dosh-pooja-ujjain", reason: "Mars-Rahu Dosh Shanti ritual." },
       { anchor: "Rudrabhishek Pooja", link: "/pooja/rudrabhishek-pooja-ujjain", reason: "Core Shiva worship service." },
       { anchor: "Navgraha Shanti Pooja", link: "/pooja/navgraha-shanti-pooja-ujjain", reason: "Comprehensive 9-planet pacification." },
@@ -1111,6 +1112,7 @@ Arranging an angarak dosh pooja in ujjain connects pilgrims with experienced, Ve
     internalLinks: [
       { anchor: "Bhat Pooja at Angareshwar", link: "/pooja/bhat-pooja-angareshwar-ujjain", reason: "Mars riverbank Bhat Pooja service." },
       { anchor: "Bhat Pooja at Mangalnath", link: "/pooja/bhat-pooja-mangalnath-ujjain", reason: "Mars birthplace Bhat Pooja ritual." },
+      { anchor: "Kumbh Vivah Pooja", link: "/pooja/kumbh-vivah-ujjain", reason: "Manglik Dosh symbolic marriage sanskar for brides." },
       { anchor: "Navgraha Shanti Pooja", link: "/pooja/navgraha-shanti-pooja-ujjain", reason: "Comprehensive 9-planet pacification." },
       { anchor: "Grahan Dosh Pooja", link: "/pooja/grahan-dosh-pooja-ujjain", reason: "Sun-Moon eclipse Dosh remedy." },
       { anchor: "Kaal Sarp Dosh Pooja", link: "/pooja/kaal-sarp-dosh-shanti-ujjain", reason: "Major Rahu-Ketu planetary Shanti." }
@@ -2704,6 +2706,8 @@ Organizing a santan gopal jaap in ujjain through Aastha Sey Raasta Seva ensures 
       { question: "What benefits are traditionally associated with this jaap?", answer: "Traditional benefits include seeking progeny blessings, pregnancy protection, addressing 5th house astrological hurdles, and family joy." }
     ],
     internalLinks: [
+      { anchor: "108 Santan Gopal Sahastranama", link: "/pooja/108-santan-gopal-sahastranama-ujjain", reason: "108 recitations of 1,000 Bal Gopal names." },
+      { anchor: "108 Vishnu Sahastranama Path", link: "/pooja/108-vishnu-sahastranama-path-ujjain", reason: "Vaishnava peace & Guru pacification recitation." },
       { anchor: "Rudrabhishek Pooja", link: "/pooja/rudrabhishek-pooja-ujjain", reason: "Core Shiva Abhishek service." },
       { anchor: "Navgraha Shanti Pooja", link: "/pooja/navgraha-shanti-pooja-ujjain", reason: "Comprehensive 9-planet pacification." },
       { anchor: "108 Shri Sukt Path", link: "/pooja/108-shri-sukt-path-ujjain", reason: "Financial Lakshmi grace worship." },
@@ -3072,6 +3076,11 @@ Arranging a 108 vishnu sahastranama path in ujjain through Aastha Sey Raasta Sev
       { question: "Who can consider performing this path?", answer: "Families seeking mental peace, household harmony, educational focus, and relief from Jupiter (Guru) planetary afflictions in their horoscopes." },
       { question: "What does Aastha Sey Raasta Seva provide for this ceremony?", answer: "We provide complete ritual management including learned Vedic Pandits, venue setup at Sandipani Ashram or Gopal Mandir, complete Tulsi and Havan samagri, and personal Gotra Sankalp." }
     ],
+    internalLinks: [
+      { anchor: "108 Santan Gopal Sahastranama", link: "/pooja/108-santan-gopal-sahastranama-ujjain", reason: "Related Bal Gopal 1,000-names Vaishnava path." },
+      { anchor: "Santan Gopal Jaap & Path", link: "/pooja/santan-gopal-jaap-path-ujjain", reason: "Bal Krishna progeny & 5th house pacification." },
+      { anchor: "Navgraha Shanti Pooja", link: "/pooja/navgraha-shanti-pooja-ujjain", reason: "9-planet astrological pacification." }
+    ],
     duration: "3 Hours",
     priceType: "Custom / On Request",
     featuredImage: "/assets/images/108-vishnu-sahastranama-path-ujjain.webp",
@@ -3238,6 +3247,11 @@ Organizing 108 santan gopal sahastranama in ujjain through Aastha Sey Raasta Sev
       { question: "Who should consider performing this path?", answer: "Couples seeking divine blessings for conceiving a child, expectant parents praying for healthy birth, and individuals addressing 5th house astrological hurdles." },
       { question: "What does Aastha Sey Raasta Seva provide for this service?", answer: "We handle complete ritual management including qualified Vedic Pandits, Makhan-Misri, Tulsi leaves, Havan samagri, and joint husband-wife Gotra Sankalp." }
     ],
+    internalLinks: [
+      { anchor: "Santan Gopal Jaap & Path", link: "/pooja/santan-gopal-jaap-path-ujjain", reason: "Focused Santan Gopal mantra jaap service." },
+      { anchor: "108 Vishnu Sahastranama Path", link: "/pooja/108-vishnu-sahastranama-path-ujjain", reason: "108 Vaishnava Sahastranama path at Sandipani Ashram." },
+      { anchor: "1.25 Lakh Mahalaxmi Beez Mantra Jaap", link: "/pooja/1-25-lakh-mahalaxmi-beez-mantra-jaap-ujjain", reason: "Sacred prosperity & family Anushthan." }
+    ],
     duration: "3 Hours",
     priceType: "Custom / On Request",
     featuredImage: "/assets/images/108-santan-gopal-sahastranama-ujjain.webp",
@@ -3322,6 +3336,11 @@ Organizing a 1.25 lakh mahalaxmi beez mantra jaap in ujjain through Aastha Sey R
       { question: "What items are offered during the Havan?", answer: "The Havan uses 108 lotus flowers, lotus seeds (Kamalgatta), dry fruits, pure cow ghee, and sacred samidha woods." },
       { question: "What benefits are traditionally associated with this Anushthan?", answer: "Traditional benefits include invoking Mahalakshmi's grace for financial stability, dissolving negative financial vibes, and enhancing Venus and Jupiter planetary energies." }
     ],
+    internalLinks: [
+      { anchor: "Rin Mukti Pooja in Ujjain", link: "/pooja/rin-mukti-pooja-ujjain", reason: "Debt relief worship at Rinmukteshwar Mahadev Temple." },
+      { anchor: "108 Santan Gopal Sahastranama", link: "/pooja/108-santan-gopal-sahastranama-ujjain", reason: "Family happiness & progeny blessings path." },
+      { anchor: "108 Shri Sukt Path", link: "/pooja/108-shri-sukt-path-ujjain", reason: "Traditional Shri Suktam Lakshmi recitation." }
+    ],
     duration: "Multi-Day Anushthan",
     priceType: "Custom / On Request",
     featuredImage: "/assets/images/1-25-lakh-mahalaxmi-beez-mantra-jaap-ujjain.webp",
@@ -3404,6 +3423,11 @@ Ujjain's Kshipra Riverbanks (Ramghat) provide a sacred setting for Vedic sanskar
       { question: "What happens to the earthen pot after the ritual?", answer: "After the symbolic wedding ceremony, the consecrated earthen pot is ritually immersed (Visarjan) in the Kshipra River, symbolizing the dissolution of planetary afflictions." },
       { question: "How can I arrange this service through Aastha Sey Raasta Seva?", answer: "Contact Aastha Sey Raasta Seva to enquire about arranging this service with experienced Vedic Pandits in Ujjain." }
     ],
+    internalLinks: [
+      { anchor: "Bhat Pooja at Mangalnath", link: "/pooja/bhat-pooja-mangalnath-ujjain", reason: "Mars birthplace Mangal Dosh pacification." },
+      { anchor: "Ark Vivah in Ujjain", link: "/pooja/ark-vivah-ujjain", reason: "Symbolic marriage ritual for grooms with Mangal Dosh." },
+      { anchor: "Angarak Dosh Pooja", link: "/pooja/angarak-dosh-pooja-ujjain", reason: "Mars-Rahu astrological Dosh Shanti." }
+    ],
     duration: "2.5 Hours",
     priceType: "Custom / On Request",
     featuredImage: "/assets/images/kumbh-vivah-ujjain.webp",
@@ -3485,6 +3509,11 @@ Ujjain's Kshipra Ramghat offers a sacred setting for Vedic sanskars. Sponsoring 
       { question: "Where is Ark Vivah performed in Ujjain?", answer: "It is performed along the sacred banks of the Kshipra River (Ramghat) in Ujjain under the guidance of experienced Pandits." },
       { question: "What is the difference between Kumbh Vivah and Ark Vivah?", answer: "Kumbh Vivah (earthen pot marriage) is performed for female devotees, while Ark Vivah (Madar plant marriage) is performed for male devotees." },
       { question: "How can I arrange this service through Aastha Sey Raasta Seva?", answer: "Contact Aastha Sey Raasta Seva to enquire about arranging this service with experienced Vedic Pandits in Ujjain." }
+    ],
+    internalLinks: [
+      { anchor: "Kumbh Vivah in Ujjain", link: "/pooja/kumbh-vivah-ujjain", reason: "Symbolic marriage sanskar for brides with Mangal Dosh." },
+      { anchor: "Bhat Pooja at Mangalnath", link: "/pooja/bhat-pooja-mangalnath-ujjain", reason: "Mars birthplace Mangal Shanti ritual." },
+      { anchor: "Angarak Dosh Pooja", link: "/pooja/angarak-dosh-pooja-ujjain", reason: "Mars-Rahu conjunction pacification." }
     ],
     duration: "2.5 Hours",
     priceType: "Custom / On Request",
@@ -14083,6 +14112,19 @@ Sitemap: ${baseUrl}/sitemap.xml
     const faqSource = catalog.faqs.length > 0 ? catalog.faqs : initialFAQs;
     const testimonialsList = catalog.testimonials.length > 0 ? catalog.testimonials : initialTestimonials;
     const stripMd = (s) => String(s || "").replace(/\*\*/g, "").replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1");
+    const renderMarkdownSectionsHtml = (rawText) => String(rawText || "").split(/\n\n+/).map((block) => block.trim()).filter((block) => block && !block.startsWith("# ") && !block.startsWith("---")).map((block) => {
+      if (block.startsWith("### ")) {
+        return `<h3>${escapeHtml(block.replace(/^###\s+/, ""))}</h3>`;
+      }
+      if (block.startsWith("## ")) {
+        return `<h2>${escapeHtml(block.replace(/^##\s+/, ""))}</h2>`;
+      }
+      const lines = block.split("\n").map((l) => l.trim()).filter(Boolean);
+      if (lines.length > 0 && lines.every((l) => l.startsWith("- "))) {
+        return `<ul>${lines.map((l) => `<li>${escapeHtml(stripMd(l.slice(2)))}</li>`).join("")}</ul>`;
+      }
+      return `<p>${escapeHtml(stripMd(block))}</p>`;
+    }).join("");
     if (cleanPath === "/" || cleanPath === "") {
       const homeFaqs = faqSource.slice(0, 8).map((f) => ({
         question: isHi && f.hindiQuestion ? f.hindiQuestion : f.question,
@@ -14147,12 +14189,16 @@ Sitemap: ${baseUrl}/sitemap.xml
         const offersList = isHi && pooja.hindiWhatWeOffer?.length ? pooja.hindiWhatWeOffer : pooja.whatWeOffer || [];
         const benefitsList = isHi && pooja.hindiBenefits?.length ? pooja.hindiBenefits : pooja.benefits || [];
         const prepList = isHi && pooja.hindiPreparation?.length ? pooja.hindiPreparation : pooja.preparation || [];
+        const whoConsiderList = isHi && pooja.hindiWhoCanConsider?.length ? pooja.hindiWhoCanConsider : pooja.whoCanConsider || [];
+        const poojaDescText = isHi && pooja.hindiDescription ? pooja.hindiDescription : pooja.description || "";
         const venueText = isHi && pooja.hindiTempleName ? pooja.hindiTempleName : pooja.templeName || "Ujjain Sacred Sanctums";
         const cityText = isHi && pooja.hindiCity ? pooja.hindiCity : pooja.city || "Ujjain";
         const durationText = isHi && pooja.hindiDuration ? pooja.hindiDuration : pooja.duration || "As per Vedic Vidhi";
+        const ssrDescHtml = renderMarkdownSectionsHtml(poojaDescText);
         const ssrOffersHtml = offersList.map((o) => `<li>${escapeHtml(o)}</li>`).join("");
         const ssrBenefitsHtml = benefitsList.map((b) => `<li>${escapeHtml(b)}</li>`).join("");
         const ssrPrepHtml = prepList.map((pr) => `<li>${escapeHtml(pr)}</li>`).join("");
+        const ssrWhoConsiderHtml = whoConsiderList.map((w) => `<li>${escapeHtml(w)}</li>`).join("");
         const ssrStepsHtml = stepsList.map((st) => `<li>${escapeHtml(st)}</li>`).join("");
         const ssrFaqHtml = faqList.map((f) => `<h3>${escapeHtml(f.question)}</h3><p>${escapeHtml(f.answer)}</p>`).join("");
         const contextLinks = [
@@ -14172,7 +14218,7 @@ Sitemap: ${baseUrl}/sitemap.xml
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([poojaSchema, breadcrumbSchema, faqSchema, howToSchema]),
-          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(ssrH1)}</h1><p>${escapeHtml(ssrSummary)}</p><section><h2>${isHi ? "\u092E\u0941\u0916\u094D\u092F \u0935\u093F\u0935\u0930\u0923 \u0924\u093E\u0932\u093F\u0915\u093E" : "Quick Ritual Summary"}</h2><table><tbody><tr><th>${isHi ? "\u092E\u0902\u0926\u093F\u0930 / \u0938\u094D\u0925\u093E\u0928" : "Temple / Venue"}</th><td>${escapeHtml(venueText)}, ${escapeHtml(cityText)}</td></tr><tr><th>${isHi ? "\u0905\u0928\u0941\u092E\u093E\u0928\u093F\u0924 \u0938\u092E\u092F" : "Duration"}</th><td>${escapeHtml(durationText)}</td></tr><tr><th>${isHi ? "\u0938\u0939\u092D\u093E\u0917\u093F\u0924\u093E" : "Participation Mode"}</th><td>${isHi ? "\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u092A\u094D\u0930\u0924\u094D\u092F\u0915\u094D\u0937 \u090F\u0935\u0902 \u0911\u0928\u0932\u093E\u0907\u0928 \u0935\u0940\u0921\u093F\u092F\u094B \u0938\u0902\u0915\u0932\u094D\u092A" : "In-Person in Ujjain &amp; Live Video Sankalp"}</td></tr><tr><th>${isHi ? "\u0906\u092F\u094B\u091C\u0915" : "Arranged By"}</th><td>Aastha Sey Raasta Seva (78 Manipark Way, Ujjain | +91 9111099799)</td></tr></tbody></table></section>${ssrOffersHtml ? `<section><h2>${isHi ? "\u092A\u0942\u091C\u093E \u0938\u093E\u092E\u0917\u094D\u0930\u0940 \u090F\u0935\u0902 \u0935\u094D\u092F\u0935\u0938\u094D\u0925\u093E" : "What Is Included"}</h2><ul>${ssrOffersHtml}</ul></section>` : ""}${ssrStepsHtml ? `<section><h2>${isHi ? "\u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u0935\u093F\u0927\u093F \u091A\u0930\u0923" : "Step-by-Step Vedic Procedure"}</h2><ol>${ssrStepsHtml}</ol></section>` : ""}${ssrBenefitsHtml ? `<section><h2>${isHi ? "\u092A\u093E\u0930\u0902\u092A\u0930\u093F\u0915 \u0906\u0927\u094D\u092F\u093E\u0924\u094D\u092E\u093F\u0915 \u0932\u093E\u092D" : "Traditional &amp; Scriptural Benefits"}</h2><ul>${ssrBenefitsHtml}</ul></section>` : ""}${ssrPrepHtml ? `<section><h2>${isHi ? "\u092D\u0915\u094D\u0924\u094B\u0902 \u0939\u0947\u0924\u0941 \u0924\u0948\u092F\u093E\u0930\u0940" : "Preparation for Devotees"}</h2><ul>${ssrPrepHtml}</ul></section>` : ""}${ssrFaqHtml ? `<section><h2>${isHi ? "\u0905\u0915\u094D\u0938\u0930 \u092A\u0942\u091B\u0947 \u091C\u093E\u0928\u0947 \u0935\u093E\u0932\u0947 \u092A\u094D\u0930\u0936\u094D\u0928" : "Frequently Asked Questions"}</h2>${ssrFaqHtml}</section>` : ""}<nav>${Array.from(new Set(contextLinks)).join(" | ")}</nav></main>`
+          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(ssrH1)}</h1><p>${escapeHtml(ssrSummary)}</p><section><h2>${isHi ? "\u092E\u0941\u0916\u094D\u092F \u0935\u093F\u0935\u0930\u0923 \u0924\u093E\u0932\u093F\u0915\u093E" : "Quick Ritual Summary"}</h2><table><tbody><tr><th>${isHi ? "\u092E\u0902\u0926\u093F\u0930 / \u0938\u094D\u0925\u093E\u0928" : "Temple / Venue"}</th><td>${escapeHtml(venueText)}, ${escapeHtml(cityText)}</td></tr><tr><th>${isHi ? "\u0905\u0928\u0941\u092E\u093E\u0928\u093F\u0924 \u0938\u092E\u092F" : "Duration"}</th><td>${escapeHtml(durationText)}</td></tr><tr><th>${isHi ? "\u0938\u0939\u092D\u093E\u0917\u093F\u0924\u093E" : "Participation Mode"}</th><td>${isHi ? "\u0909\u091C\u094D\u091C\u0948\u0928 \u092E\u0947\u0902 \u092A\u094D\u0930\u0924\u094D\u092F\u0915\u094D\u0937 \u090F\u0935\u0902 \u0911\u0928\u0932\u093E\u0907\u0928 \u0935\u0940\u0921\u093F\u092F\u094B \u0938\u0902\u0915\u0932\u094D\u092A" : "In-Person in Ujjain &amp; Live Video Sankalp"}</td></tr><tr><th>${isHi ? "\u0906\u092F\u094B\u091C\u0915" : "Arranged By"}</th><td>Aastha Sey Raasta Seva (78 Manipark Way, Ujjain | +91 9111099799)</td></tr></tbody></table></section>${ssrDescHtml ? `<section>${ssrDescHtml}</section>` : ""}${ssrOffersHtml ? `<section><h2>${isHi ? "\u092A\u0942\u091C\u093E \u0938\u093E\u092E\u0917\u094D\u0930\u0940 \u090F\u0935\u0902 \u0935\u094D\u092F\u0935\u0938\u094D\u0925\u093E" : "What Is Included"}</h2><ul>${ssrOffersHtml}</ul></section>` : ""}${ssrStepsHtml ? `<section><h2>${isHi ? "\u0935\u0948\u0926\u093F\u0915 \u092A\u0942\u091C\u093E \u0935\u093F\u0927\u093F \u091A\u0930\u0923" : "Step-by-Step Vedic Procedure"}</h2><ol>${ssrStepsHtml}</ol></section>` : ""}${ssrBenefitsHtml ? `<section><h2>${isHi ? "\u092A\u093E\u0930\u0902\u092A\u0930\u093F\u0915 \u0906\u0927\u094D\u092F\u093E\u0924\u094D\u092E\u093F\u0915 \u0932\u093E\u092D" : "Traditional &amp; Scriptural Benefits"}</h2><ul>${ssrBenefitsHtml}</ul></section>` : ""}${ssrWhoConsiderHtml ? `<section><h2>${isHi ? "\u092F\u0939 \u092A\u0942\u091C\u093E \u0915\u093F\u0938\u0947 \u0915\u0930\u0935\u093E\u0928\u0940 \u091A\u093E\u0939\u093F\u090F" : "Who Should Consider This Pooja"}</h2><ul>${ssrWhoConsiderHtml}</ul></section>` : ""}${ssrPrepHtml ? `<section><h2>${isHi ? "\u092D\u0915\u094D\u0924\u094B\u0902 \u0939\u0947\u0924\u0941 \u0924\u0948\u092F\u093E\u0930\u0940" : "Preparation for Devotees"}</h2><ul>${ssrPrepHtml}</ul></section>` : ""}${ssrFaqHtml ? `<section><h2>${isHi ? "\u0905\u0915\u094D\u0938\u0930 \u092A\u0942\u091B\u0947 \u091C\u093E\u0928\u0947 \u0935\u093E\u0932\u0947 \u092A\u094D\u0930\u0936\u094D\u0928" : "Frequently Asked Questions"}</h2>${ssrFaqHtml}</section>` : ""}<nav>${Array.from(new Set(contextLinks)).join(" | ")}</nav></main>`
         };
       }
     }
@@ -14210,6 +14256,11 @@ Sitemap: ${baseUrl}/sitemap.xml
         const itineraryHtml = (isHi && tour.hindiItinerary?.length ? tour.hindiItinerary : tour.itinerary || []).map((d) => `<li><strong>Day ${escapeHtml(String(d.dayNumber || ""))}: ${escapeHtml(d.title)}</strong> \u2014 ${escapeHtml(d.description)}</li>`).join("");
         const placesHtml = (isHi && tour.hindiPlacesCovered?.length ? tour.hindiPlacesCovered : tour.placesCovered || []).map((p) => `<li>${escapeHtml(p)}</li>`).join("");
         const inclHtml = (isHi && tour.hindiIncluded?.length ? tour.hindiIncluded : tour.included || tour.whatWeOffer || []).map((i) => `<li>${escapeHtml(i)}</li>`).join("");
+        const tourDescText = isHi && tour.hindiDescription ? tour.hindiDescription : tour.description || "";
+        const ssrTourDescHtml = renderMarkdownSectionsHtml(tourDescText);
+        const whyChooseHtml = (isHi && tour.hindiWhyChoose?.length ? tour.hindiWhyChoose : tour.whyChoose || []).map((w) => `<li>${escapeHtml(w)}</li>`).join("");
+        const tipsHtml = (isHi && tour.hindiTravelTips?.length ? tour.hindiTravelTips : tour.travelTips || []).map((tip) => `<li>${escapeHtml(tip)}</li>`).join("");
+        const siblingTourLinks = toursList.filter((t2) => t2.slug !== tour.slug && t2.category === tour.category).slice(0, 3).map((t2) => `<a href="${lp(`/spiritual-tours/${escapeHtml(t2.slug)}`)}">${escapeHtml(isHi && t2.hindiName ? t2.hindiName : t2.name)}</a>`);
         const tourFaqHtml = tourFaqs.map((f) => `<h3>${escapeHtml(f.question)}</h3><p>${escapeHtml(f.answer)}</p>`).join("");
         const summaryText = isHi && tour.hindiDescription ? stripMd(String(tour.hindiDescription).split("\n\n")[0]) : tour.quickAnswer || description;
         const urls = makeBilingualUrls(`/spiritual-tours/${tour.slug}`);
@@ -14222,7 +14273,7 @@ Sitemap: ${baseUrl}/sitemap.xml
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([tourSchema, breadcrumbSchema, faqSchema]),
-          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(displayName)}</h1><p>${escapeHtml(summaryText)}</p><p><strong>${isHi ? "\u0905\u0935\u0927\u093F" : "Duration"}:</strong> ${escapeHtml(isHi && tour.hindiDuration ? tour.hindiDuration : tour.duration || "")} | <strong>${isHi ? "\u092A\u094D\u0930\u0938\u094D\u0925\u093E\u0928" : "Starting Point"}:</strong> ${escapeHtml(isHi && tour.hindiStartingPoint ? tour.hindiStartingPoint : tour.startingPoint || "Ujjain")}</p>${placesHtml ? `<section><h2>${isHi ? "\u092A\u094D\u0930\u092E\u0941\u0916 \u0926\u0930\u094D\u0936\u0928\u0940\u092F \u0938\u094D\u0925\u0932 \u090F\u0935\u0902 \u092E\u0902\u0926\u093F\u0930" : "Temples &amp; Places Covered"}</h2><ul>${placesHtml}</ul></section>` : ""}${itineraryHtml ? `<section><h2>${isHi ? "\u092F\u093E\u0924\u094D\u0930\u093E \u0915\u093E\u0930\u094D\u092F\u0915\u094D\u0930\u092E" : "Day-by-Day Itinerary"}</h2><ol>${itineraryHtml}</ol></section>` : ""}${inclHtml ? `<section><h2>${isHi ? "\u092A\u0948\u0915\u0947\u091C \u092E\u0947\u0902 \u0936\u093E\u092E\u093F\u0932 \u0935\u094D\u092F\u0935\u0938\u094D\u0925\u093E" : "What Is Included"}</h2><ul>${inclHtml}</ul></section>` : ""}${tour.howToReach ? `<section><h2>${isHi ? "\u0915\u0948\u0938\u0947 \u092A\u0939\u0941\u0901\u091A\u0947\u0902" : "How to Reach"}</h2><p>${escapeHtml(tour.howToReach)}</p></section>` : ""}${tourFaqHtml ? `<section><h2>${isHi ? "\u0905\u0915\u094D\u0938\u0930 \u092A\u0942\u091B\u0947 \u091C\u093E\u0928\u0947 \u0935\u093E\u0932\u0947 \u092A\u094D\u0930\u0936\u094D\u0928" : "Frequently Asked Questions"}</h2>${tourFaqHtml}</section>` : ""}<nav><a href="${lp("/spiritual-tours")}">${isHi ? "\u0938\u092D\u0940 \u092F\u093E\u0924\u094D\u0930\u093E \u092A\u0948\u0915\u0947\u091C" : "All Spiritual Tours"}</a> | <a href="${lp("/pooja-services")}">${isHi ? "\u092A\u0942\u091C\u093E \u0938\u0947\u0935\u093E\u090F\u0902" : "Ujjain Pooja Services"}</a> | <a href="${lp("/destinations/ujjain")}">${isHi ? "\u0909\u091C\u094D\u091C\u0948\u0928 \u0924\u0940\u0930\u094D\u0925 \u0917\u093E\u0907\u0921" : "Ujjain Temple Guide"}</a> | <a href="${lp("/contact")}">${isHi ? "\u0938\u0902\u092A\u0930\u094D\u0915 \u0915\u0930\u0947\u0902" : "Contact Us"}</a></nav></main>`
+          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(displayName)}</h1><p>${escapeHtml(summaryText)}</p><p><strong>${isHi ? "\u0905\u0935\u0927\u093F" : "Duration"}:</strong> ${escapeHtml(isHi && tour.hindiDuration ? tour.hindiDuration : tour.duration || "")} | <strong>${isHi ? "\u092A\u094D\u0930\u0938\u094D\u0925\u093E\u0928" : "Starting Point"}:</strong> ${escapeHtml(isHi && tour.hindiStartingPoint ? tour.hindiStartingPoint : tour.startingPoint || "Ujjain")}</p>${ssrTourDescHtml ? `<section><h2>${isHi ? "\u092F\u093E\u0924\u094D\u0930\u093E \u0915\u093E \u0935\u093F\u0938\u094D\u0924\u0943\u0924 \u0935\u093F\u0935\u0930\u0923" : "Overview &amp; Highlights"}</h2>${ssrTourDescHtml}</section>` : ""}${whyChooseHtml ? `<section><h2>${isHi ? "\u0907\u0938 \u092F\u093E\u0924\u094D\u0930\u093E \u0915\u094B \u0915\u094D\u092F\u094B\u0902 \u091A\u0941\u0928\u0947\u0902" : "Why Choose This Journey"}</h2><ul>${whyChooseHtml}</ul></section>` : ""}${placesHtml ? `<section><h2>${isHi ? "\u092A\u094D\u0930\u092E\u0941\u0916 \u0926\u0930\u094D\u0936\u0928\u0940\u092F \u0938\u094D\u0925\u0932 \u090F\u0935\u0902 \u092E\u0902\u0926\u093F\u0930" : "Temples &amp; Places Covered"}</h2><ul>${placesHtml}</ul></section>` : ""}${itineraryHtml ? `<section><h2>${isHi ? "\u092F\u093E\u0924\u094D\u0930\u093E \u0915\u093E\u0930\u094D\u092F\u0915\u094D\u0930\u092E" : "Day-by-Day Itinerary"}</h2><ol>${itineraryHtml}</ol></section>` : ""}${inclHtml ? `<section><h2>${isHi ? "\u092A\u0948\u0915\u0947\u091C \u092E\u0947\u0902 \u0936\u093E\u092E\u093F\u0932 \u0935\u094D\u092F\u0935\u0938\u094D\u0925\u093E" : "What Is Included"}</h2><ul>${inclHtml}</ul></section>` : ""}${tour.howToReach ? `<section><h2>${isHi ? "\u0915\u0948\u0938\u0947 \u092A\u0939\u0941\u0901\u091A\u0947\u0902" : "How to Reach"}</h2><p>${escapeHtml(tour.howToReach)}</p></section>` : ""}${tipsHtml ? `<section><h2>${isHi ? "\u092F\u093E\u0924\u094D\u0930\u093E \u0938\u0941\u091D\u093E\u0935" : "Important Travel Tips"}</h2><ul>${tipsHtml}</ul></section>` : ""}${tourFaqHtml ? `<section><h2>${isHi ? "\u0905\u0915\u094D\u0938\u0930 \u092A\u0942\u091B\u0947 \u091C\u093E\u0928\u0947 \u0935\u093E\u0932\u0947 \u092A\u094D\u0930\u0936\u094D\u0928" : "Frequently Asked Questions"}</h2>${tourFaqHtml}</section>` : ""}<nav>${[...siblingTourLinks, `<a href="${lp("/spiritual-tours")}">${isHi ? "\u0938\u092D\u0940 \u092F\u093E\u0924\u094D\u0930\u093E \u092A\u0948\u0915\u0947\u091C" : "All Spiritual Tours"}</a>`, `<a href="${lp("/pooja-services")}">${isHi ? "\u092A\u0942\u091C\u093E \u0938\u0947\u0935\u093E\u090F\u0902" : "Ujjain Pooja Services"}</a>`, `<a href="${lp("/destinations/ujjain")}">${isHi ? "\u0909\u091C\u094D\u091C\u0948\u0928 \u0924\u0940\u0930\u094D\u0925 \u0917\u093E\u0907\u0921" : "Ujjain Temple Guide"}</a>`, `<a href="${lp("/contact")}">${isHi ? "\u0938\u0902\u092A\u0930\u094D\u0915 \u0915\u0930\u0947\u0902" : "Contact Us"}</a>`].join(" | ")}</nav></main>`
         };
       }
     }
@@ -14298,16 +14349,7 @@ Sitemap: ${baseUrl}/sitemap.xml
             mdLinks.push(`<a href="${lm[2].startsWith("/") ? lp(escapeHtml(lm[2])) : escapeHtml(lm[2])}">${escapeHtml(lm[1])}</a>`);
           }
         }
-        const mdSections = activeContent.split(/\n\n+/).filter((block) => block.trim() && !block.startsWith("# ") && !block.startsWith("---")).map((block) => {
-          const trimmed = block.trim();
-          if (trimmed.startsWith("### ")) {
-            return `<h3>${escapeHtml(trimmed.replace(/^###\s+/, ""))}</h3>`;
-          }
-          if (trimmed.startsWith("## ")) {
-            return `<h2>${escapeHtml(trimmed.replace(/^##\s+/, ""))}</h2>`;
-          }
-          return `<p>${escapeHtml(stripMd(trimmed))}</p>`;
-        }).join("");
+        const mdSections = renderMarkdownSectionsHtml(activeContent);
         const urls = makeBilingualUrls(`/blog/${blog.slug}`);
         return {
           title,

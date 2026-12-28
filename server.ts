@@ -3218,6 +3218,25 @@ Sitemap: ${baseUrl}/sitemap.xml
     const testimonialsList = catalog.testimonials.length > 0 ? catalog.testimonials : initialTestimonials;
 
     const stripMd = (s: string) => String(s || '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1');
+    const renderMarkdownSectionsHtml = (rawText: string): string =>
+      String(rawText || '')
+        .split(/\n\n+/)
+        .map((block) => block.trim())
+        .filter((block) => block && !block.startsWith('# ') && !block.startsWith('---'))
+        .map((block) => {
+          if (block.startsWith('### ')) {
+            return `<h3>${escapeHtml(block.replace(/^###\s+/, ''))}</h3>`;
+          }
+          if (block.startsWith('## ')) {
+            return `<h2>${escapeHtml(block.replace(/^##\s+/, ''))}</h2>`;
+          }
+          const lines = block.split('\n').map((l) => l.trim()).filter(Boolean);
+          if (lines.length > 0 && lines.every((l) => l.startsWith('- '))) {
+            return `<ul>${lines.map((l) => `<li>${escapeHtml(stripMd(l.slice(2)))}</li>`).join('')}</ul>`;
+          }
+          return `<p>${escapeHtml(stripMd(block))}</p>`;
+        })
+        .join('');
 
     // 1. Home
     if (cleanPath === '/' || cleanPath === '') {
@@ -3317,13 +3336,17 @@ Sitemap: ${baseUrl}/sitemap.xml
         const offersList = isHi && pooja.hindiWhatWeOffer?.length ? pooja.hindiWhatWeOffer : (pooja.whatWeOffer || []);
         const benefitsList = isHi && pooja.hindiBenefits?.length ? pooja.hindiBenefits : (pooja.benefits || []);
         const prepList = isHi && pooja.hindiPreparation?.length ? pooja.hindiPreparation : (pooja.preparation || []);
+        const whoConsiderList = isHi && (pooja as any).hindiWhoCanConsider?.length ? (pooja as any).hindiWhoCanConsider : (pooja.whoCanConsider || []);
+        const poojaDescText = isHi && (pooja as any).hindiDescription ? (pooja as any).hindiDescription : (pooja.description || '');
         const venueText = isHi && pooja.hindiTempleName ? pooja.hindiTempleName : (pooja.templeName || 'Ujjain Sacred Sanctums');
         const cityText = isHi && pooja.hindiCity ? pooja.hindiCity : (pooja.city || 'Ujjain');
         const durationText = isHi && pooja.hindiDuration ? pooja.hindiDuration : (pooja.duration || 'As per Vedic Vidhi');
 
+        const ssrDescHtml = renderMarkdownSectionsHtml(poojaDescText);
         const ssrOffersHtml = offersList.map((o: string) => `<li>${escapeHtml(o)}</li>`).join('');
         const ssrBenefitsHtml = benefitsList.map((b: string) => `<li>${escapeHtml(b)}</li>`).join('');
         const ssrPrepHtml = prepList.map((pr: string) => `<li>${escapeHtml(pr)}</li>`).join('');
+        const ssrWhoConsiderHtml = whoConsiderList.map((w: string) => `<li>${escapeHtml(w)}</li>`).join('');
         const ssrStepsHtml = stepsList.map((st: string) => `<li>${escapeHtml(st)}</li>`).join('');
         const ssrFaqHtml = faqList.map((f) => `<h3>${escapeHtml(f.question)}</h3><p>${escapeHtml(f.answer)}</p>`).join('');
         const contextLinks = [
@@ -3344,7 +3367,7 @@ Sitemap: ${baseUrl}/sitemap.xml
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([poojaSchema, breadcrumbSchema, faqSchema, howToSchema]),
-          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(ssrH1)}</h1><p>${escapeHtml(ssrSummary)}</p><section><h2>${isHi ? 'मुख्य विवरण तालिका' : 'Quick Ritual Summary'}</h2><table><tbody><tr><th>${isHi ? 'मंदिर / स्थान' : 'Temple / Venue'}</th><td>${escapeHtml(venueText)}, ${escapeHtml(cityText)}</td></tr><tr><th>${isHi ? 'अनुमानित समय' : 'Duration'}</th><td>${escapeHtml(durationText)}</td></tr><tr><th>${isHi ? 'सहभागिता' : 'Participation Mode'}</th><td>${isHi ? 'उज्जैन में प्रत्यक्ष एवं ऑनलाइन वीडियो संकल्प' : 'In-Person in Ujjain &amp; Live Video Sankalp'}</td></tr><tr><th>${isHi ? 'आयोजक' : 'Arranged By'}</th><td>Aastha Sey Raasta Seva (78 Manipark Way, Ujjain | +91 9111099799)</td></tr></tbody></table></section>${ssrOffersHtml ? `<section><h2>${isHi ? 'पूजा सामग्री एवं व्यवस्था' : 'What Is Included'}</h2><ul>${ssrOffersHtml}</ul></section>` : ''}${ssrStepsHtml ? `<section><h2>${isHi ? 'वैदिक पूजा विधि चरण' : 'Step-by-Step Vedic Procedure'}</h2><ol>${ssrStepsHtml}</ol></section>` : ''}${ssrBenefitsHtml ? `<section><h2>${isHi ? 'पारंपरिक आध्यात्मिक लाभ' : 'Traditional &amp; Scriptural Benefits'}</h2><ul>${ssrBenefitsHtml}</ul></section>` : ''}${ssrPrepHtml ? `<section><h2>${isHi ? 'भक्तों हेतु तैयारी' : 'Preparation for Devotees'}</h2><ul>${ssrPrepHtml}</ul></section>` : ''}${ssrFaqHtml ? `<section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${ssrFaqHtml}</section>` : ''}<nav>${Array.from(new Set(contextLinks)).join(' | ')}</nav></main>`,
+          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(ssrH1)}</h1><p>${escapeHtml(ssrSummary)}</p><section><h2>${isHi ? 'मुख्य विवरण तालिका' : 'Quick Ritual Summary'}</h2><table><tbody><tr><th>${isHi ? 'मंदिर / स्थान' : 'Temple / Venue'}</th><td>${escapeHtml(venueText)}, ${escapeHtml(cityText)}</td></tr><tr><th>${isHi ? 'अनुमानित समय' : 'Duration'}</th><td>${escapeHtml(durationText)}</td></tr><tr><th>${isHi ? 'सहभागिता' : 'Participation Mode'}</th><td>${isHi ? 'उज्जैन में प्रत्यक्ष एवं ऑनलाइन वीडियो संकल्प' : 'In-Person in Ujjain &amp; Live Video Sankalp'}</td></tr><tr><th>${isHi ? 'आयोजक' : 'Arranged By'}</th><td>Aastha Sey Raasta Seva (78 Manipark Way, Ujjain | +91 9111099799)</td></tr></tbody></table></section>${ssrDescHtml ? `<section>${ssrDescHtml}</section>` : ''}${ssrOffersHtml ? `<section><h2>${isHi ? 'पूजा सामग्री एवं व्यवस्था' : 'What Is Included'}</h2><ul>${ssrOffersHtml}</ul></section>` : ''}${ssrStepsHtml ? `<section><h2>${isHi ? 'वैदिक पूजा विधि चरण' : 'Step-by-Step Vedic Procedure'}</h2><ol>${ssrStepsHtml}</ol></section>` : ''}${ssrBenefitsHtml ? `<section><h2>${isHi ? 'पारंपरिक आध्यात्मिक लाभ' : 'Traditional &amp; Scriptural Benefits'}</h2><ul>${ssrBenefitsHtml}</ul></section>` : ''}${ssrWhoConsiderHtml ? `<section><h2>${isHi ? 'यह पूजा किसे करवानी चाहिए' : 'Who Should Consider This Pooja'}</h2><ul>${ssrWhoConsiderHtml}</ul></section>` : ''}${ssrPrepHtml ? `<section><h2>${isHi ? 'भक्तों हेतु तैयारी' : 'Preparation for Devotees'}</h2><ul>${ssrPrepHtml}</ul></section>` : ''}${ssrFaqHtml ? `<section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${ssrFaqHtml}</section>` : ''}<nav>${Array.from(new Set(contextLinks)).join(' | ')}</nav></main>`,
         };
       }
     }
@@ -3398,6 +3421,20 @@ Sitemap: ${baseUrl}/sitemap.xml
         const inclHtml = (isHi && (tour as any).hindiIncluded?.length ? (tour as any).hindiIncluded : (tour.included || (tour as any).whatWeOffer || []))
           .map((i: string) => `<li>${escapeHtml(i)}</li>`)
           .join('');
+        const tourDescText = isHi && (tour as any).hindiDescription
+          ? (tour as any).hindiDescription
+          : (tour.description || '');
+        const ssrTourDescHtml = renderMarkdownSectionsHtml(tourDescText);
+        const whyChooseHtml = (isHi && (tour as any).hindiWhyChoose?.length ? (tour as any).hindiWhyChoose : ((tour as any).whyChoose || []))
+          .map((w: string) => `<li>${escapeHtml(w)}</li>`)
+          .join('');
+        const tipsHtml = (isHi && (tour as any).hindiTravelTips?.length ? (tour as any).hindiTravelTips : ((tour as any).travelTips || []))
+          .map((tip: string) => `<li>${escapeHtml(tip)}</li>`)
+          .join('');
+        const siblingTourLinks = toursList
+          .filter((t2) => t2.slug !== tour.slug && t2.category === tour.category)
+          .slice(0, 3)
+          .map((t2) => `<a href="${lp(`/spiritual-tours/${escapeHtml(t2.slug)}`)}">${escapeHtml(isHi && (t2 as any).hindiName ? (t2 as any).hindiName : t2.name)}</a>`);
         const tourFaqHtml = tourFaqs.map((f) => `<h3>${escapeHtml(f.question)}</h3><p>${escapeHtml(f.answer)}</p>`).join('');
         const summaryText = isHi && (tour as any).hindiDescription
           ? stripMd(String((tour as any).hindiDescription).split('\n\n')[0])
@@ -3413,7 +3450,7 @@ Sitemap: ${baseUrl}/sitemap.xml
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([tourSchema, breadcrumbSchema, faqSchema]),
-          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(displayName)}</h1><p>${escapeHtml(summaryText)}</p><p><strong>${isHi ? 'अवधि' : 'Duration'}:</strong> ${escapeHtml(isHi && (tour as any).hindiDuration ? (tour as any).hindiDuration : (tour.duration || ''))} | <strong>${isHi ? 'प्रस्थान' : 'Starting Point'}:</strong> ${escapeHtml(isHi && (tour as any).hindiStartingPoint ? (tour as any).hindiStartingPoint : (tour.startingPoint || 'Ujjain'))}</p>${placesHtml ? `<section><h2>${isHi ? 'प्रमुख दर्शनीय स्थल एवं मंदिर' : 'Temples &amp; Places Covered'}</h2><ul>${placesHtml}</ul></section>` : ''}${itineraryHtml ? `<section><h2>${isHi ? 'यात्रा कार्यक्रम' : 'Day-by-Day Itinerary'}</h2><ol>${itineraryHtml}</ol></section>` : ''}${inclHtml ? `<section><h2>${isHi ? 'पैकेज में शामिल व्यवस्था' : 'What Is Included'}</h2><ul>${inclHtml}</ul></section>` : ''}${(tour as any).howToReach ? `<section><h2>${isHi ? 'कैसे पहुँचें' : 'How to Reach'}</h2><p>${escapeHtml((tour as any).howToReach)}</p></section>` : ''}${tourFaqHtml ? `<section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${tourFaqHtml}</section>` : ''}<nav><a href="${lp('/spiritual-tours')}">${isHi ? 'सभी यात्रा पैकेज' : 'All Spiritual Tours'}</a> | <a href="${lp('/pooja-services')}">${isHi ? 'पूजा सेवाएं' : 'Ujjain Pooja Services'}</a> | <a href="${lp('/destinations/ujjain')}">${isHi ? 'उज्जैन तीर्थ गाइड' : 'Ujjain Temple Guide'}</a> | <a href="${lp('/contact')}">${isHi ? 'संपर्क करें' : 'Contact Us'}</a></nav></main>`,
+          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(displayName)}</h1><p>${escapeHtml(summaryText)}</p><p><strong>${isHi ? 'अवधि' : 'Duration'}:</strong> ${escapeHtml(isHi && (tour as any).hindiDuration ? (tour as any).hindiDuration : (tour.duration || ''))} | <strong>${isHi ? 'प्रस्थान' : 'Starting Point'}:</strong> ${escapeHtml(isHi && (tour as any).hindiStartingPoint ? (tour as any).hindiStartingPoint : (tour.startingPoint || 'Ujjain'))}</p>${ssrTourDescHtml ? `<section><h2>${isHi ? 'यात्रा का विस्तृत विवरण' : 'Overview &amp; Highlights'}</h2>${ssrTourDescHtml}</section>` : ''}${whyChooseHtml ? `<section><h2>${isHi ? 'इस यात्रा को क्यों चुनें' : 'Why Choose This Journey'}</h2><ul>${whyChooseHtml}</ul></section>` : ''}${placesHtml ? `<section><h2>${isHi ? 'प्रमुख दर्शनीय स्थल एवं मंदिर' : 'Temples &amp; Places Covered'}</h2><ul>${placesHtml}</ul></section>` : ''}${itineraryHtml ? `<section><h2>${isHi ? 'यात्रा कार्यक्रम' : 'Day-by-Day Itinerary'}</h2><ol>${itineraryHtml}</ol></section>` : ''}${inclHtml ? `<section><h2>${isHi ? 'पैकेज में शामिल व्यवस्था' : 'What Is Included'}</h2><ul>${inclHtml}</ul></section>` : ''}${(tour as any).howToReach ? `<section><h2>${isHi ? 'कैसे पहुँचें' : 'How to Reach'}</h2><p>${escapeHtml((tour as any).howToReach)}</p></section>` : ''}${tipsHtml ? `<section><h2>${isHi ? 'यात्रा सुझाव' : 'Important Travel Tips'}</h2><ul>${tipsHtml}</ul></section>` : ''}${tourFaqHtml ? `<section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${tourFaqHtml}</section>` : ''}<nav>${[...siblingTourLinks, `<a href="${lp('/spiritual-tours')}">${isHi ? 'सभी यात्रा पैकेज' : 'All Spiritual Tours'}</a>`, `<a href="${lp('/pooja-services')}">${isHi ? 'पूजा सेवाएं' : 'Ujjain Pooja Services'}</a>`, `<a href="${lp('/destinations/ujjain')}">${isHi ? 'उज्जैन तीर्थ गाइड' : 'Ujjain Temple Guide'}</a>`, `<a href="${lp('/contact')}">${isHi ? 'संपर्क करें' : 'Contact Us'}</a>`].join(' | ')}</nav></main>`,
         };
       }
     }
@@ -3518,20 +3555,7 @@ Sitemap: ${baseUrl}/sitemap.xml
             mdLinks.push(`<a href="${lm[2].startsWith('/') ? lp(escapeHtml(lm[2])) : escapeHtml(lm[2])}">${escapeHtml(lm[1])}</a>`);
           }
         }
-        const mdSections = activeContent
-          .split(/\n\n+/)
-          .filter((block) => block.trim() && !block.startsWith('# ') && !block.startsWith('---'))
-          .map((block) => {
-            const trimmed = block.trim();
-            if (trimmed.startsWith('### ')) {
-              return `<h3>${escapeHtml(trimmed.replace(/^###\s+/, ''))}</h3>`;
-            }
-            if (trimmed.startsWith('## ')) {
-              return `<h2>${escapeHtml(trimmed.replace(/^##\s+/, ''))}</h2>`;
-            }
-            return `<p>${escapeHtml(stripMd(trimmed))}</p>`;
-          })
-          .join('');
+        const mdSections = renderMarkdownSectionsHtml(activeContent);
 
         const urls = makeBilingualUrls(`/blog/${blog.slug}`);
         return {

@@ -988,6 +988,7 @@ Organizing a Bhat Pooja at Mangalnath Temple through Aastha Sey Raasta Seva offe
     ],
     internalLinks: [
       { anchor: 'Bhat Pooja at Angareshwar', link: '/pooja/bhat-pooja-angareshwar-ujjain', reason: 'Alternative Mars riverbank Bhat Pooja.' },
+      { anchor: 'Kumbh Vivah Pooja', link: '/pooja/kumbh-vivah-ujjain', reason: 'Symbolic marriage remedy for Manglik brides.' },
       { anchor: 'Angarak Dosh Pooja', link: '/pooja/angarak-dosh-pooja-ujjain', reason: 'Mars-Rahu Dosh Shanti ritual.' },
       { anchor: 'Rudrabhishek Pooja', link: '/pooja/rudrabhishek-pooja-ujjain', reason: 'Core Shiva worship service.' },
       { anchor: 'Navgraha Shanti Pooja', link: '/pooja/navgraha-shanti-pooja-ujjain', reason: 'Comprehensive 9-planet pacification.' },
@@ -1101,6 +1102,7 @@ Arranging an angarak dosh pooja in ujjain connects pilgrims with experienced, Ve
     internalLinks: [
       { anchor: 'Bhat Pooja at Angareshwar', link: '/pooja/bhat-pooja-angareshwar-ujjain', reason: 'Mars riverbank Bhat Pooja service.' },
       { anchor: 'Bhat Pooja at Mangalnath', link: '/pooja/bhat-pooja-mangalnath-ujjain', reason: 'Mars birthplace Bhat Pooja ritual.' },
+      { anchor: 'Kumbh Vivah Pooja', link: '/pooja/kumbh-vivah-ujjain', reason: 'Manglik Dosh symbolic marriage sanskar for brides.' },
       { anchor: 'Navgraha Shanti Pooja', link: '/pooja/navgraha-shanti-pooja-ujjain', reason: 'Comprehensive 9-planet pacification.' },
       { anchor: 'Grahan Dosh Pooja', link: '/pooja/grahan-dosh-pooja-ujjain', reason: 'Sun-Moon eclipse Dosh remedy.' },
       { anchor: 'Kaal Sarp Dosh Pooja', link: '/pooja/kaal-sarp-dosh-shanti-ujjain', reason: 'Major Rahu-Ketu planetary Shanti.' }

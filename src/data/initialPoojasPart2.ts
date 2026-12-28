@@ -692,6 +692,8 @@ Organizing a santan gopal jaap in ujjain through Aastha Sey Raasta Seva ensures 
       { question: 'What benefits are traditionally associated with this jaap?', answer: 'Traditional benefits include seeking progeny blessings, pregnancy protection, addressing 5th house astrological hurdles, and family joy.' }
     ],
     internalLinks: [
+      { anchor: '108 Santan Gopal Sahastranama', link: '/pooja/108-santan-gopal-sahastranama-ujjain', reason: '108 recitations of 1,000 Bal Gopal names.' },
+      { anchor: '108 Vishnu Sahastranama Path', link: '/pooja/108-vishnu-sahastranama-path-ujjain', reason: 'Vaishnava peace & Guru pacification recitation.' },
       { anchor: 'Rudrabhishek Pooja', link: '/pooja/rudrabhishek-pooja-ujjain', reason: 'Core Shiva Abhishek service.' },
       { anchor: 'Navgraha Shanti Pooja', link: '/pooja/navgraha-shanti-pooja-ujjain', reason: 'Comprehensive 9-planet pacification.' },
       { anchor: '108 Shri Sukt Path', link: '/pooja/108-shri-sukt-path-ujjain', reason: 'Financial Lakshmi grace worship.' },
@@ -1060,6 +1062,11 @@ Arranging a 108 vishnu sahastranama path in ujjain through Aastha Sey Raasta Sev
       { question: 'Who can consider performing this path?', answer: 'Families seeking mental peace, household harmony, educational focus, and relief from Jupiter (Guru) planetary afflictions in their horoscopes.' },
       { question: 'What does Aastha Sey Raasta Seva provide for this ceremony?', answer: 'We provide complete ritual management including learned Vedic Pandits, venue setup at Sandipani Ashram or Gopal Mandir, complete Tulsi and Havan samagri, and personal Gotra Sankalp.' }
     ],
+    internalLinks: [
+      { anchor: '108 Santan Gopal Sahastranama', link: '/pooja/108-santan-gopal-sahastranama-ujjain', reason: 'Related Bal Gopal 1,000-names Vaishnava path.' },
+      { anchor: 'Santan Gopal Jaap & Path', link: '/pooja/santan-gopal-jaap-path-ujjain', reason: 'Bal Krishna progeny & 5th house pacification.' },
+      { anchor: 'Navgraha Shanti Pooja', link: '/pooja/navgraha-shanti-pooja-ujjain', reason: '9-planet astrological pacification.' },
+    ],
     duration: '3 Hours',
     priceType: 'Custom / On Request',
     featuredImage: '/assets/images/108-vishnu-sahastranama-path-ujjain.webp',
@@ -1226,6 +1233,11 @@ Organizing 108 santan gopal sahastranama in ujjain through Aastha Sey Raasta Sev
       { question: 'Who should consider performing this path?', answer: 'Couples seeking divine blessings for conceiving a child, expectant parents praying for healthy birth, and individuals addressing 5th house astrological hurdles.' },
       { question: 'What does Aastha Sey Raasta Seva provide for this service?', answer: 'We handle complete ritual management including qualified Vedic Pandits, Makhan-Misri, Tulsi leaves, Havan samagri, and joint husband-wife Gotra Sankalp.' }
     ],
+    internalLinks: [
+      { anchor: 'Santan Gopal Jaap & Path', link: '/pooja/santan-gopal-jaap-path-ujjain', reason: 'Focused Santan Gopal mantra jaap service.' },
+      { anchor: '108 Vishnu Sahastranama Path', link: '/pooja/108-vishnu-sahastranama-path-ujjain', reason: '108 Vaishnava Sahastranama path at Sandipani Ashram.' },
+      { anchor: '1.25 Lakh Mahalaxmi Beez Mantra Jaap', link: '/pooja/1-25-lakh-mahalaxmi-beez-mantra-jaap-ujjain', reason: 'Sacred prosperity & family Anushthan.' },
+    ],
     duration: '3 Hours',
     priceType: 'Custom / On Request',
     featuredImage: '/assets/images/108-santan-gopal-sahastranama-ujjain.webp',
@@ -1310,6 +1322,11 @@ Organizing a 1.25 lakh mahalaxmi beez mantra jaap in ujjain through Aastha Sey R
       { question: 'What items are offered during the Havan?', answer: 'The Havan uses 108 lotus flowers, lotus seeds (Kamalgatta), dry fruits, pure cow ghee, and sacred samidha woods.' },
       { question: 'What benefits are traditionally associated with this Anushthan?', answer: 'Traditional benefits include invoking Mahalakshmi\'s grace for financial stability, dissolving negative financial vibes, and enhancing Venus and Jupiter planetary energies.' }
     ],
+    internalLinks: [
+      { anchor: 'Rin Mukti Pooja in Ujjain', link: '/pooja/rin-mukti-pooja-ujjain', reason: 'Debt relief worship at Rinmukteshwar Mahadev Temple.' },
+      { anchor: '108 Santan Gopal Sahastranama', link: '/pooja/108-santan-gopal-sahastranama-ujjain', reason: 'Family happiness & progeny blessings path.' },
+      { anchor: '108 Shri Sukt Path', link: '/pooja/108-shri-sukt-path-ujjain', reason: 'Traditional Shri Suktam Lakshmi recitation.' },
+    ],
     duration: 'Multi-Day Anushthan',
     priceType: 'Custom / On Request',
     featuredImage: '/assets/images/1-25-lakh-mahalaxmi-beez-mantra-jaap-ujjain.webp',
@@ -1392,6 +1409,11 @@ Ujjain's Kshipra Riverbanks (Ramghat) provide a sacred setting for Vedic sanskar
       { question: 'What happens to the earthen pot after the ritual?', answer: 'After the symbolic wedding ceremony, the consecrated earthen pot is ritually immersed (Visarjan) in the Kshipra River, symbolizing the dissolution of planetary afflictions.' },
       { question: 'How can I arrange this service through Aastha Sey Raasta Seva?', answer: 'Contact Aastha Sey Raasta Seva to enquire about arranging this service with experienced Vedic Pandits in Ujjain.' }
     ],
+    internalLinks: [
+      { anchor: 'Bhat Pooja at Mangalnath', link: '/pooja/bhat-pooja-mangalnath-ujjain', reason: 'Mars birthplace Mangal Dosh pacification.' },
+      { anchor: 'Ark Vivah in Ujjain', link: '/pooja/ark-vivah-ujjain', reason: 'Symbolic marriage ritual for grooms with Mangal Dosh.' },
+      { anchor: 'Angarak Dosh Pooja', link: '/pooja/angarak-dosh-pooja-ujjain', reason: 'Mars-Rahu astrological Dosh Shanti.' },
+    ],
     duration: '2.5 Hours',
     priceType: 'Custom / On Request',
     featuredImage: '/assets/images/kumbh-vivah-ujjain.webp',
@@ -1473,6 +1495,11 @@ Ujjain's Kshipra Ramghat offers a sacred setting for Vedic sanskars. Sponsoring 
       { question: 'Where is Ark Vivah performed in Ujjain?', answer: 'It is performed along the sacred banks of the Kshipra River (Ramghat) in Ujjain under the guidance of experienced Pandits.' },
       { question: 'What is the difference between Kumbh Vivah and Ark Vivah?', answer: 'Kumbh Vivah (earthen pot marriage) is performed for female devotees, while Ark Vivah (Madar plant marriage) is performed for male devotees.' },
       { question: 'How can I arrange this service through Aastha Sey Raasta Seva?', answer: 'Contact Aastha Sey Raasta Seva to enquire about arranging this service with experienced Vedic Pandits in Ujjain.' }
+    ],
+    internalLinks: [
+      { anchor: 'Kumbh Vivah in Ujjain', link: '/pooja/kumbh-vivah-ujjain', reason: 'Symbolic marriage sanskar for brides with Mangal Dosh.' },
+      { anchor: 'Bhat Pooja at Mangalnath', link: '/pooja/bhat-pooja-mangalnath-ujjain', reason: 'Mars birthplace Mangal Shanti ritual.' },
+      { anchor: 'Angarak Dosh Pooja', link: '/pooja/angarak-dosh-pooja-ujjain', reason: 'Mars-Rahu conjunction pacification.' },
     ],
     duration: '2.5 Hours',
     priceType: 'Custom / On Request',
