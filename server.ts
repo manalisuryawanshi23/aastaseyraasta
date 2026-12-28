@@ -3237,6 +3237,39 @@ Sitemap: ${baseUrl}/sitemap.xml
           return `<p>${escapeHtml(stripMd(block))}</p>`;
         })
         .join('');
+    const renderSsrShell = ({
+      h1Html,
+      summaryHtml,
+      bodyHtml,
+      badgeText,
+      isHome = false,
+      asArticle = false,
+    }: {
+      h1Html: string;
+      summaryHtml?: string;
+      bodyHtml: string;
+      badgeText?: string;
+      isHome?: boolean;
+      asArticle?: boolean;
+    }): string => {
+      const topBar = `<header style="height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:#ffffff;border-bottom:1px solid #e7e5e4;color:#292524;"><strong style="font-size:16px;font-weight:700;letter-spacing:-0.01em;color:#78350f;">Aastha Sey Raasta Seva</strong><span style="font-size:12px;color:#78716c;">Ujjain, Madhya Pradesh</span></header>`;
+      const heroStyle = isHome
+        ? "min-height:82vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:48px 20px;background:#0c0a09 linear-gradient(180deg,rgba(12,10,9,0.72),rgba(28,25,23,0.88)),url('/assets/images/header_bg_spiritual_1786196057015.webp') center/cover no-repeat;color:#ffffff;"
+        : 'padding:44px 20px;text-align:center;background:#1c1917;color:#ffffff;';
+      const h1Style = isHome
+        ? "margin:14px auto 12px;max-width:840px;font-family:Georgia,'Times New Roman',serif;font-size:clamp(28px,4.5vw,52px);line-height:1.18;font-weight:700;color:#ffffff;"
+        : "margin:8px auto 10px;max-width:840px;font-family:Georgia,'Times New Roman',serif;font-size:clamp(24px,3.5vw,38px);line-height:1.25;font-weight:700;color:#ffffff;";
+      const badgeHtml = badgeText
+        ? `<div style="display:inline-block;padding:6px 14px;border-radius:9999px;background:rgba(245,158,11,0.18);border:1px solid rgba(251,191,36,0.4);color:#fcd34d;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;">${escapeHtml(badgeText)}</div>`
+        : '';
+      const summaryBlock = summaryHtml
+        ? `<p style="margin:0 auto;max-width:720px;font-size:15px;line-height:1.6;color:#e7e5e4;">${summaryHtml}</p>`
+        : '';
+      const heroBlock = `<section style="${heroStyle}"><div style="max-width:900px;margin:0 auto;">${badgeHtml}<h1 style="${h1Style}">${h1Html}</h1>${summaryBlock}</div></section>`;
+      const contentWrap = `<div style="max-width:960px;margin:0 auto;padding:32px 24px;color:#292524;line-height:1.65;">${bodyHtml}</div>`;
+      const inner = asArticle ? `<article>${heroBlock}${contentWrap}</article>` : `${heroBlock}${contentWrap}`;
+      return `<main style="width:100%;font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;">${topBar}${inner}</main>`;
+    };
 
     // 1. Home
     if (cleanPath === '/' || cleanPath === '') {
@@ -3279,7 +3312,15 @@ Sitemap: ${baseUrl}/sitemap.xml
         ogImage: `${BASE}/assets/images/header_bg_spiritual_1786196057015.jpg`,
         isKnownRoute: true,
         jsonLdString: buildServerGraph([faqSchema]),
-        ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><p>${isHi ? 'आस्था की पावन यात्रा प्रारंभ करें' : 'Begin Your Journey of Faith'}</p><h1>${isHi ? 'उज्जैन पूजा, दर्शन एवं आध्यात्मिक यात्रा — आस्था से रास्ता सेवा' : 'Ujjain Pooja, Darshan &amp; Spiritual Journeys — Aastha Sey Raasta Seva'}</h1><p>${escapeHtml(description)}</p><section><h2>${isHi ? 'प्रमुख उज्जैन पूजा सेवाएं' : 'Popular Ujjain Pooja Services'}</h2><ul>${featuredPoojasHtml}</ul></section><section><h2>${isHi ? 'तीर्थ यात्रा एवं दर्शन पैकेज' : 'Spiritual Tours &amp; Darshan Packages'}</h2><ul>${featuredToursHtml}</ul></section><section><h2>${isHi ? 'प्रमुख मंदिर एवं तीर्थ मार्गदर्शिका' : 'Ujjain Temples &amp; Destination Guides'}</h2><ul>${destLinksHtml}</ul></section><section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${homeFaqsHtml}</section><nav><a href="${lp('/pooja-services')}">${isHi ? 'पूजा सेवाएं' : 'Pooja Services'}</a> | <a href="${lp('/spiritual-tours')}">${isHi ? 'तीर्थ यात्राएं' : 'Spiritual Tours'}</a> | <a href="${lp('/destinations')}">${isHi ? 'तीर्थ स्थल' : 'Destinations'}</a> | <a href="${lp('/blog')}">${isHi ? 'आध्यात्मिक ब्लॉग' : 'Spiritual Blog'}</a> | <a href="${lp('/about-us')}">${isHi ? 'हमारे बारे में' : 'About Us'}</a> | <a href="${lp('/how-it-works')}">${isHi ? 'बुकिंग प्रक्रिया' : 'How It Works'}</a> | <a href="${lp('/testimonials')}">${isHi ? 'श्रद्धालु अनुभव' : 'Testimonials'}</a> | <a href="${lp('/gallery')}">${isHi ? 'फोटो गैलरी' : 'Gallery'}</a> | <a href="${lp('/faq')}">${isHi ? 'प्रश्नोत्तरी' : 'FAQ'}</a> | <a href="${lp('/site-map')}">${isHi ? 'साइट मैप' : 'Site Map'}</a> | <a href="${lp('/contact')}">${isHi ? 'संपर्क करें' : 'Contact'}</a> | <a href="${lp('/privacy-policy')}">${isHi ? 'गोपनीयता नीति' : 'Privacy Policy'}</a> | <a href="${lp('/terms-and-conditions')}">${isHi ? 'नियम एवं शर्तें' : 'Terms'}</a> | <a href="${lp('/disclaimer')}">${isHi ? 'अस्वीकरण' : 'Disclaimer'}</a> | <a href="${lp('/refund-cancellation-policy')}">${isHi ? 'रिफंड नीति' : 'Refund Policy'}</a></nav></main>`,
+        ssrBodyHtml: renderSsrShell({
+          isHome: true,
+          badgeText: isHi ? 'आस्था की पावन यात्रा प्रारंभ करें' : 'Begin Your Journey of Faith',
+          h1Html: isHi
+            ? 'उज्जैन पूजा, दर्शन एवं आध्यात्मिक यात्रा — आस्था से रास्ता सेवा'
+            : 'Ujjain Pooja, Darshan &amp; Spiritual Journeys — Aastha Sey Raasta Seva',
+          summaryHtml: escapeHtml(description),
+          bodyHtml: `<section><h2>${isHi ? 'प्रमुख उज्जैन पूजा सेवाएं' : 'Popular Ujjain Pooja Services'}</h2><ul>${featuredPoojasHtml}</ul></section><section><h2>${isHi ? 'तीर्थ यात्रा एवं दर्शन पैकेज' : 'Spiritual Tours &amp; Darshan Packages'}</h2><ul>${featuredToursHtml}</ul></section><section><h2>${isHi ? 'प्रमुख मंदिर एवं तीर्थ मार्गदर्शिका' : 'Ujjain Temples &amp; Destination Guides'}</h2><ul>${destLinksHtml}</ul></section><section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${homeFaqsHtml}</section><nav><a href="${lp('/pooja-services')}">${isHi ? 'पूजा सेवाएं' : 'Pooja Services'}</a> | <a href="${lp('/spiritual-tours')}">${isHi ? 'तीर्थ यात्राएं' : 'Spiritual Tours'}</a> | <a href="${lp('/destinations')}">${isHi ? 'तीर्थ स्थल' : 'Destinations'}</a> | <a href="${lp('/blog')}">${isHi ? 'आध्यात्मिक ब्लॉग' : 'Spiritual Blog'}</a> | <a href="${lp('/about-us')}">${isHi ? 'हमारे बारे में' : 'About Us'}</a> | <a href="${lp('/how-it-works')}">${isHi ? 'बुकिंग प्रक्रिया' : 'How It Works'}</a> | <a href="${lp('/testimonials')}">${isHi ? 'श्रद्धालु अनुभव' : 'Testimonials'}</a> | <a href="${lp('/gallery')}">${isHi ? 'फोटो गैलरी' : 'Gallery'}</a> | <a href="${lp('/faq')}">${isHi ? 'प्रश्नोत्तरी' : 'FAQ'}</a> | <a href="${lp('/site-map')}">${isHi ? 'साइट मैप' : 'Site Map'}</a> | <a href="${lp('/contact')}">${isHi ? 'संपर्क करें' : 'Contact'}</a> | <a href="${lp('/privacy-policy')}">${isHi ? 'गोपनीयता नीति' : 'Privacy Policy'}</a> | <a href="${lp('/terms-and-conditions')}">${isHi ? 'नियम एवं शर्तें' : 'Terms'}</a> | <a href="${lp('/disclaimer')}">${isHi ? 'अस्वीकरण' : 'Disclaimer'}</a> | <a href="${lp('/refund-cancellation-policy')}">${isHi ? 'रिफंड नीति' : 'Refund Policy'}</a></nav>`,
+        }),
       };
     }
 
@@ -3367,7 +3408,12 @@ Sitemap: ${baseUrl}/sitemap.xml
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([poojaSchema, breadcrumbSchema, faqSchema, howToSchema]),
-          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(ssrH1)}</h1><p>${escapeHtml(ssrSummary)}</p><section><h2>${isHi ? 'मुख्य विवरण तालिका' : 'Quick Ritual Summary'}</h2><table><tbody><tr><th>${isHi ? 'मंदिर / स्थान' : 'Temple / Venue'}</th><td>${escapeHtml(venueText)}, ${escapeHtml(cityText)}</td></tr><tr><th>${isHi ? 'अनुमानित समय' : 'Duration'}</th><td>${escapeHtml(durationText)}</td></tr><tr><th>${isHi ? 'सहभागिता' : 'Participation Mode'}</th><td>${isHi ? 'उज्जैन में प्रत्यक्ष एवं ऑनलाइन वीडियो संकल्प' : 'In-Person in Ujjain &amp; Live Video Sankalp'}</td></tr><tr><th>${isHi ? 'आयोजक' : 'Arranged By'}</th><td>Aastha Sey Raasta Seva (78 Manipark Way, Ujjain | +91 9111099799)</td></tr></tbody></table></section>${ssrDescHtml ? `<section>${ssrDescHtml}</section>` : ''}${ssrOffersHtml ? `<section><h2>${isHi ? 'पूजा सामग्री एवं व्यवस्था' : 'What Is Included'}</h2><ul>${ssrOffersHtml}</ul></section>` : ''}${ssrStepsHtml ? `<section><h2>${isHi ? 'वैदिक पूजा विधि चरण' : 'Step-by-Step Vedic Procedure'}</h2><ol>${ssrStepsHtml}</ol></section>` : ''}${ssrBenefitsHtml ? `<section><h2>${isHi ? 'पारंपरिक आध्यात्मिक लाभ' : 'Traditional &amp; Scriptural Benefits'}</h2><ul>${ssrBenefitsHtml}</ul></section>` : ''}${ssrWhoConsiderHtml ? `<section><h2>${isHi ? 'यह पूजा किसे करवानी चाहिए' : 'Who Should Consider This Pooja'}</h2><ul>${ssrWhoConsiderHtml}</ul></section>` : ''}${ssrPrepHtml ? `<section><h2>${isHi ? 'भक्तों हेतु तैयारी' : 'Preparation for Devotees'}</h2><ul>${ssrPrepHtml}</ul></section>` : ''}${ssrFaqHtml ? `<section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${ssrFaqHtml}</section>` : ''}<nav>${Array.from(new Set(contextLinks)).join(' | ')}</nav></main>`,
+          ssrBodyHtml: renderSsrShell({
+            badgeText: isHi ? 'वैदिक पूजा सेवा' : 'Vedic Pooja Seva',
+            h1Html: escapeHtml(ssrH1),
+            summaryHtml: escapeHtml(ssrSummary),
+            bodyHtml: `<section><h2>${isHi ? 'मुख्य विवरण तालिका' : 'Quick Ritual Summary'}</h2><table><tbody><tr><th>${isHi ? 'मंदिर / स्थान' : 'Temple / Venue'}</th><td>${escapeHtml(venueText)}, ${escapeHtml(cityText)}</td></tr><tr><th>${isHi ? 'अनुमानित समय' : 'Duration'}</th><td>${escapeHtml(durationText)}</td></tr><tr><th>${isHi ? 'सहभागिता' : 'Participation Mode'}</th><td>${isHi ? 'उज्जैन में प्रत्यक्ष एवं ऑनलाइन वीडियो संकल्प' : 'In-Person in Ujjain &amp; Live Video Sankalp'}</td></tr><tr><th>${isHi ? 'आयोजक' : 'Arranged By'}</th><td>Aastha Sey Raasta Seva (78 Manipark Way, Ujjain | +91 9111099799)</td></tr></tbody></table></section>${ssrDescHtml ? `<section>${ssrDescHtml}</section>` : ''}${ssrOffersHtml ? `<section><h2>${isHi ? 'पूजा सामग्री एवं व्यवस्था' : 'What Is Included'}</h2><ul>${ssrOffersHtml}</ul></section>` : ''}${ssrStepsHtml ? `<section><h2>${isHi ? 'वैदिक पूजा विधि चरण' : 'Step-by-Step Vedic Procedure'}</h2><ol>${ssrStepsHtml}</ol></section>` : ''}${ssrBenefitsHtml ? `<section><h2>${isHi ? 'पारंपरिक आध्यात्मिक लाभ' : 'Traditional &amp; Scriptural Benefits'}</h2><ul>${ssrBenefitsHtml}</ul></section>` : ''}${ssrWhoConsiderHtml ? `<section><h2>${isHi ? 'यह पूजा किसे करवानी चाहिए' : 'Who Should Consider This Pooja'}</h2><ul>${ssrWhoConsiderHtml}</ul></section>` : ''}${ssrPrepHtml ? `<section><h2>${isHi ? 'भक्तों हेतु तैयारी' : 'Preparation for Devotees'}</h2><ul>${ssrPrepHtml}</ul></section>` : ''}${ssrFaqHtml ? `<section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${ssrFaqHtml}</section>` : ''}<nav>${Array.from(new Set(contextLinks)).join(' | ')}</nav>`,
+          }),
         };
       }
     }
@@ -3450,7 +3496,12 @@ Sitemap: ${baseUrl}/sitemap.xml
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([tourSchema, breadcrumbSchema, faqSchema]),
-          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(displayName)}</h1><p>${escapeHtml(summaryText)}</p><p><strong>${isHi ? 'अवधि' : 'Duration'}:</strong> ${escapeHtml(isHi && (tour as any).hindiDuration ? (tour as any).hindiDuration : (tour.duration || ''))} | <strong>${isHi ? 'प्रस्थान' : 'Starting Point'}:</strong> ${escapeHtml(isHi && (tour as any).hindiStartingPoint ? (tour as any).hindiStartingPoint : (tour.startingPoint || 'Ujjain'))}</p>${ssrTourDescHtml ? `<section><h2>${isHi ? 'यात्रा का विस्तृत विवरण' : 'Overview &amp; Highlights'}</h2>${ssrTourDescHtml}</section>` : ''}${whyChooseHtml ? `<section><h2>${isHi ? 'इस यात्रा को क्यों चुनें' : 'Why Choose This Journey'}</h2><ul>${whyChooseHtml}</ul></section>` : ''}${placesHtml ? `<section><h2>${isHi ? 'प्रमुख दर्शनीय स्थल एवं मंदिर' : 'Temples &amp; Places Covered'}</h2><ul>${placesHtml}</ul></section>` : ''}${itineraryHtml ? `<section><h2>${isHi ? 'यात्रा कार्यक्रम' : 'Day-by-Day Itinerary'}</h2><ol>${itineraryHtml}</ol></section>` : ''}${inclHtml ? `<section><h2>${isHi ? 'पैकेज में शामिल व्यवस्था' : 'What Is Included'}</h2><ul>${inclHtml}</ul></section>` : ''}${(tour as any).howToReach ? `<section><h2>${isHi ? 'कैसे पहुँचें' : 'How to Reach'}</h2><p>${escapeHtml((tour as any).howToReach)}</p></section>` : ''}${tipsHtml ? `<section><h2>${isHi ? 'यात्रा सुझाव' : 'Important Travel Tips'}</h2><ul>${tipsHtml}</ul></section>` : ''}${tourFaqHtml ? `<section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${tourFaqHtml}</section>` : ''}<nav>${[...siblingTourLinks, `<a href="${lp('/spiritual-tours')}">${isHi ? 'सभी यात्रा पैकेज' : 'All Spiritual Tours'}</a>`, `<a href="${lp('/pooja-services')}">${isHi ? 'पूजा सेवाएं' : 'Ujjain Pooja Services'}</a>`, `<a href="${lp('/destinations/ujjain')}">${isHi ? 'उज्जैन तीर्थ गाइड' : 'Ujjain Temple Guide'}</a>`, `<a href="${lp('/contact')}">${isHi ? 'संपर्क करें' : 'Contact Us'}</a>`].join(' | ')}</nav></main>`,
+          ssrBodyHtml: renderSsrShell({
+            badgeText: isHi ? 'तीर्थ यात्रा पैकेज' : 'Spiritual Tour Package',
+            h1Html: escapeHtml(displayName),
+            summaryHtml: escapeHtml(summaryText),
+            bodyHtml: `<p><strong>${isHi ? 'अवधि' : 'Duration'}:</strong> ${escapeHtml(isHi && (tour as any).hindiDuration ? (tour as any).hindiDuration : (tour.duration || ''))} | <strong>${isHi ? 'प्रस्थान' : 'Starting Point'}:</strong> ${escapeHtml(isHi && (tour as any).hindiStartingPoint ? (tour as any).hindiStartingPoint : (tour.startingPoint || 'Ujjain'))}</p>${ssrTourDescHtml ? `<section><h2>${isHi ? 'यात्रा का विस्तृत विवरण' : 'Overview &amp; Highlights'}</h2>${ssrTourDescHtml}</section>` : ''}${whyChooseHtml ? `<section><h2>${isHi ? 'इस यात्रा को क्यों चुनें' : 'Why Choose This Journey'}</h2><ul>${whyChooseHtml}</ul></section>` : ''}${placesHtml ? `<section><h2>${isHi ? 'प्रमुख दर्शनीय स्थल एवं मंदिर' : 'Temples &amp; Places Covered'}</h2><ul>${placesHtml}</ul></section>` : ''}${itineraryHtml ? `<section><h2>${isHi ? 'यात्रा कार्यक्रम' : 'Day-by-Day Itinerary'}</h2><ol>${itineraryHtml}</ol></section>` : ''}${inclHtml ? `<section><h2>${isHi ? 'पैकेज में शामिल व्यवस्था' : 'What Is Included'}</h2><ul>${inclHtml}</ul></section>` : ''}${(tour as any).howToReach ? `<section><h2>${isHi ? 'कैसे पहुँचें' : 'How to Reach'}</h2><p>${escapeHtml((tour as any).howToReach)}</p></section>` : ''}${tipsHtml ? `<section><h2>${isHi ? 'यात्रा सुझाव' : 'Important Travel Tips'}</h2><ul>${tipsHtml}</ul></section>` : ''}${tourFaqHtml ? `<section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${tourFaqHtml}</section>` : ''}<nav>${[...siblingTourLinks, `<a href="${lp('/spiritual-tours')}">${isHi ? 'सभी यात्रा पैकेज' : 'All Spiritual Tours'}</a>`, `<a href="${lp('/pooja-services')}">${isHi ? 'पूजा सेवाएं' : 'Ujjain Pooja Services'}</a>`, `<a href="${lp('/destinations/ujjain')}">${isHi ? 'उज्जैन तीर्थ गाइड' : 'Ujjain Temple Guide'}</a>`, `<a href="${lp('/contact')}">${isHi ? 'संपर्क करें' : 'Contact Us'}</a>`].join(' | ')}</nav>`,
+          }),
         };
       }
     }
@@ -3506,7 +3557,12 @@ Sitemap: ${baseUrl}/sitemap.xml
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([destSchema, breadcrumbSchema, faqSchema]),
-          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${escapeHtml(displayName)} — ${isHi ? 'मंदिर एवं यात्रा मार्गदर्शिका' : 'Temple &amp; Travel Guide'}</h1><p>${escapeHtml(fullDesc)}</p>${placesHtml ? `<section><h2>${isHi ? 'प्रमुख दर्शनीय स्थल' : 'Sacred Places to Visit'}</h2><ul>${placesHtml}</ul></section>` : ''}${templesHtml ? `<section><h2>${isHi ? 'संबंधित प्रमुख मंदिर' : 'Key Shrines'}</h2><ul>${templesHtml}</ul></section>` : ''}${travelInfo ? `<section><h2>${isHi ? 'कैसे पहुँचें एवं यात्रा जानकारी' : 'How to Reach &amp; Travel Info'}</h2><p>${escapeHtml(travelInfo)}</p></section>` : ''}${destFaqHtml ? `<section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${destFaqHtml}</section>` : ''}<nav>${relatedPoojaLinks} | <a href="${lp('/destinations')}">${isHi ? 'सभी तीर्थ स्थल' : 'All Destinations'}</a> | <a href="${lp('/spiritual-tours')}">${isHi ? 'यात्रा पैकेज' : 'Spiritual Tours'}</a></nav></main>`,
+          ssrBodyHtml: renderSsrShell({
+            badgeText: isHi ? 'मंदिर एवं तीर्थ गाइड' : 'Temple & Travel Guide',
+            h1Html: `${escapeHtml(displayName)} — ${isHi ? 'मंदिर एवं यात्रा मार्गदर्शिका' : 'Temple &amp; Travel Guide'}`,
+            summaryHtml: escapeHtml(fullDesc),
+            bodyHtml: `${placesHtml ? `<section><h2>${isHi ? 'प्रमुख दर्शनीय स्थल' : 'Sacred Places to Visit'}</h2><ul>${placesHtml}</ul></section>` : ''}${templesHtml ? `<section><h2>${isHi ? 'संबंधित प्रमुख मंदिर' : 'Key Shrines'}</h2><ul>${templesHtml}</ul></section>` : ''}${travelInfo ? `<section><h2>${isHi ? 'कैसे पहुँचें एवं यात्रा जानकारी' : 'How to Reach &amp; Travel Info'}</h2><p>${escapeHtml(travelInfo)}</p></section>` : ''}${destFaqHtml ? `<section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${destFaqHtml}</section>` : ''}<nav>${relatedPoojaLinks} | <a href="${lp('/destinations')}">${isHi ? 'सभी तीर्थ स्थल' : 'All Destinations'}</a> | <a href="${lp('/spiritual-tours')}">${isHi ? 'यात्रा पैकेज' : 'Spiritual Tours'}</a></nav>`,
+          }),
         };
       }
     }
@@ -3567,7 +3623,13 @@ Sitemap: ${baseUrl}/sitemap.xml
           ogImage: img,
           isKnownRoute: true,
           jsonLdString: buildServerGraph([blogSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [])]),
-          ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><article><h1>${escapeHtml(displayTitle)}</h1><figure><img src="${escapeHtml(img)}" alt="${escapeHtml(ssrImgAlt)}" width="1200" height="675" /></figure><p>${escapeHtml(blog.quickAnswer || description)}</p>${ssrTakeaways ? `<ul>${ssrTakeaways}</ul>` : ''}${mdSections}${ssrFaqsHtml ? `<section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${ssrFaqsHtml}</section>` : ''}<nav>${Array.from(new Set(mdLinks)).join(' | ')} | <a href="${lp('/blog')}">${isHi ? 'समस्त लेख' : 'All Blog Guides'}</a></nav></article></main>`,
+          ssrBodyHtml: renderSsrShell({
+            asArticle: true,
+            badgeText: isHi ? 'आध्यात्मिक लेख' : 'Spiritual Blog & Guide',
+            h1Html: escapeHtml(displayTitle),
+            summaryHtml: escapeHtml(blog.quickAnswer || description),
+            bodyHtml: `<figure><img src="${escapeHtml(img)}" alt="${escapeHtml(ssrImgAlt)}" width="1200" height="675" style="max-width:100%;height:auto;border-radius:12px;" /></figure>${ssrTakeaways ? `<ul>${ssrTakeaways}</ul>` : ''}${mdSections}${ssrFaqsHtml ? `<section><h2>${isHi ? 'अक्सर पूछे जाने वाले प्रश्न' : 'Frequently Asked Questions'}</h2>${ssrFaqsHtml}</section>` : ''}<nav>${Array.from(new Set(mdLinks)).join(' | ')} | <a href="${lp('/blog')}">${isHi ? 'समस्त लेख' : 'All Blog Guides'}</a></nav>`,
+          }),
         };
       }
     }
@@ -3777,7 +3839,12 @@ Sitemap: ${baseUrl}/sitemap.xml
         ogImage: `${BASE}/assets/images/header_bg_spiritual_1786196057015.jpg`,
         isKnownRoute: true,
         jsonLdString: buildServerGraph(s.extraSchemas || []),
-        ssrBodyHtml: `<main style="max-width:960px;margin:0 auto;padding:24px;font-family:sans-serif;"><h1>${effectiveH1}</h1><p>${escapeHtml(effectiveDesc)}</p>${s.extraHtml || ''}</main>`,
+        ssrBodyHtml: renderSsrShell({
+          badgeText: isHi ? 'आस्था से रास्ता सेवा' : 'Aastha Sey Raasta Seva',
+          h1Html: effectiveH1,
+          summaryHtml: escapeHtml(effectiveDesc),
+          bodyHtml: s.extraHtml || '',
+        }),
       };
     }
 
